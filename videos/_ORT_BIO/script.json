@@ -1,0 +1,16 @@
+{
+ "serie": "Bio", "kostuem": "beobachter", "accent": "#A8E63C", "design": "3.3", "anim": "neu", "id": "_ORT_BIO",
+ "titel": "Vorschau Ort Bio Natur", "gagDelay": 0, "gagZeile": 0,
+ "quelle": "Nur Vorschau des Ortes fuer allgemeine Bio-Themen (tools/viz_b000natur.js), kein Video zum Posten. Keine Fakten.",
+ "scenes": [
+  {"type": "hook", "title": "Ort für *Bio*-Themen", "emoji": "🌿", "world": "ortBioTag", "pause": 0.05, "lines": [
+   {"t": "So sieht der neue Ort für Tiere, Pflanzen und Natur aus.", "mood": "happy", "ev": "fest"},
+   {"t": "Schalti steht auf dem Steg am Teich.", "mood": "happy", "ev": "frage"}]},
+  {"type": "tip", "num": "1", "title": "Auch bei *Nacht*", "path": [], "world": "ortBioNacht", "pause": 0.4, "lines": [
+   {"t": "Für Themen in der Nacht wird es dunkel, und Glühwürmchen kommen.", "mood": "cool", "ev": "a"},
+   {"t": "Im Wissenschaftsmodus steht Schalti vorn auf der Wiese.", "mood": "cool", "ev": "b"}]},
+  {"type": "outro", "title": "Ist halt ’ne *Einstellungssache*", "world": "ortBioTag", "pause": 0.05, "checks": ["Ort für Bio"], "lines": [
+   {"t": "Bio verstehen?", "mood": "happy"},
+   {"t": "Ist halt ’ne Einstellungssache.", "mood": "wink", "ev": "save"}]}
+ ]
+}

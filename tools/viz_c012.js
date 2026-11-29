@@ -6,23 +6,43 @@ var AC12c = '#FF6BD6', ST12c = '#0B1020', XC12C = 790, GC12C = 1140, XF12c = 270
 const mv12c = (a, b, k) => lerp(a, b, ease(cl(k)));
 const COL12 = { rot: '#FF3B4E', gruen: '#3EE07A', blau: '#3B7BFF', gelb: '#FFD23F' };
 
-function burst12(x, y, a, col, r0, pale) { if (a < 0 || a > 2.2) return ''; r0 = r0 || 120; const k = ease(cl(a / .6)), f = 1 - cl((a - 1) / 1.2); let s = '';
-  for (let i = 0; i < 18; i++) { const g = i / 18 * Math.PI * 2, r = r0 * k, px = x + Math.cos(g) * r, py = y + Math.sin(g) * r + 36 * a * a; s += '<path d="M' + (x + Math.cos(g) * r * .55).toFixed(0) + ' ' + (y + Math.sin(g) * r * .55 + 26 * a * a).toFixed(0) + ' L' + px.toFixed(0) + ' ' + py.toFixed(0) + '" stroke="' + col + '" stroke-width="7" stroke-linecap="round" opacity="' + (f * (pale ? .45 : 1)).toFixed(2) + '"/>'; }
+function burst12(x, y, a, col, r0, pale) { if (a < 0 || a > 2.2) return ''; r0 = r0 || 120; const k = ease(cl(a / .6)), f = (1 - cl((a - 1) / 1.2)) * (pale ? .5 : 1); let s = '<g style="mix-blend-mode:screen">' + glowZ(x, y, r0 * (1.3 + .9 * k), col, .5 * f) + '</g>';
+  if (a < .25) s += glowZ(x, y, 80 + 240 * a, '#FFF6D8', .9 * (1 - a / .25));
+  for (let i = 0; i < 24; i++) { const g = i / 24 * Math.PI * 2 + .13 * (i % 2), rr = r0 * k * (i % 2 ? 1 : .7), px = x + Math.cos(g) * rr, py = y + Math.sin(g) * rr + 36 * a * a, qx = x + Math.cos(g) * rr * .45, qy = y + Math.sin(g) * rr * .45 + 24 * a * a;
+    s += '<path d="M' + qx.toFixed(0) + ' ' + qy.toFixed(0) + ' L' + px.toFixed(0) + ' ' + py.toFixed(0) + '" stroke="' + col + '" stroke-width="9" stroke-linecap="round" opacity="' + (.35 * f).toFixed(2) + '"/><path d="M' + ((qx + px) / 2).toFixed(0) + ' ' + ((qy + py) / 2).toFixed(0) + ' L' + px.toFixed(0) + ' ' + py.toFixed(0) + '" stroke="' + col + '" stroke-width="5" stroke-linecap="round" opacity="' + f.toFixed(2) + '"/><circle cx="' + px.toFixed(0) + '" cy="' + py.toFixed(0) + '" r="' + (4 + 3 * Math.abs(Math.sin(a * 14 + i))).toFixed(1) + '" fill="#FFFBEA" opacity="' + f.toFixed(2) + '"/>'; }
   return s; }
-// Ort: See mit Steg. bursts = [[x,y,a,col,r]] werden auch gespiegelt
+// Ort: See mit Steg in drei Ebenen (Berge im Dunst, Ufer mit Tannen, Steg und Schilf vorn). bursts = [[x,y,a,col,r,pale]] werden gespiegelt und faerben das Wasser
+var BG12 = null, FG12 = null;
 function lake12(t, bursts) { bursts = bursts || []; let b = ''; bursts.forEach(q => b += burst12(q[0], q[1], q[2], q[3], q[4], q[5]));
-  let s = '<defs><linearGradient id="sk12" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070822"/><stop offset="1" stop-color="#1C1A48"/></linearGradient><linearGradient id="wa12" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#141A3E"/><stop offset="1" stop-color="#070A1E"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#sk12)"/>';
-  for (let i = 0; i < 36; i++) s += '<circle cx="' + (rnd(i + 700) * 1080).toFixed(0) + '" cy="' + (60 + rnd(i + 701) * 680).toFixed(0) + '" r="' + (1 + 1.5 * rnd(i + 702)).toFixed(1) + '" fill="#fff" opacity="' + (.3 + .3 * Math.sin(t + i)).toFixed(2) + '"/>';
-  s += b + '<path d="M0 960 L120 900 L260 930 L420 880 L600 920 L780 870 L940 910 L1080 890 V980 H0 Z" fill="#11143A"/>';
-  s += '<rect x="0" y="980" width="1080" height="940" fill="url(#wa12)"/><g opacity=".35" transform="translate(0 1960) scale(1 -1)">' + b + '</g>';
-  for (let i = 0; i < 10; i++) { const y = 1010 + i * 26, w = 120 + 60 * rnd(i + 720); s += '<rect x="' + ((rnd(i + 721) * 900 + t * 20 * (i % 2 ? 1 : -1)) % 1000).toFixed(0) + '" y="' + y + '" width="' + w.toFixed(0) + '" height="3" fill="#8FA0E0" opacity=".25"/>'; }
-  // Steg rechts
-  s += '<path d="M600 1140 L1080 1140 L1080 1170 L600 1170 Z" fill="#8A5A3A" stroke="' + ST12c + '" stroke-width="5"/>'; for (let i = 0; i < 8; i++) s += '<path d="M' + (610 + i * 60) + ' 1142 v26" stroke="#5E3A22" stroke-width="3"/>';
-  [640, 820, 1000].forEach(x => s += '<rect x="' + (x - 10) + '" y="1170" width="20" height="240" fill="#6A4228" stroke="' + ST12c + '" stroke-width="4"/>');
-  s += '<g><rect x="105" y="1528" width="330" height="34" rx="6" fill="#8A5A3A" stroke="' + ST12c + '" stroke-width="5"/>' + [150, 230, 310, 390].map(x => '<path d="M' + x + ' 1530 v30" stroke="#5E3A22" stroke-width="3"/>').join('') + '<path d="M90 1570 q40 10 80 0 t80 0 t80 0 t80 0 t60 0" stroke="#8FA0E0" stroke-width="3" fill="none" opacity=".4"/></g>';
-  s += '<rect x="870" y="1040" width="14" height="100" fill="#6A4228" stroke="' + ST12c + '" stroke-width="3"/><circle cx="877" cy="1030" r="18" fill="#FFD27A" opacity="' + (.8 + .2 * Math.sin(t * 4)).toFixed(2) + '"/><circle cx="877" cy="1030" r="40" fill="#FFD27A" opacity=".2"/>';
+  if (!BG12) { let g = '<defs><linearGradient id="sk12" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#05061C"/><stop offset=".3" stop-color="#0E1038"/><stop offset=".51" stop-color="#2A2260"/></linearGradient><linearGradient id="wa12" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A2A66"/><stop offset=".18" stop-color="#161C48"/><stop offset=".6" stop-color="#0A1030"/><stop offset="1" stop-color="#050818"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#sk12)"/>';
+    g += glowZ(960, 720, 200, '#C8D0FF', .3) + '<circle cx="960" cy="720" r="40" fill="#F0EEDC"/><circle cx="946" cy="710" r="8" fill="#D8D4BC"/><circle cx="973" cy="734" r="5" fill="#D8D4BC"/>';
+    g += '<path d="M0 930 L90 860 L200 900 L330 800 L450 890 L560 840 L700 900 L820 790 L950 880 L1080 830 V990 H0 Z" fill="#2A2864"/><path d="M330 800 L350 830 L318 826 Z M820 790 L842 822 L806 820 Z" fill="#8A8CC8" opacity=".6"/>' + hazeZ(930, 150, '#6A60A8', .45);
+    g += '<path d="M0 960 L120 910 L260 940 L420 895 L600 935 L780 890 L940 925 L1080 900 V990 H0 Z" fill="#17184A"/>';
+    for (let i = 0; i < 26; i++) { const x = i * 44 - 10 + 20 * rnd(i + 7100), h = 40 + 46 * rnd(i + 7101), y0 = 972 - 6 * rnd(i + 7102); g += '<path d="M' + x + ' ' + (y0 - h).toFixed(0) + ' l' + (h * .3).toFixed(0) + ' ' + h.toFixed(0) + ' h' + (-h * .6).toFixed(0) + ' Z" fill="#0C0E2E"/>'; }
+    g += '<rect x="0" y="968" width="1080" height="14" fill="#0C0E2E"/>';
+    BG12 = g;
+    // Vordergrund: Steg mit Lichtkante, Pfosten, Floss, Schilf
+    let f = '<defs><linearGradient id="jt12" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#6E4630"/><stop offset=".55" stop-color="#9A6842"/><stop offset=".72" stop-color="#C08A58"/><stop offset="1" stop-color="#8A5A3A"/></linearGradient></defs>';
+    [640, 820, 1000].forEach(x => f += '<rect x="' + (x - 10) + '" y="1168" width="20" height="230" fill="#4A2E1E"/><rect x="' + (x + 2) + '" y="1168" width="5" height="230" fill="#8A5A3A" opacity=".7"/><ellipse cx="' + x + '" cy="1400" rx="34" ry="6" fill="none" stroke="#8FA0E0" stroke-width="3" opacity=".35"/>');
+    f += '<rect x="600" y="1140" width="480" height="30" fill="url(#jt12)"/><rect x="600" y="1140" width="480" height="5" fill="#E8B880" opacity=".7"/><rect x="600" y="1166" width="480" height="6" fill="#3A2416"/>'; for (let i = 0; i < 8; i++) f += '<path d="M' + (610 + i * 60) + ' 1144 v24" stroke="#4A2E1E" stroke-width="3"/>';
+    f += '<rect x="1003" y="1040" width="12" height="100" fill="#4A2E1E"/><rect x="1010" y="1040" width="4" height="100" fill="#8A5A3A"/>';
+    f += shadZ(270, 1568, 210, 18, .5) + '<rect x="105" y="1528" width="330" height="34" rx="8" fill="#7A4E34"/><rect x="105" y="1528" width="330" height="8" rx="4" fill="#B8845A"/>' + [150, 230, 310, 390].map(x => '<path d="M' + x + ' 1532 v28" stroke="#4A2E1E" stroke-width="3"/>').join('') + '<path d="M435 1545 Q520 1500 600 1400" stroke="#C8B090" stroke-width="4" fill="none" opacity=".6"/>';
+    FG12 = f; }
+  let s = BG12;
+  for (let i = 0; i < 36; i++) s += '<circle cx="' + (rnd(i + 700) * 1080).toFixed(0) + '" cy="' + (60 + rnd(i + 701) * 640).toFixed(0) + '" r="' + (1 + 1.5 * rnd(i + 702)).toFixed(1) + '" fill="#fff" opacity="' + (.3 + .3 * Math.sin(t + i)).toFixed(2) + '"/>';
+  s += b + '<rect x="0" y="980" width="1080" height="940" fill="url(#wa12)"/>';
+  // Spiegelungen: Mond, Feuerwerk (als Lichtsaeulen und gespiegelte Funken)
+  for (let i = 0; i < 9; i++) { const y = 1000 + i * 34, w = 30 + 16 * i + 14 * Math.sin(t * 2 + i); s += '<rect x="' + (960 - w / 2 + 8 * Math.sin(t * 1.3 + i)).toFixed(0) + '" y="' + y + '" width="' + w.toFixed(0) + '" height="5" rx="2" fill="#E8E6FF" opacity="' + (.4 - .035 * i).toFixed(2) + '"/>'; }
+  bursts.forEach(q => { const a = q[2]; if (a < 0 || a > 2.2) return; const f = (1 - cl((a - 1) / 1.2)) * (q[5] ? .5 : 1); s += '<g style="mix-blend-mode:screen">' + glowZ(q[0], 1040, 260, q[3], .3 * f); for (let i = 0; i < 8; i++) { const w = 50 + 26 * i + 20 * Math.sin(t * 3 + i * 2); s += '<rect x="' + (q[0] - w / 2 + 10 * Math.sin(t * 2 + i)).toFixed(0) + '" y="' + (1004 + i * 38) + '" width="' + w.toFixed(0) + '" height="6" rx="3" fill="' + q[3] + '" opacity="' + (f * (.55 - .06 * i)).toFixed(2) + '"/>'; } s += '</g>'; });
+  s += '<g opacity=".3" transform="translate(0 1960) scale(1 -1)">' + b + '</g>';
+  for (let i = 0; i < 14; i++) { const y = 1010 + i * 60 * (.4 + i * .06), w = 100 + 80 * rnd(i + 720) + 8 * i; s += '<rect x="' + (((rnd(i + 721) * 1200 + t * (14 + 3 * i) * (i % 2 ? 1 : -1)) % 1300 + 1300) % 1300 - 110).toFixed(0) + '" y="' + y.toFixed(0) + '" width="' + w.toFixed(0) + '" height="' + (2 + i * .25).toFixed(1) + '" rx="1.5" fill="#9FB0F0" opacity=".2"/>'; }
+  s += hazeZ(985, 60, '#B0A8E8', .3) + FG12;
+  // Laterne mit Schein und Lichtfleck auf dem Steg
+  const fk = .85 + .15 * Math.sin(t * 7) * Math.sin(t * 2.3); s += '<g style="mix-blend-mode:screen">' + glowZ(1009, 1030, 170, '#FFC070', .45 * fk) + '<ellipse cx="1009" cy="1148" rx="150" ry="10" fill="#FFC070" opacity="' + (.35 * fk).toFixed(2) + '"/></g><rect x="995" y="1008" width="28" height="40" rx="6" fill="#2A2018"/><rect x="1000" y="1014" width="18" height="28" rx="4" fill="#FFE0A0" opacity="' + fk.toFixed(2) + '"/>';
+  // Schilf vorn links und rechts, wiegt sich
+  [[40, 1700, 1], [100, 1740, .8], [980, 1720, 1], [1040, 1690, .9], [930, 1760, .7]].forEach(([x, y, k], i) => { const sw = 14 * Math.sin(t * .9 + i); s += '<path d="M' + x + ' ' + y + ' q' + (sw * .4).toFixed(0) + ' ' + (-150 * k).toFixed(0) + ' ' + sw.toFixed(0) + ' ' + (-300 * k).toFixed(0) + '" stroke="#14301E" stroke-width="9" fill="none" stroke-linecap="round"/><ellipse cx="' + (x + sw).toFixed(0) + '" cy="' + (y - 310 * k).toFixed(0) + '" rx="9" ry="30" fill="#3A2A1A"/>'; });
   return s; }
-function card12(x, y, el, farbe, col, k) { if (!(k > 0)) return ''; const e = back(cl(k)); return '<g transform="translate(' + x + ' ' + y + ') scale(' + e.toFixed(3) + ')"><rect x="-120" y="-44" width="240" height="88" rx="16" fill="#0B0F2A" stroke="' + col + '" stroke-width="5"/>' + svgT(0, -6, el, 32, '#F4F6FB') + svgT(0, 30, farbe, 30, col) + '</g>'; }
+function card12(x, y, el, farbe, col, k) { if (!(k > 0)) return ''; const e = back(cl(k)); return '<g transform="translate(' + x + ' ' + y + ') scale(' + e.toFixed(3) + ')">' + cardZ(0, 0, 240, 92, col) + '<circle cx="-84" cy="0" r="16" fill="' + col + '"/>' + glowZ(-84, 0, 34, col, .6) + svgT(18, -6, el, 30, '#F4F6FB') + svgT(18, 30, farbe, 30, col) + '</g>'; }
 
 // ---------- Einstieg ----------
 WORLD.c12Hook = function (sc, ev, t, lt) { const fr = ev.frage, lo = ev.loop; const B = [[300, 780, lt - .1, COL12.rot, 110], [560, 740, lt - .6, COL12.gruen, 110], [400, 820, lt - 1.1, COL12.blau, 100]];
@@ -36,7 +56,7 @@ WMASC.c12Hook = (ev, t, lt) => { const fr = ev.frage, lo = ev.loop; if (lo !== u
   return stay3([XC12C, GC12C], 1, { r: 4 * Math.sin(t * 2), mood: 'happy' }); };
 
 // ---------- Teil 1: Metall macht die Farbe ----------
-function ball12(t) { let s = '<rect x="-320" y="-320" width="640" height="640" fill="#0B0F2A"/><circle r="200" fill="#3A3550" stroke="#F4F6FB" stroke-width="6"/>';
+function ball12(t) { let s = '<rect x="-320" y="-320" width="640" height="640" fill="#0B0F2A"/><defs><radialGradient id="bl12" cx=".35" cy=".3" r=".8"><stop offset="0" stop-color="#6A6488"/><stop offset=".7" stop-color="#3A3550"/><stop offset="1" stop-color="#1E1A30"/></radialGradient></defs><circle r="200" fill="url(#bl12)" stroke="#F4F6FB" stroke-width="6"/>';
   const cs = [COL12.rot, COL12.gruen, COL12.blau, COL12.gelb]; for (let i = 0; i < 46; i++) { const a = rnd(i + 740) * Math.PI * 2, r = 170 * Math.sqrt(rnd(i + 741)); s += '<rect x="' + (Math.cos(a) * r - 9).toFixed(0) + '" y="' + (Math.sin(a) * r - 9).toFixed(0) + '" width="18" height="18" rx="3" transform="rotate(' + (rnd(i) * 90).toFixed(0) + ' ' + (Math.cos(a) * r).toFixed(0) + ' ' + (Math.sin(a) * r).toFixed(0) + ')" fill="' + cs[i % 4] + '"/>'; }
   s += '<rect x="-170" y="232" width="340" height="62" rx="14" fill="#05071A"/>' + svgT(0, 276, 'Metallsalze', 40, '#F4F6FB'); return s; }
 WORLD.c12Metall = function (sc, ev, t, lt) { const sa = ev.salz, rg = ev.rotgruen, bg = ev.blaugelb; let B = [];
@@ -54,15 +74,15 @@ WMASC.c12Metall = (ev, t, lt) => { const rg = ev.rotgruen, bg = ev.blaugelb; con
 // ---------- Teil 2: Elektronen springen (Wissenschaftsmodus) ----------
 // Energietreppe bei (x,y): Stufen h, Elektron springt hoch (up 0..1) und faellt (dn 0..1), Licht in col
 function stairs12(x, y, top, up, dn, col, lab) { let s = '<path d="M' + (x - 110) + ' ' + y + ' H' + (x + 110) + '" stroke="#F4F6FB" stroke-width="6"/><path d="M' + (x - 110) + ' ' + (y - top) + ' H' + (x + 110) + '" stroke="#F4F6FB" stroke-width="6" stroke-dasharray="14 8"/>';
-  s += svgT(x, y + 64, lab, 30, '#F4F6FB');
+  s += svgT(x, y + 66, lab, 36, '#F4F6FB');
   const ey = up < 1 ? lerp(y, y - top, ease(cl(up))) : lerp(y - top, y, ease(cl(dn)));
-  s += '<circle cx="' + x + '" cy="' + (ey - 14).toFixed(0) + '" r="14" fill="#5CE1FF" stroke="#F4F6FB" stroke-width="3"/>';
+  s += glowZ(x, ey - 14, 40, '#5CE1FF', .7) + '<circle cx="' + x + '" cy="' + (ey - 14).toFixed(0) + '" r="14" fill="#5CE1FF" stroke="#F4F6FB" stroke-width="3"/>';
   if (dn > .3) { const k = cl((dn - .3) / .7); let w = 'M' + (x + 30) + ' ' + (y - top / 2); for (let i = 0; i < 4; i++) w += ' q12 -18 24 0 q12 18 24 0'; s += '<path d="' + w + '" fill="none" stroke="' + col + '" stroke-width="7" opacity="' + k.toFixed(2) + '" transform="translate(' + (20 * k).toFixed(0) + ' 0)"/>'; }
   return s; }
 function sci12c(t, ev) { const hi = ev.hitze, zu = ev.zurueck, fe = ev.fest; let s = '';
-  if (hi !== undefined && fe === undefined) { const up = cl((hi - 1.4) / 1), dn = zu !== undefined ? cl((zu - .2) / .8) : 0; s += '<rect x="230" y="660" width="620" height="420" rx="20" fill="#05071A" opacity=".8"/>' + stairs12(450, 980, 200, up, dn, COL12.gruen, 'Elektron im Metallteilchen');
-    s += '<g transform="translate(250 990)"><path d="M0 0 q-20 -40 0 -80 q10 30 20 10 q16 30 0 70 Z" fill="#FF8A3D" opacity="' + (.6 + .4 * Math.sin(t * 9)).toFixed(2) + '"/></g>' + svgT(450, 720, zu !== undefined ? 'zurück → Licht' : 'Hitze → hoch', 40, zu !== undefined ? COL12.gruen : '#FF8A3D'); }
-  if (fe !== undefined) { const k = ease(cl(fe / .5)), c = (fe * .8) % 1.6; s += '<rect x="170" y="640" width="740" height="460" rx="20" fill="#05071A" opacity="' + (.85 * k).toFixed(2) + '"/><g opacity="' + k.toFixed(2) + '">' + stairs12(300, 1000, 110, cl(c / .4), cl((c - .5) / .6), COL12.rot, 'Strontium') + stairs12(640, 1000, 250, cl(c / .4), cl((c - .5) / .6), COL12.blau, 'Kupfer') + '</g>'; }
+  if (hi !== undefined && fe === undefined) { const up = cl((hi - 1.4) / 1), dn = zu !== undefined ? cl((zu - .2) / .8) : 0; s += cardZ(540, 870, 620, 420, '#FF8A3D') + stairs12(450, 980, 200, up, dn, COL12.gruen, 'Elektron im Metallteilchen');
+    s += '<g transform="translate(290 1000)"><path d="M0 0 q-20 -40 0 -80 q10 30 20 10 q16 30 0 70 Z" fill="#FF8A3D" opacity="' + (.6 + .4 * Math.sin(t * 9)).toFixed(2) + '"/></g>' + svgT(450, 720, zu !== undefined ? 'zurück → Licht' : 'Hitze → hoch', 40, zu !== undefined ? COL12.gruen : '#FF8A3D'); }
+  if (fe !== undefined) { const k = ease(cl(fe / .5)), c = (fe * .8) % 1.6; s += cardZ(540, 870, 740, 460, '#FF6BD6', k) + '<g opacity="' + k.toFixed(2) + '">' + stairs12(300, 1000, 110, cl(c / .4), cl((c - .5) / .6), COL12.rot, 'Strontium') + stairs12(640, 1000, 250, cl(c / .4), cl((c - .5) / .6), COL12.blau, 'Kupfer') + '</g>'; }
   return s; }
 WORLD.c12Spring = function (sc, ev, t, lt) { const bg = fuse33(lake12(t), sc, t, lt); const m = lab33(sc, t);
   return W(bg + '<g opacity="' + m.toFixed(3) + '">' + lab33dots() + sci12c(t, ev) + '</g>' + shade3(), slot(ev, [['hitze', 'Hitze hebt Elektronen an'], ['zurueck', 'Zurück = Licht', 'hot'], ['fest', 'Feste Stufe, feste Farbe']])); };
@@ -76,8 +96,8 @@ WORLD.c12Blau = function (sc, ev, t, lt) { const ku = ev.kupfer, he = ev.heiss, 
   if (he === undefined) B = [[440, 780, (ku !== undefined ? ku : lt) % 2.2, COL12.blau, 110]];
   if (he !== undefined && sw === undefined) B = [[440, 780, he % 2.2, he > 1 ? '#B8C8F0' : COL12.blau, 110, he > 1]];
   let s = lake12(t, B);
-  if (he !== undefined && sw === undefined) { s += '<rect x="100" y="690" width="140" height="410" rx="20" fill="#05071A" opacity="' + (.75 * cl(he / .4)).toFixed(2) + '"/>' + therm12(170, 1040, cl(he / 1.2), cl(he / .4)); const k = cl((he - 1) / .4); s += '<g opacity="' + k.toFixed(2) + '"><rect x="200" y="880" width="340" height="70" rx="14" fill="#05071A"/>' + svgT(370, 928, 'Blau wird blass', 38, '#B8C8F0') + '</g>'; }
-  if (sw !== undefined) { const k = back(cl(sw / .5)); s += '<g transform="translate(380 790) scale(' + k.toFixed(3) + ')"><rect x="-260" y="-120" width="520" height="240" rx="22" fill="#05071A" stroke="' + COL12.blau + '" stroke-width="6"/><g transform="translate(-150 0)">' + [-1, 0, 1].map(i => '<circle cx="' + (i * 40) + '" cy="0" r="30" fill="' + [COL12.rot, COL12.gruen, COL12.blau][i + 1] + '" opacity="' + (i === 1 ? 1 : .5) + '"/>').join('') + '</g>' + svgT(90, -12, 'Blau:', 40, '#F4F6FB') + svgT(90, 40, 'am schwierigsten', 34, COL12.blau) + '</g>'; }
+  if (he !== undefined && sw === undefined) { s += cardZ(170, 895, 140, 410, '#FF3B4E', cl(he / .4)) + therm12(170, 1040, cl(he / 1.2), cl(he / .4)); const k = cl((he - 1) / .4); s += '<g opacity="' + k.toFixed(2) + '"><rect x="200" y="880" width="340" height="70" rx="14" fill="#05071A"/>' + svgT(370, 928, 'Blau wird blass', 38, '#B8C8F0') + '</g>'; }
+  if (sw !== undefined) { const k = back(cl(sw / .5)); s += '<g transform="translate(380 790) scale(' + k.toFixed(3) + ')">' + cardZ(0, 0, 520, 240, COL12.blau) + '<g transform="translate(-150 0)">' + [-1, 0, 1].map(i => '<circle cx="' + (i * 40) + '" cy="0" r="30" fill="' + [COL12.rot, COL12.gruen, COL12.blau][i + 1] + '" opacity="' + (i === 1 ? 1 : .5) + '"/>').join('') + '</g>' + svgT(90, -12, 'Blau:', 40, '#F4F6FB') + svgT(90, 40, 'am schwierigsten', 34, COL12.blau) + '</g>'; }
   return W(s + shade3(), slot(ev, [['kupfer', 'Blau braucht Kupfer'], ['heiss', 'Zu heiß: Blau verblasst', 'hot'], ['schwer', 'Schwierigste Farbe']])); };
 WMASC.c12Blau = (ev, t, lt) => { const rh = ev.rehook, he = ev.heiss;
   if (he !== undefined && ev.schwer === undefined) { const j = Math.sin(Math.PI * cl((he - 1) / .6)); return stay3([XC12C, GC12C - 20 * Math.max(0, j)], 1, { r: 8 * j, mood: he > 1 ? 'shock' : 'cool' }); }
@@ -88,4 +108,4 @@ WMASC.c12Blau = (ev, t, lt) => { const rh = ev.rehook, he = ev.heiss;
 WORLD.c12Out = function (sc, ev, t, lt) { const k = ease(cl(lt / .6)); return W(lake12(t, [[380, 820, lt % 2.4, [COL12.rot, COL12.gruen, COL12.blau][Math.floor(lt / 2.4) % 3], 110]]) + '<defs><linearGradient id="od12" x1="0" y1="0" x2="0" y2="1"><stop offset=".32" stop-color="#05071A" stop-opacity=".92"/><stop offset=".64" stop-color="#05071A" stop-opacity="0"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#od12)" opacity="' + k.toFixed(2) + '"/>' + shade3()); };
 WMASC.c12Out = (ev, t, lt) => stay3([XC12C + 30 * Math.sin(Math.PI * cl((lt - 1) / 5)), GC12C - 8 * Math.abs(Math.sin(t * 7)) * (lt > 1 && lt < 6 ? 1 : 0)], 1, { r: 2 * Math.sin(t * 2), mood: ev.save !== undefined ? 'happy' : undefined });
 
-['c12Hook', 'c12Metall', 'c12Spring', 'c12Blau', 'c12Out'].forEach(n => { const inner = WORLD[n]; WORLD[n] = (sc, ev, t, lt, E) => look3(inner(sc, ev, t, lt, E), sc, t, lt, AC12c); });
+['c12Hook', 'c12Metall', 'c12Spring', 'c12Blau', 'c12Out'].forEach(n => { const inner = WORLD[n]; WORLD[n] = (sc, ev, t, lt, E) => look3(withFinZ(inner(sc, ev, t, lt, E), t, { dust: '#C8C8FF' }), sc, t, lt, AC12c); });
