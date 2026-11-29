@@ -204,4 +204,41 @@ def I030H():  # Paket faellt: kurzer Pfeifton nach unten, dann dumpfer Karton-Au
     k = int(.45 * SR); m = int(.25 * SR); tt = np.arange(m) / SR; boing = np.zeros(len(t)); boing[k:k + m] = np.sin(2 * np.pi * np.cumsum(np.linspace(300, 700, m)) / SR) * np.exp(-tt * 10) * .5
     save('I030H_1.wav', norm((thud + rus + boing) * env(len(t), .002, .3), .42))
 
+# --- 29.11.2026: Gag-Geraeusche fuer P015, C012, B016, B020, I032, P010, C025, B004, I012, I007H, B030 ---
+def sweep_(d, f0, f1, peak, nz=.2):
+    t = T(d); f = np.linspace(f0, f1, len(t)); x = np.sin(2 * np.pi * np.cumsum(f) / SR) + nz * hp(noise(len(t)), .2); return norm(x * env(len(t), .05, .03), peak)
+def boom_(d, f, peak, crack=.0):
+    t = T(d); x = lp(noise(len(t)), .03) * np.exp(-t * 6) + .9 * np.sin(2 * np.pi * f * t) * np.exp(-t * 7) + crack * hp(noise(len(t)), .4) * np.exp(-t * 3) * (np.sin(2 * np.pi * 23 * t) > .3); return norm(x * env(len(t), .002, .4), peak)
+def ding_(d, f, peak):
+    t = T(d); x = np.sin(2 * np.pi * f * t) * np.exp(-t * 6) + .4 * np.sin(2 * np.pi * f * 2.01 * t) * np.exp(-t * 9); return norm(x * env(len(t), .002, .2), peak)
+def P015():  # Rakete: Pfeifen nach oben, dann Knall mit Knistern
+    save('P015_0.wav', sweep_(.45, 600, 2200, .22)); save('P015_1.wav', boom_(1.6, 70, .42, .35))
+def C012():  # Feuerwerk: Pfeifen, dann weicher Knall und langes buntes Knistern
+    save('C012_0.wav', sweep_(.4, 800, 2400, .2)); save('C012_1.wav', boom_(2.0, 85, .38, .6))
+def B016():  # Tag rast vorbei: immer schnellere Uhr-Ticks, dann ein tiefer Gong
+    d = .6; save('B016_0.wav', norm(clicks_(d, 10, 900, 160, .055) * env(len(T(d)), .01, .03), .25)); save('B016_1.wav', ding_(1.6, 220, .36))
+def B020():  # Licht geht aus: Schalter-Klick, dann abfallendes Summen
+    d = .25; save('B020_0.wav', norm(clicks_(d, 1, 1500, 200, .1) * env(len(T(d)), .002, .05), .25))
+    d = 1.3; t = T(d); f = np.linspace(320, 70, len(t)); x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 2.4); save('B020_1.wav', norm(x * env(len(t), .01, .4), .3))
+def I032():  # Wasser wird Drahtgitter: digitale Blips, dann ein weiches Platschen
+    d = .45; save('I032_0.wav', norm(clicks_(d, 7, 1400, 120, .06) * env(len(T(d)), .005, .03), .22))
+    d = 1.3; t = T(d); x = hp(lp(noise(len(t)), .35), .03) * np.exp(-t * 4) * (1 + .5 * np.sin(2 * np.pi * 11 * t)) + .5 * np.sin(2 * np.pi * 180 * t) * np.exp(-t * 16); save('I032_1.wav', norm(x * env(len(t), .003, .4), .36))
+def P010():  # Sternschnuppe: anschwellendes Sausen, dann kurzes Verzischen
+    save('P010_0.wav', wind_(.6, .26)); d = 1.0; t = T(d); x = hp(noise(len(t)), .5) * np.exp(-t * 5) + .3 * np.sin(2 * np.pi * np.cumsum(np.linspace(1800, 600, len(t))) / SR) * np.exp(-t * 8); save('P010_1.wav', norm(x * env(len(t), .003, .3), .3))
+def C025():  # Duft: kurzes Spruehen, dann ein heller Doppel-Ding (zwei Gerueche)
+    d = .35; t = T(d); save('C025_0.wav', norm(hp(noise(len(t)), .5) * env(len(t), .03, .1), .2))
+    a = ding_(1.2, 1050, .3); b = ding_(1.2, 780, .3); k = int(.22 * SR); x = a.copy(); x[k:] += b[:len(b) - k]; save('C025_1.wav', norm(x, .32))
+def B004():  # Einschlag: fallendes Heulen, dann tiefe Explosion mit Grollen
+    save('B004_0.wav', sweep_(.6, 900, 180, .26, .4)); d = 2.4; t = T(d); x = boom_(d, 48, 1, .2) + .5 * growl(d, 60, 35) * np.exp(-t * 1.6); save('B004_1.wav', norm(x * env(len(t), .002, .6), .45))
+def I012():  # Rauschen wird Bild: Rauschen, das abnimmt, dann ein klares Ding
+    d = .5; t = T(d); save('I012_0.wav', norm(hp(noise(len(t)), .3) * np.linspace(1, .2, len(t)) * env(len(t), .02, .05), .2)); save('I012_1.wav', ding_(1.2, 1320, .32))
+def I007H():  # Leerer Karton: Rascheln beim Oeffnen, dann ein enttaeuschter absteigender Zweiklang
+    d = .5; t = T(d); save('I007H_0.wav', norm(hp(lp(noise(len(t)), .4), .05) * (1 + .6 * np.sin(2 * np.pi * 13 * t)) * env(len(t), .03, .08), .22))
+    d = 1.2; t = T(d); x = np.sin(2 * np.pi * 330 * t) * (t < .35) * np.exp(-t * 3) + np.sin(2 * np.pi * 247 * t) * (t >= .35) * np.exp(-(t - .35).clip(0) * 3.5); save('I007H_1.wav', norm(x * env(len(t), .005, .3), .3))
+def B030():  # Ente rutscht aufs Eis: Schlittern, dann ein kurzes, tiefes Quaken
+    d = .6; t = T(d); save('B030_0.wav', norm(hp(lp(noise(len(t)), .5), .05) * (1 + .4 * np.sin(2 * np.pi * 9 * t)) * env(len(t), .05, .1), .24))
+    d = .9; t = T(d); q = np.zeros(len(t))
+    for k0 in (.02, .3):
+        k = int(k0 * SR); m = int(.2 * SR); tt = np.arange(m) / SR; f = np.linspace(520, 380, m); q[k:k + m] += np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * (.6 + .4 * np.sin(2 * np.pi * 70 * tt)) * np.exp(-tt * 9)
+    save('B030_1.wav', norm(lp(q, .25) * env(len(t), .003, .2), .32))
 for a in sys.argv[1:]: globals()[a]()
