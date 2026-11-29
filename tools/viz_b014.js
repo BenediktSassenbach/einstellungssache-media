@@ -95,3 +95,6 @@ WMASC.b14Babys = (ev, t, lt) => { const rh = ev.rehook, bl = ev.blieben;
 // ---------- Schluss ----------
 WORLD.b14Out = function (sc, ev, t, lt) { const k = ease(cl(lt / .6)); return W(land14(t, { w: 1, dark: .3, sun: [840, 860] }) + rex14(t, { head: 4 }) + baby14(300, t) + baby14(880, t) + snow14(t, .6) + '<defs><linearGradient id="od14" x1="0" y1="0" x2="0" y2="1"><stop offset=".25" stop-color="#05071A" stop-opacity=".7"/><stop offset=".62" stop-color="#05071A" stop-opacity="0"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#od14)" opacity="' + k.toFixed(2) + '"/>' + shade3()); };
 WMASC.b14Out = (ev, t, lt) => stay3([220 + 50 * Math.sin(Math.PI * cl((lt - 1) / 5)), 1537 - 8 * Math.abs(Math.sin(t * 7)) * (lt > 1 && lt < 6 ? 1 : 0)], 1, { r: 2 * Math.sin(t * 2), mood: ev.save !== undefined ? 'happy' : undefined });
+
+// Look-Regeln (29.11.2026): Dunst am Horizont, Staub im Licht, Schluss-Look
+['b14Hook', 'b14Alaska', 'b14Licht', 'b14Babys', 'b14Out'].forEach(n => { const inner = WORLD[n]; WORLD[n] = (sc, ev, t, lt, E) => polishZ(inner(sc, ev, t, lt, E), t, { dunst: [980, 160, '#FFFFFF', .28], dust: '#FFFFFF' }); });

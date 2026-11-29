@@ -125,4 +125,4 @@ WORLD.b26out = function (sc, ev, t, lt) { const c1 = ev.c1, c2 = ev.c2, c3 = ev.
   s += zahn26(t, { l: [1, 1, 1, 1, 1, 1], z: z, cy: y, fib: 0 });
   if (cur) for (const r of [cur - 1, cur]) s += '<rect x="50" y="' + (782 + (r - 1) * 45 - 31) + '" width="340" height="41" rx="9" fill="#A8E63C" opacity=".22"/>';
   return W(ff26(s + '<rect width="1080" height="1920" fill="#02030F" opacity=".3"/>' + shadeS())); };
-['h26zahn', 'b26a', 'b26b', 'b26c', 'b26out'].forEach(n => { const inner = WORLD[n]; WORLD[n] = (sc, ev, t, lt, E) => look3(inner(sc, ev, t, lt, E), sc, t, lt, '#A8E63C'); });
+['h26zahn', 'b26a', 'b26b', 'b26c', 'b26out'].forEach(n => { const inner = WORLD[n]; WORLD[n] = (sc, ev, t, lt, E) => look3(polishZ(inner(sc, ev, t, lt, E), t, { licht: [640, 800, 560, '#A8E63C', .12], dust: '#DFF8B0', vig: .5 }), sc, t, lt, '#A8E63C'); });

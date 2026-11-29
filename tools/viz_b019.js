@@ -93,3 +93,6 @@ WMASC.b19Zitter = (ev, t, lt) => { const rh = ev.rehook, zu = ev.zuck;
 // ---------- Schluss ----------
 WORLD.b19Out = function (sc, ev, t, lt) { return W(classK(t, { close: '<g>' + therm19(0, 4, .62, 170) + ch19(80, 70, '37 °C', 30, .95) + heat19(t, 50, 190, 60, .7, 3) + '</g>' }) + fig19(t, 0) + shade3()); };
 WMASC.b19Out = (ev, t, lt) => stay3([220, 1537 - 8 * Math.abs(Math.sin(t * 7)) * (lt > 1 && lt < 6 ? 1 : 0)], 1, { r: 2 * Math.sin(t * 2), mood: ev.save !== undefined ? 'happy' : undefined });
+
+// Look-Regeln (29.11.2026): Lichtfleck am Boden, Staub im Licht, Schluss-Look
+['b19Hook', 'b19Thermo', 'b19Spar', 'b19Zitter', 'b19Out'].forEach(n => { const inner = WORLD[n]; WORLD[n] = (sc, ev, t, lt, E) => polishZ(inner(sc, ev, t, lt, E), t, { boden: 'pool', bodenCol: '#FFF3C4', dust: '#FFF3C4' }); });
