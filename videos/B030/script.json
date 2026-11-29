@@ -1,0 +1,31 @@
+{
+ "serie": "Bio", "kostuem": "beobachter", "accent": "#A8E63C", "design": "3.3", "anim": "neu", "gagTag": "[gasps]", "id": "B030",
+ "titel": "Warum frieren Enten auf dem Eis nicht fest?", "gagDelay": 0, "gagZeile": 0,
+ "quelle": "SKRIPT 4 mit Abschnitt 9, Abschnitt Neue Werkzeuge und Look-Regeln. Stumme Demo v1 (29.11.2026). Kostuem B3 Tier-Beobachter. Erstes Video am Ort fuer allgemeine Bio-Themen (naturB, Winter-Variante: zugefrorener Teich, Beobachtungs-Steg). Hauptfigur: Stockente (Erpel). Teil 1 Temperatur-Schilder und Vergleichskarte, Teil 2 die eine Lupe (Wundernetz, schematisch), Teil 3 Karte Fuss (schematisch) und die Ente setzt sich. Kein Gesundheits- und kein Fuetter-Rat. FAKTEN (29.11.2026): Koerpertemperatur der Ente rund 40 Grad, Fuesse nur wenige Grad ueber null bzw. knapp ueber 0 Grad (Friedrich Verlag Biologie 'Tierische Strategien gegen Kaelte'; Deutsche Wildtier Stiftung ueber web.de und wetter.de; CBC Quirks and Quarks, Prof. Erica Nol: Beine bis 1 Grad); kalte Fuesse tauen das Eis nicht an, darum kein Festfrieren, und es geht wenig Waerme verloren (Friedrich Verlag; NABU 'Warum Enten auf dem Eis nicht festfrieren'); Wundernetz im Bein arbeitet als Waermetauscher: warmes arterielles Blut gibt Waerme an das kalte zurueckfliessende Blut ab (NABU; wissen.de 'Der Entenfuss-Waermetauscher'; Ducks Unlimited Canada; Cornell Lab, All About Birds); Entenfuesse bestehen vor allem aus Sehnen, Knochen und Gefaessen, mit wenig Muskeln (A-Z Animals; Audubon); Enten setzen sich hin und bedecken so die Beine, und sie stecken den Schnabel ins Rueckengefieder (Stanford Birds, Essay 'Temperature Regulation and Behavior'; U.S. Fish and Wildlife Service 'How do birds keep warm in the winter?'; Ducks Unlimited Canada). Zweiter Faktencheck 29.11.2026 (eigener Agent, Firecrawl, NABU und Cornell im Volltext): 'ohne Schmelzwasser frieren sie nicht fest' statt 'es kann nichts festfrieren', 'fast die ganze Waerme', Schildchen 'wenige Grad ueber 0', t-online als Quelle gestrichen. Bewusst weggelassen: dass kranke oder verletzte Tiere bei langem Frost doch einfrieren koennen (NABU), darum heisst es nie 'nie'. Nicht gesagt: Prozentzahl des Waermeverlusts.",
+ "scenes": [
+  {"type": "hook", "title": "Barfuß auf dem *Eis*?", "emoji": "🦆", "world": "b30Hook", "pause": 0.05, "lines": [
+   {"t": "Enten stehen stundenlang barfuß auf dem Eis.", "mood": "shock", "ev": "fest"},
+   {"t": "Warum frieren Enten auf dem Eis nicht fest?", "mood": "shock", "ev": "frage"},
+   {"t": "Am Ende weißt du, warum kalte Füße ihr bester Trick sind.", "mood": "happy", "ev": "loop"}]},
+  {"type": "tip", "num": "1", "title": "Eiskalte *Füße*", "path": [], "world": "b30Kalt", "pause": 0.4, "lines": [
+   {"t": "Erstens: Der Körper einer Ente ist rund 40 Grad warm.", "mood": "happy", "ev": "koerper"},
+   {"t": "Ihre Füße sind aber nur wenige Grad über null.", "mood": "shock", "ev": "fuss"},
+   {"t": "So taut das Eis unter ihnen nicht an. Und ohne Schmelzwasser frieren sie auch nicht fest.", "mood": "cool", "ev": "eis"}]},
+  {"type": "tip", "num": "2", "title": "Das *Wundernetz*", "path": [], "world": "b30Netz", "pause": 0.4, "lines": [
+   {"t": "Aber wie bleiben die Füße so kalt?", "mood": "happy", "ev": "rehook"},
+   {"t": "Zweitens: Im Bein liegen feine Adern ganz dicht nebeneinander. Das heißt Wundernetz.", "mood": "happy", "ev": "netz"},
+   {"t": "Das warme Blut auf dem Weg nach unten gibt seine Wärme an das kalte Blut ab, das zurückfließt.", "mood": "shock", "ev": "tausch"},
+   {"t": "So bleibt fast die ganze Wärme im Körper, und unten kommt nur kühles Blut an.", "mood": "cool", "ev": "bleibt"}]},
+  {"type": "tip", "num": "3", "title": "Noch mehr *Tricks*", "path": [], "world": "b30Trick", "pause": 0.4, "lines": [
+   {"t": "Und das ist noch nicht alles.", "mood": "shock", "ev": "rehook"},
+   {"t": "Drittens: Entenfüße bestehen vor allem aus Sehnen und Knochen, mit wenig Muskeln.", "mood": "happy", "ev": "sehnen"},
+   {"t": "Wird es richtig kalt, setzt sich die Ente einfach auf ihre Füße.", "mood": "shock", "ev": "sitz"},
+   {"t": "Und den Schnabel steckt sie ins Gefieder.", "mood": "cool", "ev": "schnabel"}]},
+  {"type": "outro", "title": "Ist halt ’ne *Einstellungssache*", "world": "b30Out", "pause": 0.05, "checks": ["Füße fast so kalt wie Eis", "Wundernetz hält die Wärme", "Zur Not: draufsetzen"], "lines": [
+   {"t": "Also: Entenfüße sind fast so kalt wie das Eis,", "mood": "cool", "ev": "c1"},
+   {"t": "das Wundernetz hält die Wärme im Körper", "mood": "happy", "ev": "c2"},
+   {"t": "und zur Not setzt sich die Ente einfach drauf.", "mood": "cool", "ev": "c3"},
+   {"t": "Bio verstehen?", "mood": "happy"},
+   {"t": "Ist halt ’ne Einstellungssache.", "mood": "wink", "ev": "save"}]}
+ ]
+}

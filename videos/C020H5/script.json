@@ -8,7 +8,7 @@
  "gagTag": "[gasps]",
  "gagDelay": 0,
  "gagZeile": 1,
- "quelle": "HOOK-PILOT Chemie (20.11.2026, Benedikt: Pilot pro Reihe, komplett wie P022H). Abweichungen von Skript 4 wie P022H: kein 'Chemie nie verstanden? / Gib mir 60 Sekunden.', Rehooks statt 'Erstens', Open Loop, keine Zusammenfassung, Loop-Ende. Fakten: Capsaicin ist der Hauptstoff der Schaerfe; es erhitzt den Mund nicht, sondern Rezeptoren melden dem Gehirn Hitze (The Conversation, Eldridge 2024, 'Why doesn't water help with spicy food?'). Capsaicin bindet an TRPV1, einen Schmerzrezeptor, der auch heisse Dinge meldet (Britannica, 'The science behind spicy foods'). Capsaicin ist hydrophob und mischt sich kaum mit Wasser, deshalb spuelt Wasser es schlecht weg; Eiswasser lindert nur kurz (The Conversation 2024). Milch: Fett und das Eiweiss Kasein nehmen Capsaicin auf (The Conversation 2024; Cleveland Clinic 2021). Studie Nolden, Lenart, Hayes 2019, Physiology and Behavior 208:112557, Penn State, 72 Personen: Milch am besten, Vollmilch und fettarme Milch gleich gut, Eiweiss vermutlich wichtiger als Fett. Alle Getraenke senkten das Brennen etwas, deshalb 'Wasser hilft kaum' statt 'hilft nicht'. Stand der Recherche: 20.11.2026. FASSUNG v2 (20.11.2026, Benedikt): Design bleibt dem Grundskript treu (keine Hook-Overlays wie Karten, Fragezeichen oder Blitz, Schluss mit drei Merksaetzen wie im Skript), nur Text und Sprechweise folgen dem Hook-Prinzip: Hook im ersten Satz, Themenfrage, Open Loop, Rehooks, Aufloesung des Open Loops in den Merksaetzen. 'Fach nie verstanden? / Gib mir 60 Sekunden.' entfaellt (Hook-Prinzip). Neu in v2: Sensor TRPV1 meldet auch echte heisse Dinge wie kochendes Wasser oder heisses Essen (Britannica, 'The science behind spicy foods'). Ein Schluck Oel waere wohl wirksam, aber nicht schmackhaft (The Conversation, Eldridge 2024). | H4/H5 (21.11.2026): Skript-4-Fassung, nur der Einstieg nach dem Hook-System. Fakten unverändert aus H2, Text nur umgestellt (Erstens/Zweitens/Drittens, kein Rehook). | H5: neu gebaut mit eigenem Küchen-Ort, Wissenschaftsmodus in Teil 1, Interaktion in Teil 2, eine Lupe in Teil 3. Faktencheck 27.11.2026 (eigener Agent, Gegenquellen Penn State 2019, The Conversation): \"ist wie Fett\" zu \"ist fettloeslich\".",
+ "quelle": "Zweiter Faktencheck 29.11.2026 (eigener Agent, Firecrawl): Nolden u. a. 2019: getestet wurde Magermilch, nicht fettarme Milch; Vollmilch, Magermilch und Kool-Aid lagen vorn, darum 'mit am besten'; Oel 'wuerde wohl' helfen. HOOK-PILOT Chemie (20.11.2026, Benedikt: Pilot pro Reihe, komplett wie P022H). Abweichungen von Skript 4 wie P022H: kein 'Chemie nie verstanden? / Gib mir 60 Sekunden.', Rehooks statt 'Erstens', Open Loop, keine Zusammenfassung, Loop-Ende. Fakten: Capsaicin ist der Hauptstoff der Schaerfe; es erhitzt den Mund nicht, sondern Rezeptoren melden dem Gehirn Hitze (The Conversation, Eldridge 2024, 'Why doesn't water help with spicy food?'). Capsaicin bindet an TRPV1, einen Schmerzrezeptor, der auch heisse Dinge meldet (Britannica, 'The science behind spicy foods'). Capsaicin ist hydrophob und mischt sich kaum mit Wasser, deshalb spuelt Wasser es schlecht weg; Eiswasser lindert nur kurz (The Conversation 2024). Milch: Fett und das Eiweiss Kasein nehmen Capsaicin auf (The Conversation 2024; Cleveland Clinic 2021). Studie Nolden, Lenart, Hayes 2019, Physiology and Behavior 208:112557, Penn State, 72 Personen: Milch am besten, Vollmilch und fettarme Milch gleich gut, Eiweiss vermutlich wichtiger als Fett. Alle Getraenke senkten das Brennen etwas, deshalb 'Wasser hilft kaum' statt 'hilft nicht'. Stand der Recherche: 20.11.2026. FASSUNG v2 (20.11.2026, Benedikt): Design bleibt dem Grundskript treu (keine Hook-Overlays wie Karten, Fragezeichen oder Blitz, Schluss mit drei Merksaetzen wie im Skript), nur Text und Sprechweise folgen dem Hook-Prinzip: Hook im ersten Satz, Themenfrage, Open Loop, Rehooks, Aufloesung des Open Loops in den Merksaetzen. 'Fach nie verstanden? / Gib mir 60 Sekunden.' entfaellt (Hook-Prinzip). Neu in v2: Sensor TRPV1 meldet auch echte heisse Dinge wie kochendes Wasser oder heisses Essen (Britannica, 'The science behind spicy foods'). Ein Schluck Oel waere wohl wirksam, aber nicht schmackhaft (The Conversation, Eldridge 2024). | H4/H5 (21.11.2026): Skript-4-Fassung, nur der Einstieg nach dem Hook-System. Fakten unverändert aus H2, Text nur umgestellt (Erstens/Zweitens/Drittens, kein Rehook). | H5: neu gebaut mit eigenem Küchen-Ort, Wissenschaftsmodus in Teil 1, Interaktion in Teil 2, eine Lupe in Teil 3. Faktencheck 27.11.2026 (eigener Agent, Gegenquellen Penn State 2019, The Conversation): \"ist wie Fett\" zu \"ist fettloeslich\".",
  "scenes": [
   {
    "type": "hook",
@@ -114,12 +114,12 @@
      "ev": "kasein"
     },
     {
-     "t": "In einer Studie wirkte Milch am besten, fettarme genauso gut wie Vollmilch.",
+     "t": "In einer Studie wirkte Milch mit am besten, Magermilch genauso gut wie Vollmilch.",
      "mood": "cool",
      "ev": "studie"
     },
     {
-     "t": "Ein Schluck Öl würde auch helfen, schmeckt aber keinem.",
+     "t": "Ein Schluck Öl würde wohl auch helfen, schmeckt aber kaum jemandem.",
      "mood": "cool",
      "ev": "oel"
     }
@@ -133,7 +133,7 @@
    "checks": [
     "Falscher Hitze-Alarm",
     "Wasser spült kaum weg",
-    "Milch löscht am besten"
+    "Milch löscht mit am besten"
    ],
    "lines": [
     {
@@ -147,7 +147,7 @@
      "ev": "c2"
     },
     {
-     "t": "und Milch löscht am besten.",
+     "t": "und Milch löscht mit am besten.",
      "mood": "cool",
      "ev": "c3"
     },

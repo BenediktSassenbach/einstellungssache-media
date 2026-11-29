@@ -74,7 +74,7 @@ function sci10(t, ev) { const pr = ev.press, le = ev.leucht, ho = ev.hoch; let s
   if (ho !== undefined) { const k = ease(cl(ho / .5)); s += '<g opacity="' + k.toFixed(2) + '"><rect x="620" y="895" width="290" height="70" rx="14" fill="#F4F6FB"/>' + svgT(765, 943, 'verglüht', 38, ST10) + '</g>'; }
   return s; }
 WORLD.p10Leucht = function (sc, ev, t, lt) { const bg = fuse33(hill10(t), sc, t, lt); const m = lab33(sc, t);
-  return W(bg + '<g opacity="' + m.toFixed(3) + '">' + lab33dots() + sci10(t, ev) + '</g>' + shade3(), slot(ev, [['press', 'Luft wird zusammengepresst'], ['leucht', 'Verdampft und leuchtet', 'hot'], ['hoch', 'In rund 80 bis 100 km']])); };
+  return W(bg + '<g opacity="' + m.toFixed(3) + '">' + lab33dots() + sci10(t, ev) + '</g>' + shade3(), slot(ev, [['press', 'Luft wird zusammengepresst'], ['leucht', 'Verdampft und leuchtet', 'hot'], ['hoch', 'In rund 80 bis 120 km']])); };
 WMASC.p10Leucht = (ev, t, lt) => { const le = ev.leucht; if (le !== undefined && le < 2.5) { const j = Math.sin(Math.PI * cl((le - .3) / .6)); return stay3([XF10, GF10 - 24 * Math.max(0, j)], 1, { r: -8 * Math.max(0, j), mood: 'shock' }); }
   if (ev.press !== undefined || ev.hoch !== undefined) return stay3([XF10, GF10], 1, { r: 2 * Math.sin(t * 2), mood: 'happy' });
   const k = cl(lt / .35); return stay3([lerp(XC10, XF10, ease(k)), lerp(GC10, GF10, k * k)], 1, { r: 10 * Math.sin(Math.PI * k), mood: 'happy' }); };
@@ -93,7 +93,7 @@ WORLD.p10Gem = function (sc, ev, t, lt) { const sp = ev.spur, ph = ev.phaet, na 
     for (let i = 0; i < 7; i++) { const a = (165 + i * 16) * Math.PI / 180, c = ((t * .45 + rnd(i + 80)) % 1); if (c > .7) continue; const d = 60 + 340 * c / .7; s += streak10(RX + Math.cos(a) * d, RY + Math.sin(a) * d, Math.cos(a), Math.sin(a), 140, k * Math.sin(Math.PI * c / .7), 4); } }
   if (ph !== undefined && na === undefined) { const k = ease(cl(ph / .5)); s += '<rect width="1080" height="1920" fill="#05071A" opacity="' + (.45 * k).toFixed(2) + '"/>' + lupeH(400, 860, 185, orbit10(t, cl((ph - .3) / .6)), k); }
   if (na !== undefined) { const k = back(cl(na / .6)); s += '<g transform="translate(330 1080) scale(' + k.toFixed(3) + ')"><rect x="-6" y="-10" width="12" height="80" fill="#5A3A26" stroke="' + ST10 + '" stroke-width="3"/><rect x="-110" y="-200" width="220" height="200" rx="14" fill="#F4F6FB" stroke="' + ST10 + '" stroke-width="5"/><rect x="-110" y="-200" width="220" height="56" rx="14" fill="#C62F3F"/>' + svgT(0, -158, 'Dezember', 32, '#fff') + svgT(0, -70, '13./14.', 54, ST10) + svgT(0, -24, 'nachts', 30, ST10) + '</g>'; }
-  return W(s + shade3(), slot(ev, [['spur', '4. bis 17. Dezember'], ['phaet', 'Vom Asteroiden Phaethon', 'hot'], ['nacht', 'Am meisten: 13./14.12.']])); };
+  return W(s + shade3(), slot(ev, [['spur', '4. bis 20. Dezember'], ['phaet', 'Vom Asteroiden Phaethon', 'hot'], ['nacht', 'Am meisten: 13./14.12.']])); };
 WMASC.p10Gem = (ev, t, lt) => { const rh = ev.rehook, na = ev.nacht, ph = ev.phaet;
   if (na !== undefined) { const j = Math.sin(Math.PI * cl((na - .3) / .7)); return stay3([XC10, GC10 - 30 * j], 1, { r: 8 * j, mood: 'happy' }); }
   if (ph !== undefined) return stay3([XC10, GC10], 1, { r: -8 + 3 * Math.sin(t * 2), mood: 'shock' });
@@ -105,4 +105,4 @@ WORLD.p10Out = function (sc, ev, t, lt) { const k = ease(cl(lt / .6)); let s = h
   return W(s + '<defs><linearGradient id="od10" x1="0" y1="0" x2="0" y2="1"><stop offset=".32" stop-color="#05071A" stop-opacity=".92"/><stop offset=".64" stop-color="#05071A" stop-opacity="0"/></linearGradient></defs><rect width="1080" height="1920" fill="url(#od10)" opacity="' + k.toFixed(2) + '"/>' + shade3()); };
 WMASC.p10Out = (ev, t, lt) => stay3([XC10 + 30 * Math.sin(Math.PI * cl((lt - 1) / 5)), GC10 - 8 * Math.abs(Math.sin(t * 7)) * (lt > 1 && lt < 6 ? 1 : 0)], 1, { r: 2 * Math.sin(t * 2), mood: ev.save !== undefined ? 'happy' : undefined });
 
-['p10Hook', 'p10Korn', 'p10Leucht', 'p10Gem', 'p10Out'].forEach(n => { const inner = WORLD[n]; WORLD[n] = (sc, ev, t, lt, E) => look3(inner(sc, ev, t, lt, E), sc, t, lt, AC10); });
+['p10Hook', 'p10Korn', 'p10Leucht', 'p10Gem', 'p10Out'].forEach(n => { const inner = WORLD[n]; WORLD[n] = (sc, ev, t, lt, E) => look3(polishZ(inner(sc, ev, t, lt, E), t, { licht: [165, 690, 300, '#C8D4FF', .45], dunst: [1240, 120, '#AFC0F0', .35], boden: 'glitzer', fg: 'schnee', dust: 0, vig: .5 }), sc, t, lt, AC10); });

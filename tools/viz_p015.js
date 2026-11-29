@@ -87,7 +87,7 @@ function sci15(t, ev) { const dr = ev.druck, la = ev.lahm, mi = ev.million; let 
     s += '<g opacity="' + k.toFixed(2) + '">' + svgT(250, 740, 'Licht', 40, '#FFF6C8', 'start') + '' + glowZ(250 + 600 * k, 785, 60, '#FFF6C8', .7) + '<rect x="250" y="760" width="' + (600 * k).toFixed(0) + '" height="50" rx="25" fill="#FFF6C8"/>' + svgT(250, 900, 'Schall', 40, '#FFE14D', 'start') + '<rect x="250" y="920" width="6" height="50" fill="#FFE14D"/>' + svgT(280, 960, 'winzig', 34, '#FFE14D', 'start') + '</g>'; }
   return s; }
 WORLD.p15Schall = function (sc, ev, t, lt) { const bg = fuse33(balc15(t), sc, t, lt); const m = lab33(sc, t);
-  return W(bg + '<g opacity="' + m.toFixed(3) + '">' + lab33dots() + sci15(t, ev) + '</g>' + shade3(), slot(ev, [['druck', 'Schall = Druckwelle'], ['lahm', 'Rund 330 m pro Sekunde', 'hot'], ['million', 'Licht: fast 1 Mio. Mal schneller']])); };
+  return W(bg + '<g opacity="' + m.toFixed(3) + '">' + lab33dots() + sci15(t, ev) + '</g>' + shade3(), slot(ev, [['druck', 'Schall = Druckwelle'], ['lahm', 'Rund 330 m pro Sekunde', 'hot'], ['million', 'Licht: rund 900.000 Mal schneller']])); };
 WMASC.p15Schall = (ev, t, lt) => { const la = ev.lahm; if (la !== undefined && ev.million === undefined) { const j = Math.sin(Math.PI * cl((la - .3) / .6)); return stay3([XF15, GF15 - 24 * Math.max(0, j)], 1, { r: -8 * Math.max(0, j), mood: 'shock' }); }
   if (ev.druck !== undefined || ev.million !== undefined) return stay3([XF15, GF15], 1, { r: 2 * Math.sin(t * 2), mood: 'happy' });
   const k = cl(lt / .35); return stay3([lerp(XC15, XF15, ease(k)), lerp(GC15, GF15, k * k)], 1, { r: 10 * Math.sin(Math.PI * k), mood: 'happy' }); };

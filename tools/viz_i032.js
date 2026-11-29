@@ -73,10 +73,10 @@ function nmap32(t, k, ph) { let s = '<defs><linearGradient id="lw32" x1="0" y1="
   s += '<path d="M-320 60 H320" stroke="#F4F6FB" stroke-width="8"/>'; // flache Flaeche
   for (let i = 0; i < 9; i++) { const x = -240 + i * 60, a = (ph > 0 ? 30 * Math.sin(i * 1.3 + t * 2) * cl(ph) : 0) * Math.PI / 180; s += '<path d="M' + x + ' 60 L' + (x + 90 * Math.sin(a)).toFixed(0) + ' ' + (60 - 90 * Math.cos(a)).toFixed(0) + '" stroke="#FFD23F" stroke-width="7" stroke-linecap="round"/><circle cx="' + (x + 90 * Math.sin(a)).toFixed(0) + '" cy="' + (60 - 90 * Math.cos(a)).toFixed(0) + '" r="9" fill="#FFD23F"/>';
     if (ph > .5 && Math.sin(a) > .3) s += '<circle cx="' + x + '" cy="60" r="' + (18 + 6 * Math.sin(t * 6 + i)).toFixed(0) + '" fill="#FFF6D8" opacity=".75"/>'; }
-  s += '<rect x="-210" y="150" width="420" height="64" rx="14" fill="#05071A"/>' + svgT(0, 194, ph > 0 ? 'Fläche bleibt flach' : 'Fläche', 34, '#F4F6FB'); return s; }
+  s += '<rect x="-210" y="150" width="420" height="64" rx="14" fill="#05071A"/>' + svgT(0, 194, ph > 0 ? 'Form bleibt gleich' : 'Fläche', 34, '#F4F6FB'); return s; }
 WORLD.i32Map = function (sc, ev, t, lt) { const ka = ev.karte, li = ev.licht, sp = ev.spar; let s = scene32(t, { amp: .3, grid: ka === undefined && ev.rehook !== undefined ? cl(lt / .6) : 0, dense: 1 });
   if (ka !== undefined) { const k = ease(cl(ka / .5)); s += '<rect width="1080" height="1920" fill="#05071A" opacity="' + (.4 * k).toFixed(2) + '"/>' + lupeH(560, 850, 190, nmap32(t, k, li !== undefined ? cl(li / .8) : 0), k); }
-  return fin32(s, ev, t, slot(ev, [['karte', 'Normal-Map: ein Bild'], ['licht', 'Verbiegt nur das Licht', 'hot'], ['spar', 'Viel Detail, wenig Rechnen']])); };
+  return fin32(s, ev, t, slot(ev, [['karte', 'Normal-Map: ein Bild'], ['licht', 'Ändert nur die Lichtrechnung', 'hot'], ['spar', 'Viel Detail, wenig Rechnen']])); };
 WMASC.i32Map = (ev, t, lt) => { const rh = ev.rehook, li = ev.licht;
   if (li !== undefined && ev.spar === undefined) { const j = Math.sin(Math.PI * cl((li - .4) / .6)); return stay3([XS32, GY32 - 18 * Math.max(0, j)], 1, { r: 10 * j, mood: 'shock' }); }
   if (rh !== undefined && ev.karte === undefined) { const k = cl(lt / .9); return stay3([XS32 + 40 * Math.sin(Math.PI * k), GY32], 1, { walk: k > .05 && k < .95 ? 1 : 0, r: 4 * Math.sin(Math.PI * k), mood: 'happy' }); }

@@ -14,7 +14,7 @@
   {"type": "tip", "num": "2", "title": "Der lange *Winter*", "path": [], "world": "b4Winter", "pause": 0.4, "lines": [
    {"t": "Doch der Einschlag war erst der Anfang.", "mood": "shock", "ev": "rehook"},
    {"t": "Zweitens: Staub, Ruß aus riesigen Bränden und Schwefel verdunkelten den Himmel.", "mood": "happy", "ev": "dunkel"},
-   {"t": "Es wurde kalt. Laut einer Studie konnten Pflanzen fast zwei Jahre lang kaum Photosynthese machen.", "mood": "shock", "ev": "pflanz"},
+   {"t": "Es wurde kalt. Laut einer Simulation konnten Pflanzen fast zwei Jahre lang kaum Photosynthese machen.", "mood": "shock", "ev": "pflanz"},
    {"t": "Ohne Pflanzen fehlte den Pflanzenfressern das Futter, und dann auch ihren Jägern.", "mood": "cool", "ev": "kette"}]},
   {"type": "tip", "num": "3", "title": "Und die *Vulkane*?", "path": [], "world": "b4Vulkan", "pause": 0.4, "lines": [
    {"t": "Aber es gab noch einen Verdächtigen.", "mood": "shock", "ev": "rehook"},

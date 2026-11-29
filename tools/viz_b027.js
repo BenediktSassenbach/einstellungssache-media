@@ -102,4 +102,4 @@ WORLD.b27out = function (sc, ev, t, lt) { const c1 = ev.c1, c2 = ev.c2, c3 = ev.
   return W(ff27(s + '<rect width="1080" height="1920" fill="#02030F" opacity=".3"/>' + shadeS())); };
 WMASC.b27out = (ev, t) => BIG3();
 
-['h27hand', 'b27a', 'b27b', 'b27c', 'b27out'].forEach(n => { const inner = WORLD[n]; WORLD[n] = (sc, ev, t, lt, E) => look3(inner(sc, ev, t, lt, E), sc, t, lt, '#A8E63C'); });
+['h27hand', 'b27a', 'b27b', 'b27c', 'b27out'].forEach(n => { const inner = WORLD[n]; WORLD[n] = (sc, ev, t, lt, E) => look3(polishZ(inner(sc, ev, t, lt, E), t, { licht: [640, 800, 560, '#A8E63C', .12], dust: '#DFF8B0', vig: .5 }), sc, t, lt, '#A8E63C'); });

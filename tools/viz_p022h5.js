@@ -117,4 +117,4 @@ WORLD.p5out = function (sc, ev, t, lt) { const sv = ev.save; const back5 = 1 - e
   return W(s + shade3()); };
 WMASC.p5out = (ev, t, lt) => { const d = ease(cl(lt / .7)), j = Math.sin(Math.PI * d); return stay3([lerp(XT5P, X5P - 40, d), GY5P - 30 * j], 1, { r: 0, mood: ev.save !== undefined ? 'happy' : undefined }); };
 
-['p5hook', 'p5wege', 'p5bass', 'p5test', 'p5out'].forEach(n => { const inner = WORLD[n]; WORLD[n] = (sc, ev, t, lt, E) => look3(inner(sc, ev, t, lt, E), sc, t, lt, AC5P); });
+['p5hook', 'p5wege', 'p5bass', 'p5test', 'p5out'].forEach(n => { const inner = WORLD[n]; WORLD[n] = (sc, ev, t, lt, E) => look3(polishZ(inner(sc, ev, t, lt, E), t, { licht: [648, 912, 420, '#FFF2D8', .3], licht2: [980, 620, 300, '#9FB8FF', .22], boden: 'pool', bodenCol: '#FFD9A0', fg: 'blatt', dust: '#FFF2D8' }), sc, t, lt, AC5P); });

@@ -151,7 +151,7 @@ WORLD.c5milch = function (sc, ev, t, lt) { const mi = ev.milch, ka = ev.kasein, 
   if (st !== undefined && oe === undefined) { s += pod5c(560, 1128, cl(st / .4)) + milk20(486, 1038, cl((st - .3) / .4), 'VOLL', '#5CB8FF') + milk20(634, 1038, cl((st - .5) / .4), 'FETTARM', '#9FD6FF') + chip3(560, 790, 'Studie 2019, 72 Leute', 34, '#FFE14D', ST5C, cl((st - 1.6) / .3)); }
   if (oe !== undefined) { s += oil20(615, T5C, cl(oe / .4));
     const w = cl((oe - 1) / .3); if (w > 0) for (let i = 0; i < 3; i++) s += '<path d="M' + (560 - i * 110 - 30 * Math.sin(t * 2 + i)) + ' ' + (T5C - 200 - i * 10) + ' q-16 -20 0 -40 q16 -20 0 -40" stroke="#B7E35A" stroke-width="6" fill="none" stroke-linecap="round" opacity="' + (w * (.5 + .5 * Math.sin(t * 5 + i))).toFixed(2) + '"/>'; }
-  return W(s + shade3(), slot(ev, [['milch', 'Was wirklich hilft: Milch', 'hot'], ['kasein', 'Fett + Kasein nehmen es auf'], ['studie', 'Fettarm = Vollmilch', 'hot'], ['oel', 'Öl hilft, schmeckt aber nicht']])); };
+  return W(s + shade3(), slot(ev, [['milch', 'Was wirklich hilft: Milch', 'hot'], ['kasein', 'Fett + Kasein nehmen es auf'], ['studie', 'Magermilch = Vollmilch', 'hot'], ['oel', 'Öl hilft, schmeckt aber nicht']])); };
 function mx5c(ev) { const mi = ev.milch, st = ev.studie, oe = ev.oel; if (oe !== undefined) return XC5C; if (st !== undefined) return XC5C;
   if (mi === undefined) return XC5C; return mi < 1.1 ? mv5c(XC5C, XF5C, mi / .6) : mv5c(XF5C, XC5C, (mi - 1.1) / .6); }
 WMASC.c5milch = (ev, t, lt) => { const mi = ev.milch, ka = ev.kasein, st = ev.studie, oe = ev.oel, x = mx5c(ev);
@@ -165,4 +165,4 @@ WMASC.c5milch = (ev, t, lt) => { const mi = ev.milch, ka = ev.kasein, st = ev.st
 WORLD.c5out = function (sc, ev, t, lt) { return W(kit5c(t, { noshelf: 1, hob: 0, panSink: 1 }) + milk20(615, T5C, 1, 'MILCH') + shade3()); };
 WMASC.c5out = (ev, t, lt) => stay3([mv5c(XC5C, XC5C, lt / .6), FY5C - 30 * Math.sin(Math.PI * cl(lt / .6))], S5C, { r: 2 * Math.sin(t * 2), mood: ev.save !== undefined ? 'happy' : undefined });
 
-['c5hook', 'c5alarm', 'c5wasser', 'c5milch', 'c5out'].forEach(n => { const inner = WORLD[n]; WORLD[n] = (sc, ev, t, lt, E) => look3(inner(sc, ev, t, lt, E), sc, t, lt, AC5C); });
+['c5hook', 'c5alarm', 'c5wasser', 'c5milch', 'c5out'].forEach(n => { const inner = WORLD[n]; WORLD[n] = (sc, ev, t, lt, E) => look3(polishZ(inner(sc, ev, t, lt, E), t, { licht: [470, 1350, 520, '#FFD9E8', .22], boden: 'pool', bodenCol: '#FFC0E0', fg: 'blatt', dust: '#FFE0F0' }), sc, t, lt, AC5C); });
