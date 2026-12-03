@@ -241,4 +241,31 @@ def B030():  # Ente rutscht aufs Eis: Schlittern, dann ein kurzes, tiefes Quaken
     for k0 in (.02, .3):
         k = int(k0 * SR); m = int(.2 * SR); tt = np.arange(m) / SR; f = np.linspace(520, 380, m); q[k:k + m] += np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * (.6 + .4 * np.sin(2 * np.pi * 70 * tt)) * np.exp(-tt * 9)
     save('B030_1.wav', norm(lp(q, .25) * env(len(t), .003, .2), .32))
+def P011():  # Bus-Brummen schwillt an, dann Kopfhoerer auf: Brummen faellt ab, kurzer Ding
+    d = .7; t = T(d); x = np.sin(2 * np.pi * 70 * t) * (.6 + .4 * np.sin(2 * np.pi * 6 * t)); save('P011_0.wav', norm(x * env(len(t), .3, .05), .3))
+    d = 1.0; t = T(d); f = np.linspace(80, 30, len(t)); x = np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 3); save('P011_1.wav', norm(x * env(len(t), .01, .3), .28) + ding_(1.0, 880, .15)[:len(t)])
+def P029():  # Tuer auf, kalter Wind, dann Brille beschlaegt (weiches Zischen)
+    save('P029_0.wav', wind_(.6, .22)); save('P029_1.wav', sweep_(.8, 3000, 1800, .18, .9))
+def P030():  # Schneeball fliegt (Sausen), dann weicher Schnee-Plumps
+    save('P030_0.wav', sweep_(.4, 500, 1200, .18, .6)); save('P030_1.wav', boom_(.7, 160, .3, .2))
+def C014():  # Wasserstrahl, dann fettiges Quietschen
+    save('C014_0.wav', norm(hp(noise(int(SR * .6)), .2) * env(int(SR * .6), .05, .1), .18)); save('C014_1.wav', sweep_(.5, 1400, 900, .2, .1))
+def C022():  # Klopfen auf harte Avocado (Klonk), dann weiches Plopp
+    d = .3; save('C022_0.wav', norm(clicks_(d, 2, 500, 60, .12) * env(len(T(d)), .002, .05), .3)); save('C022_1.wav', boom_(.6, 200, .25, 0))
+def C027():  # Papier reisst (Auspacken), dann ein ueberraschtes Ding nach unten
+    save('C027_0.wav', norm(hp(noise(int(SR * .5)), .3) * env(int(SR * .5), .02, .1), .16)); save('C027_1.wav', sweep_(.6, 900, 500, .2, 0))
+def I019():  # Klick auf den Knopf, dann Schwarm-Wusch
+    d = .2; save('I019_0.wav', norm(clicks_(d, 1, 1800, 220, .1) * env(len(T(d)), .002, .05), .25)); save('I019_1.wav', wind_(1.0, .22))
+def I023():  # Nachricht saust los, dann ein Auge (tiefer Doppelton)
+    save('I023_0.wav', sweep_(.4, 700, 1800, .18, .3)); save('I023_1.wav', ding_(1.2, 196, .25))
+def I020():  # Blubbern, dann Satellit faellt weg (Piep nach unten)
+    save('I020_0.wav', norm(lp(noise(int(SR * .6)), .03) * env(int(SR * .6), .05, .2), .2)); save('I020_1.wav', sweep_(.6, 1500, 400, .2, 0))
+def I033():  # Sonne geht unter (weicher Abwaertsklang), dann Regen setzt ein
+    save('I033_0.wav', sweep_(.8, 900, 300, .16, 0)); save('I033_1.wav', norm(hp(noise(int(SR * 1.6)), .25) * env(int(SR * 1.6), .3, .5), .14))
+def B015():  # Ziehen am Knochen (Knarzen), dann Knack
+    save('B015_0.wav', sweep_(.6, 200, 320, .18, .5)); save('B015_1.wav', norm(clicks_(.2, 2, 2200, 300, .05) * env(len(T(.2)), .001, .05), .35))
+def B003():  # Zwei Dinos rennen (Trampeln), dann verfehlen sich (Wusch)
+    d = .7; save('B003_0.wav', norm(clicks_(d, 8, 120, 40, .085) * env(len(T(d)), .05, .05), .3)); save('B003_1.wav', wind_(.6, .22))
+def B010():  # Zitrone: Schlecken, dann saures Quietschen
+    save('B010_0.wav', norm(lp(noise(int(SR * .3)), .1) * env(int(SR * .3), .02, .1), .16)); save('B010_1.wav', sweep_(.5, 1200, 2400, .2, 0))
 for a in sys.argv[1:]: globals()[a]()

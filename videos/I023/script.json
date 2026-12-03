@@ -1,0 +1,160 @@
+{
+ "serie": "Informatik",
+ "kostuem": "hacker",
+ "accent": "#2EE6A0",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "I023",
+ "titel": "Kann jemand deine Chats mitlesen?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4 mit Look-Regeln. Stumme Demo v1 (3.12.2026). Kostuem I1 Hacker-Hoodie. Ort eigens gebaut: Postamt der Daten (Serverhalle mit Foerderband). FAKTEN (Faktencheck 3.12.2026, eigener Agent): WhatsApp, Signal und iMessage verschluesseln Ende zu Ende auf dem Geraet, Anbieter liest keinen Inhalt; je nach App sieht der Anbieter Metadaten, Signal speichert fast nichts (signal.org/bigbrother); WhatsApp-Backup muss Ende zu Ende extra eingeschaltet werden (WhatsApp Blog 'End-to-end encrypted backups'); iCloud-Backup ohne Erweiterten Datenschutz nicht Ende zu Ende (Apple Support 102651). Korrigiert: 'eure eigenen Geraete', 'je nach App', 'auf dem entsperrten Handy wieder lesbar', Outro 'keinen Inhalt'.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Wer liest *mit*?",
+   "emoji": "🔐",
+   "world": "i23Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Deine Nachricht läuft über fremde Server, bevor sie ankommt.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Kann jemand deine Chats mitlesen?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, wo die echte Schwachstelle sitzt.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Das *Schloss*",
+   "path": [],
+   "world": "i23Schloss",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: WhatsApp, Signal und iMessage verschlüsseln Ende zu Ende.",
+     "mood": "happy",
+     "ev": "e2e"
+    },
+    {
+     "t": "Deine Nachricht wird schon auf deinem Handy verschlossen.",
+     "mood": "cool",
+     "ev": "zu"
+    },
+    {
+     "t": "Nur eure eigenen Geräte haben die Schlüssel, um sie zu öffnen.",
+     "mood": "shock",
+     "ev": "schluessel"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Der *Server*",
+   "path": [],
+   "world": "i23Server",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber was sieht der Server?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Er leitet nur Zeichensalat weiter. Selbst der Anbieter kann den Inhalt nicht lesen.",
+     "mood": "happy",
+     "ev": "salat"
+    },
+    {
+     "t": "Je nach App sieht er aber, wer wem wann schreibt.",
+     "mood": "shock",
+     "ev": "meta"
+    }
+   ],
+   "labor": [
+    1,
+    2
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Die *Schwachstelle*",
+   "path": [],
+   "world": "i23Schwach",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und jetzt die eigentliche Lücke.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Auf dem entsperrten Handy sind die Nachrichten wieder lesbar.",
+     "mood": "happy",
+     "ev": "offen"
+    },
+    {
+     "t": "Wer dein entsperrtes Handy in der Hand hat, liest alles.",
+     "mood": "shock",
+     "ev": "hand"
+    },
+    {
+     "t": "Und Backups in der Cloud musst du oft extra Ende zu Ende verschlüsseln.",
+     "mood": "cool",
+     "ev": "backup"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "i23Out",
+   "pause": 0.05,
+   "checks": [
+    "Ende-zu-Ende-Schloss",
+    "Server sieht nur Salat",
+    "Lücke: Handy und Backup"
+   ],
+   "lines": [
+    {
+     "t": "Also: Die Nachricht wird auf dem Handy verschlossen,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "der Server sieht keinen Inhalt",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und die Lücke sind Handy und Backup.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Informatik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

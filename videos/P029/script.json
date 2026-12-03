@@ -1,0 +1,166 @@
+{
+ "serie": "Physik",
+ "kostuem": "professor",
+ "accent": "#5CE1FF",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "P029",
+ "titel": "Warum beschlägt deine Brille im Winter?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4 mit Look-Regeln. Stumme Demo v1 (3.12.2026). Kostuem P1 Professor. Ort eigens gebaut: Hausflur im Winter, Tuer zur Kaelte, dann Badezimmer. FAKTEN (Faktencheck 3.12.2026, eigener Agent): Hoechstmenge an Wasserdampf haengt von der Temperatur ab, an kalter Flaeche Abkuehlung unter den Taupunkt, Kondensation zu Troepfchen, Badspiegel nach dem Duschen dasselbe, warmes Glas laesst die Troepfchen verdunsten (Studyflix 'Taupunkt'; Baunetz Wissen 'Kondensat'; energiesparhaus.at 'Taupunkt'). Korrigiert: nicht 'Luft traegt/haelt Wasser' (Fehlvorstellung), sondern 'in warmer Luft kann viel stecken' und 'passt nicht mehr hinein'.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Brille *weiß*?",
+   "emoji": "👓",
+   "world": "p29Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Aus der Kälte rein, und deine Brille ist weiß.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Warum beschlägt deine Brille im Winter?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, was dein Badspiegel damit zu tun hat.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Wasser in der *Luft*",
+   "path": [],
+   "world": "p29Luft",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: In der Luft steckt unsichtbarer Wasserdampf.",
+     "mood": "happy",
+     "ev": "dampf"
+    },
+    {
+     "t": "In warmer Luft kann viel davon stecken.",
+     "mood": "cool",
+     "ev": "warm"
+    },
+    {
+     "t": "In kalter Luft nur wenig.",
+     "mood": "shock",
+     "ev": "kalt"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Das kalte *Glas*",
+   "path": [],
+   "world": "p29Glas",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber woher kommen die Tropfen?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Draußen ist deine Brille kalt geworden.",
+     "mood": "happy",
+     "ev": "kaltglas"
+    },
+    {
+     "t": "Drinnen kühlt die warme Luft direkt am Glas stark ab. Dann passt der Dampf nicht mehr hinein.",
+     "mood": "shock",
+     "ev": "kuehl"
+    },
+    {
+     "t": "Er wird zu winzigen Tröpfchen. Das heißt Kondensation.",
+     "mood": "cool",
+     "ev": "tropfen"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Der *Badspiegel*",
+   "path": [],
+   "world": "p29Bad",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und das kennst du auch aus dem Bad.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Nach dem Duschen ist die Luft warm und voller Dampf. Der Spiegel ist kühler.",
+     "mood": "happy",
+     "ev": "dusche"
+    },
+    {
+     "t": "Also beschlägt er genauso.",
+     "mood": "shock",
+     "ev": "spiegel"
+    },
+    {
+     "t": "Wird das Glas warm, verdunsten die Tröpfchen wieder.",
+     "mood": "cool",
+     "ev": "weg"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "p29Out",
+   "pause": 0.05,
+   "checks": [
+    "Warme Luft: viel Dampf",
+    "Kaltes Glas macht Tropfen",
+    "Badspiegel: dasselbe"
+   ],
+   "lines": [
+    {
+     "t": "Also: In warmer Luft steckt viel Wasserdampf,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "am kalten Glas wird er zu Tröpfchen",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und im Bad passiert genau dasselbe.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Physik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

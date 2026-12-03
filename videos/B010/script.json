@@ -1,0 +1,151 @@
+{
+ "serie": "Bio",
+ "kostuem": "skelett",
+ "accent": "#A8E63C",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "B010",
+ "titel": "Schmeckst du süß wirklich nur vorne auf der Zunge?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT ANATOMIE mit Look-Regeln. Stumme Demo v1 (3.12.2026). Kostuem Skelett. Ort: Bio-Saal mit Tafel, Schulskelett. Grenze: erklaeren ja, raten nein. FAKTEN (Faktencheck 3.12.2026, eigener Agent): alle fuenf Geschmacksrichtungen ueberall, wo Geschmacksknospen sitzen, nur kleine Schwellenunterschiede; einige Tausend Knospen, meist in Papillen; jede Knospe mit Zellen fuer alle Richtungen (Spence 2022, PMC8956797; Smithsonian/Munger 2017); Haenig 1901 'Zur Psychophysik des Geschmackssinnes' (Philosophische Studien, Leipzig); Boring 1942 'Sensation and Perception in the History of Experimental Psychology' zeichnete die Werte neu, andere deuteten feste Zonen hinein (Wikipedia 'Tongue map'). Korrigiert: Boring behauptete selbst keine Zonen; 'Missverstaendnis' statt 'Uebersetzungsfehler'.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Die *Zungenkarte*",
+   "emoji": "👅",
+   "world": "b10Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "In der Schule hieß es: Süß schmeckst du vorne, bitter hinten.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Stimmt die Zungenkarte überhaupt?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, woher der Irrtum kommt.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Überall *alles*",
+   "path": [],
+   "world": "b10Alles",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Nein, die Karte ist falsch.",
+     "mood": "happy",
+     "ev": "falsch"
+    },
+    {
+     "t": "Süß, sauer, salzig, bitter und umami schmeckst du überall, wo Geschmacksknospen sitzen.",
+     "mood": "shock",
+     "ev": "ueberall"
+    },
+    {
+     "t": "Kleine Unterschiede gibt es, aber keine festen Zonen.",
+     "mood": "cool",
+     "ev": "zonen"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Die *Knospen*",
+   "path": [],
+   "world": "b10Knospe",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber wo sitzen die Knospen?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Deine Zunge hat einige Tausend Geschmacksknospen, die meisten in kleinen Hügeln, den Papillen.",
+     "mood": "happy",
+     "ev": "papille"
+    },
+    {
+     "t": "In jeder Knospe stecken Sinneszellen für mehrere Geschmacksrichtungen.",
+     "mood": "shock",
+     "ev": "zellen"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Der *Irrtum*",
+   "path": [],
+   "world": "b10Irrtum",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und woher kommt dann die Karte?",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Ein deutscher Forscher maß 1901 nur kleine Unterschiede in der Empfindlichkeit.",
+     "mood": "happy",
+     "ev": "1901"
+    },
+    {
+     "t": "Ein amerikanisches Buch zeichnete seine Werte 1942 neu, und andere lasen daraus feste Zonen.",
+     "mood": "shock",
+     "ev": "buch"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "b10Out",
+   "pause": 0.05,
+   "checks": [
+    "Keine festen Zonen",
+    "Jede Knospe: alle Richtungen",
+    "Falsch gelesene Grafik"
+   ],
+   "lines": [
+    {
+     "t": "Also: Alles schmeckst du überall,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "jede Knospe kann mehrere Richtungen",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und die Karte ist ein altes Missverständnis.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Bio verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

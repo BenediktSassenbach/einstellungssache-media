@@ -1,0 +1,146 @@
+{
+ "serie": "Bio",
+ "kostuem": "dinoforscher",
+ "accent": "#A8E63C",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "B003",
+ "titel": "Haben T. rex und Stegosaurus je gegeneinander gekämpft?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "DINO-SKRIPT mit Look-Regeln. Stumme Demo v1 (3.12.2026). Kostuem B1 Dino-Forscher. Ort eigens gebaut: Kino-Leinwand, dann Zeitstrahl durch die Urzeit. Stegosaurus und Tyrannosaurier als gezeichnete Figuren. FAKTEN (Faktencheck 3.12.2026, eigener Agent): Stegosaurus rund 155 bis 145 Mio. Jahre, spaetes Jura; Tyrannosaurus 68 bis 66 Mio. Jahre, Ende der Kreidezeit; Abstand rund 80 Mio. Jahre, T. rex naeher an heute (AMNH '11 Questions About Stegosaurus'; Smithsonian 'On Dinosaur Time'; NHMU 'Stegosaurus'). Korrigiert: 'rund 80' statt 'ueber 80'.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Der große *Kampf*?",
+   "emoji": "🦖",
+   "world": "b03Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Im Film kämpfen sie. In echt sind sie sich nie begegnet.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Haben T. rex und Stegosaurus je gekämpft?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, wer näher an dir lebte.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Der *Stegosaurus*",
+   "path": [],
+   "world": "b03Steg",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Der Stegosaurus lebte vor rund 150 Millionen Jahren, im späten Jura.",
+     "mood": "happy",
+     "ev": "zeit"
+    },
+    {
+     "t": "Er trug große Platten auf dem Rücken und Stacheln am Schwanz.",
+     "mood": "cool",
+     "ev": "platten"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Der *T. rex*",
+   "path": [],
+   "world": "b03Rex",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber wann kam der T. rex?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Der Tyrannosaurus lebte erst vor rund 68 bis 66 Millionen Jahren, ganz am Ende der Kreidezeit.",
+     "mood": "happy",
+     "ev": "zeit"
+    },
+    {
+     "t": "Zwischen den beiden liegen also rund 80 Millionen Jahre.",
+     "mood": "shock",
+     "ev": "luecke"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Näher an *dir*",
+   "path": [],
+   "world": "b03Dir",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und jetzt wird es verrückt.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Vom T. rex bis heute sind es rund 66 Millionen Jahre.",
+     "mood": "happy",
+     "ev": "heute"
+    },
+    {
+     "t": "Der T. rex lebte also näher an deiner Zeit als an der des Stegosaurus.",
+     "mood": "shock",
+     "ev": "naeher"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "b03Out",
+   "pause": 0.05,
+   "checks": [
+    "Stegosaurus: rund 150 Mio.",
+    "T. rex: rund 66 Mio.",
+    "T. rex näher an dir"
+   ],
+   "lines": [
+    {
+     "t": "Also: Der Stegosaurus lebte im Jura,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "der T. rex rund 80 Millionen Jahre später",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und der lebte näher an dir als am Stegosaurus.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Bio verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

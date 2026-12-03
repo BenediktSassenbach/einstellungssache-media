@@ -1,0 +1,166 @@
+{
+ "serie": "Physik",
+ "kostuem": "professor",
+ "accent": "#5CE1FF",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "P030",
+ "titel": "Warum ist Schnee weiß?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4 mit Look-Regeln. Stumme Demo v1 (3.12.2026). Kostuem P1 Professor. Ort eigens gebaut: verschneiter Park am Abend. FAKTEN (Faktencheck 3.12.2026, eigener Agent): Schnee aus Eiskristallen mit viel Luft, Licht wird an den Grenzflaechen Eis/Luft immer wieder umgelenkt, fast alles kommt zurueck, alle Farben etwa gleich stark, darum weiss; Eis schluckt rotes Licht etwas staerker, tief im Schnee fehlt mehr Rot, tiefe Loecher wirken blau (Geophysical Institute UAF 'Blue Snow and Ice'; Live Science 'Why is snow white?'). Korrigiert: 'schimmert' statt 'leuchtet', 'fast das ganze Licht'.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Warum *weiß*?",
+   "emoji": "❄️",
+   "world": "p30Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Eis ist durchsichtig. Schnee ist gefrorenes Wasser. Trotzdem ist er weiß.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Warum ist Schnee weiß?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum ein Loch im Schnee blau schimmert.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Lauter *Kristalle*",
+   "path": [],
+   "world": "p30Krist",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Schnee besteht aus unzähligen winzigen Eiskristallen.",
+     "mood": "happy",
+     "ev": "krist"
+    },
+    {
+     "t": "Dazwischen steckt jede Menge Luft.",
+     "mood": "cool",
+     "ev": "luft"
+    },
+    {
+     "t": "Jeder einzelne Kristall ist durchsichtig wie Eis.",
+     "mood": "shock",
+     "ev": "klar"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Licht im *Zickzack*",
+   "path": [],
+   "world": "p30Zick",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber wie wird daraus Weiß?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: An jeder Grenze zwischen Eis und Luft wird das Licht ein Stück umgelenkt.",
+     "mood": "happy",
+     "ev": "knick"
+    },
+    {
+     "t": "In der Schneedecke passiert das immer wieder, bis fast das ganze Licht in alle Richtungen zurückkommt.",
+     "mood": "shock",
+     "ev": "zick"
+    },
+    {
+     "t": "Dabei bleiben alle Farben fast gleich stark. Alle Farben zusammen sehen wir als Weiß.",
+     "mood": "cool",
+     "ev": "weiss"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Blau in der *Tiefe*",
+   "path": [],
+   "world": "p30Blau",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und jetzt das Blau vom Anfang.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Eis schluckt rotes Licht ein bisschen stärker als blaues.",
+     "mood": "happy",
+     "ev": "rot"
+    },
+    {
+     "t": "Je tiefer das Licht in den Schnee geht, desto mehr Rot fehlt.",
+     "mood": "shock",
+     "ev": "tief"
+    },
+    {
+     "t": "Darum schimmert ein tiefes Loch im Schnee bläulich.",
+     "mood": "cool",
+     "ev": "loch"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "p30Out",
+   "pause": 0.05,
+   "checks": [
+    "Kristalle und Luft",
+    "Licht im Zickzack: Weiß",
+    "Tief drin: Blau"
+   ],
+   "lines": [
+    {
+     "t": "Also: Schnee ist voller Kristalle und Luft,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "das Licht wird kreuz und quer zurückgeworfen",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und tief im Schnee bleibt Blau übrig.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Physik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

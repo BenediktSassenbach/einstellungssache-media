@@ -1,0 +1,160 @@
+{
+ "serie": "Informatik",
+ "kostuem": "gamer",
+ "accent": "#7C5CFF",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "I033",
+ "titel": "Wie machen Spiele Tag, Nacht und Wetter?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4 mit Look-Regeln, Spiele allgemein (keine Aussage ueber ein bestimmtes Spiel). Stumme Demo v1 (3.12.2026). Kostuem I2 Gamer-Headset. Ort eigens gebaut: Spielstadt am Hafen, Tag bis Regennacht. FAKTEN (Faktencheck 3.12.2026, eigener Agent): Tageszeit-Systeme mit beschleunigter Spieluhr (Unreal Engine 'Day Sequence'); Wetter oft als Zustaende mit Ueberblendung; nasse Materialien dunkler und glaenzender (Jensen u. a. 1999 'Rendering of Wet Materials', Stanford); Technik in Spielen (fxguide). Korrigiert: 'viele Spiele', 'oft ... festen Zustaenden' statt 'springt'.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Tag und *Nacht*",
+   "emoji": "🌦️",
+   "world": "i33Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Im Spiel geht die Sonne unter, dann glänzen die Straßen im Regen.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Wie machen Spiele Tag, Nacht und Wetter?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum nasse Straßen so glänzen.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Eine *Spieluhr*",
+   "path": [],
+   "world": "i33Uhr",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Viele Spiele haben eine eigene Uhr, die viel schneller läuft als deine.",
+     "mood": "happy",
+     "ev": "uhr"
+    },
+    {
+     "t": "Nach ihr wandert die Sonne über den Himmel.",
+     "mood": "cool",
+     "ev": "sonne"
+    },
+    {
+     "t": "Mit dem Sonnenstand ändern sich Lichtfarbe, Schatten und Himmel.",
+     "mood": "shock",
+     "ev": "farbe"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Wetter auf *Abruf*",
+   "path": [],
+   "world": "i33Wetter",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber wie kommt der Regen dazu?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Oft wechselt das Wetter zwischen festen Zuständen wie klar, bewölkt oder Regen.",
+     "mood": "happy",
+     "ev": "zustand"
+    },
+    {
+     "t": "Beim Wechsel blendet das Spiel Himmel, Licht und Regen langsam ineinander.",
+     "mood": "shock",
+     "ev": "blend"
+    }
+   ],
+   "labor": [
+    1,
+    2
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Nasser *Glanz*",
+   "path": [],
+   "world": "i33Glanz",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und jetzt die nassen Straßen.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Bei Regen macht das Spiel Oberflächen dunkler und glatter.",
+     "mood": "happy",
+     "ev": "nass"
+    },
+    {
+     "t": "Glatte Flächen spiegeln mehr. Darum glänzt der Asphalt.",
+     "mood": "shock",
+     "ev": "glanz"
+    },
+    {
+     "t": "Und in Pfützen siehst du Lichter und Himmel gespiegelt.",
+     "mood": "cool",
+     "ev": "pfuetze"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "i33Out",
+   "pause": 0.05,
+   "checks": [
+    "Eigene Spieluhr",
+    "Wetter blendet über",
+    "Nass heißt glatt und glänzend"
+   ],
+   "lines": [
+    {
+     "t": "Also: Eine Spieluhr lenkt die Sonne,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "das Wetter wird weich übergeblendet",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und nasse Flächen spiegeln mehr.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Informatik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

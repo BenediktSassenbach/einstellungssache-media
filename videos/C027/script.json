@@ -1,0 +1,166 @@
+{
+ "serie": "Chemie",
+ "kostuem": "labor",
+ "accent": "#FF6BD6",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "C027",
+ "titel": "Warum wird Schokolade weiß?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4 mit Look-Regeln. Stumme Demo v1 (3.12.2026). Kostuem C1 Laborkittel. Ort eigens gebaut: Wohnzimmer im Advent mit Adventskalender und Heizung. FAKTEN (Faktencheck 3.12.2026, eigener Agent): Fettreif durch Waerme oder schwankende Temperatur, Kakaobutter wandert an die Oberflaeche; Zuckerreif durch Kondenswasser, das Zucker loest und als Kristalle zurueckbleibt; beides kein Schimmel, unbedenklich, nur das Aussehen leidet; kuehl (rund 12 bis 20 Grad) und trocken lagern (LGL Bayern 'Schokolade'; AGES 'Schokolade'). Korrigiert: Temperaturschwankung ergaenzt, 'schmilzt nicht so zart' ersetzt durch 'sieht nicht mehr so schoen aus'.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Schoko *weiß*?",
+   "emoji": "🍫",
+   "world": "c27Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Die Schokolade aus dem Schrank hat einen weißen Schleier. Ist sie schlecht?",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Warum wird Schokolade weiß?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, ob du sie noch essen kannst.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Fett *wandert*",
+   "path": [],
+   "world": "c27Fett",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Oft ist es Fett.",
+     "mood": "happy",
+     "ev": "fett"
+    },
+    {
+     "t": "Wird Schokolade zu warm oder schwankt die Temperatur, wandert Kakaobutter an die Oberfläche.",
+     "mood": "shock",
+     "ev": "wandert"
+    },
+    {
+     "t": "Dort wird sie wieder fest, als grauweißer Schleier. Das heißt Fettreif.",
+     "mood": "cool",
+     "ev": "reif"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Zucker *blüht*",
+   "path": [],
+   "world": "c27Zucker",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber es gibt noch einen zweiten Weg.",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Kommt kalte Schokolade ins Warme, beschlägt sie mit feinen Wassertröpfchen.",
+     "mood": "happy",
+     "ev": "beschlag"
+    },
+    {
+     "t": "Das Wasser löst Zucker an der Oberfläche.",
+     "mood": "shock",
+     "ev": "loest"
+    },
+    {
+     "t": "Trocknet es, bleiben weiße Zuckerkristalle zurück. Das heißt Zuckerreif.",
+     "mood": "cool",
+     "ev": "kristall"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Noch *essbar*?",
+   "path": [],
+   "world": "c27Essbar",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und jetzt die Frage vom Anfang.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Beides ist kein Schimmel und gilt als unbedenklich.",
+     "mood": "happy",
+     "ev": "ok"
+    },
+    {
+     "t": "Sie sieht nur nicht mehr so schön aus.",
+     "mood": "shock",
+     "ev": "zart"
+    },
+    {
+     "t": "Lagere Schokolade kühl, trocken und ohne große Temperaturwechsel.",
+     "mood": "cool",
+     "ev": "lager"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "c27Out",
+   "pause": 0.05,
+   "checks": [
+    "Fettreif: Kakaobutter",
+    "Zuckerreif: Kristalle",
+    "Kein Schimmel"
+   ],
+   "lines": [
+    {
+     "t": "Also: Wird sie warm, wandert Fett nach oben,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "Feuchtigkeit hinterlässt Zuckerkristalle",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und essen kannst du sie trotzdem.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Chemie verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

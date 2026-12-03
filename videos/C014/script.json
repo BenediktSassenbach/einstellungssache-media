@@ -1,0 +1,165 @@
+{
+ "serie": "Chemie",
+ "kostuem": "molekuel",
+ "accent": "#FF6BD6",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "C014",
+ "titel": "Wie bekommt Seife Fett ab?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4 mit Look-Regeln. Stumme Demo v1 (3.12.2026). Kostuem C3 Molekuel-Antenne. Ort eigens gebaut: Kueche mit Spuele und Pfanne. FAKTEN (Faktencheck 3.12.2026, eigener Agent): Fett und Wasser mischen sich nicht; Seifenteilchen mit wasserliebendem Kopf und fettliebendem Schwanz; Mizelle mit Schwaenzen innen, Koepfen aussen, wird vom Wasser weggespuelt (Britannica 'How does soap work?'; OpenStax Organic Chemistry 27.2 'Soap'; PopSci 'A chemist explains soap').",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Seife gegen *Fett*",
+   "emoji": "🧼",
+   "world": "c14Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Nur Wasser, und deine Hände bleiben fettig.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Wie bekommt Seife Fett ab?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum das Fett mit dem Wasser einfach wegläuft.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Wasser *perlt ab*",
+   "path": [],
+   "world": "c14Perlt",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Fett und Wasser mischen sich nicht.",
+     "mood": "happy",
+     "ev": "mischen"
+    },
+    {
+     "t": "Wasser läuft einfach am Fett vorbei.",
+     "mood": "cool",
+     "ev": "perlt"
+    },
+    {
+     "t": "Das Fett bleibt auf der Haut kleben.",
+     "mood": "shock",
+     "ev": "kleben"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Zwei *Enden*",
+   "path": [],
+   "world": "c14Enden",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber Seife kann beides.",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Ein Seifenteilchen hat einen Kopf, der Wasser mag, und einen langen Schwanz, der Fett mag.",
+     "mood": "happy",
+     "ev": "teil"
+    },
+    {
+     "t": "Die Schwänze stecken sich ins Fett, die Köpfe bleiben im Wasser.",
+     "mood": "shock",
+     "ev": "stecken"
+    }
+   ],
+   "labor": [
+    1,
+    2
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Fett im *Päckchen*",
+   "path": [],
+   "world": "c14Paeck",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und dann wird das Fett eingepackt.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Viele Seifenteilchen umringen ein Fetttröpfchen. Schwänze innen, Köpfe außen.",
+     "mood": "happy",
+     "ev": "ring"
+    },
+    {
+     "t": "So eine Kugel heißt Mizelle.",
+     "mood": "shock",
+     "ev": "mizelle"
+    },
+    {
+     "t": "Außen hat sie nur wasserfreundliche Köpfe, darum spült das Wasser sie einfach weg.",
+     "mood": "cool",
+     "ev": "weg"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "c14Out",
+   "pause": 0.05,
+   "checks": [
+    "Fett und Wasser: kein Mix",
+    "Seife: Kopf und Schwanz",
+    "Mizelle wird weggespült"
+   ],
+   "lines": [
+    {
+     "t": "Also: Fett und Wasser mischen sich nicht,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "Seifenteilchen packen beides an",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und als Mizelle spült das Wasser das Fett weg.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Chemie verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

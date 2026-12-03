@@ -1,0 +1,155 @@
+{
+ "serie": "Informatik",
+ "kostuem": "hacker",
+ "accent": "#2EE6A0",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "I019",
+ "titel": "Was passiert, wenn du „Alle akzeptieren“ drückst?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4 mit Look-Regeln. Stumme Demo v1 (3.12.2026). Kostuem I1 Hacker-Hoodie. Ort eigens gebaut: Schreibtisch mit Laptop und Cookie-Banner. FAKTEN (Faktencheck 3.12.2026, eigener Agent): Einwilligung erlaubt Cookies und aehnliche Kennungen, technisch notwendige Cookies brauchen keine Zustimmung, Tracking- und Marketing-Cookies fuer Werbeprofile (Verbraucherzentrale 'Nervensaege Cookiebanner'); in Einwilligungslisten oft Werbefirmen im dreistelligen Bereich (IAB Europe TCF); Widerruf jederzeit, so einfach wie die Zustimmung (Art. 7 Abs. 3 DSGVO). Korrigiert: Warenkorb-Satz, 'kann wiedererkennen', 'auf welchen Seiten du unterwegs bist'.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Alle *akzeptieren*?",
+   "emoji": "🍪",
+   "world": "i19Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Ein Klick auf Alle akzeptieren. Aber wem hast du gerade was erlaubt?",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Was passiert bei diesem Klick?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, wie du es zurücknimmst.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Kleine *Dateien*",
+   "path": [],
+   "world": "i19Datei",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Die Seite darf jetzt Cookies und ähnliche Kennungen auf deinem Gerät speichern.",
+     "mood": "happy",
+     "ev": "cookie"
+    },
+    {
+     "t": "Damit kann sie dich wiedererkennen, auch beim nächsten Besuch.",
+     "mood": "cool",
+     "ev": "wieder"
+    },
+    {
+     "t": "Notwendige Cookies, zum Beispiel für den Warenkorb, darf sie sogar ohne deine Zustimmung setzen.",
+     "mood": "shock",
+     "ev": "noetig"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Viele *Partner*",
+   "path": [],
+   "world": "i19Partner",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber das ist noch nicht alles.",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Oft stimmst du auch für Werbepartner zu. In der Liste stehen manchmal hunderte Firmen.",
+     "mood": "happy",
+     "ev": "liste"
+    },
+    {
+     "t": "Sie können verfolgen, auf welchen Seiten du unterwegs bist, und daraus ein Werbeprofil bauen.",
+     "mood": "shock",
+     "ev": "profil"
+    }
+   ],
+   "labor": [
+    1,
+    2
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Zurück*nehmen*",
+   "path": [],
+   "world": "i19Zurueck",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und das Beste: Du kannst es zurücknehmen.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Deine Einwilligung darfst du jederzeit widerrufen.",
+     "mood": "happy",
+     "ev": "widerruf"
+    },
+    {
+     "t": "Meist findest du unten auf der Seite einen Link wie Cookie-Einstellungen oder Datenschutz.",
+     "mood": "cool",
+     "ev": "link"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "i19Out",
+   "pause": 0.05,
+   "checks": [
+    "Cookies erkennen dich",
+    "Hunderte Werbepartner",
+    "Jederzeit widerrufen"
+   ],
+   "lines": [
+    {
+     "t": "Also: Die Seite darf dich wiedererkennen,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "oft auch hunderte Werbepartner",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und zurücknehmen geht jederzeit.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Informatik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

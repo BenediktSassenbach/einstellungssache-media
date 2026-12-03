@@ -78,4 +78,4 @@ WORLD.k3robo = function (sc, ev, t, lt) { const tr = ev.trick, ro = ev.robo, de 
   return W(s + shade3(), slot(ev, [['robo', 'Mit Verzögerung kitzliger', 'hot']])); };
 WMASC.k3robo = (ev, t, lt) => { const tr = ev.trick; const j = tr === undefined ? 0 : Math.sin(Math.PI * cl(tr / .5)) * (ev.robo === undefined ? 1 : 0); return stay3([FX23, GY23 - 20 * j], 1, { r: 0, mood: ev.delay !== undefined ? 'happy' : 'cool' }); };
 
-['k3hook', 'k3rechnet', 'k3fremd', 'k3robo'].forEach(n => { const inner = WORLD[n]; WORLD[n] = (sc, ev, t, lt, E) => look3(inner(sc, ev, t, lt, E), sc, t, lt, AC23); });
+['k3hook', 'k3rechnet', 'k3fremd', 'k3robo'].forEach(n => { const inner = WORLD[n]; WORLD[n] = (sc, ev, t, lt, E) => look3(polishZ(inner(sc, ev, t, lt, E), t, { boden: 'pool', bodenCol: '#FFF3C4', dust: '#FFF3C4' }), sc, t, lt, AC23); });

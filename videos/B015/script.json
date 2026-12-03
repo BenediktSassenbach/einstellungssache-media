@@ -1,0 +1,151 @@
+{
+ "serie": "Bio",
+ "kostuem": "dinoforscher",
+ "accent": "#A8E63C",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "B015",
+ "titel": "Warum hat dein Weihnachtsbraten denselben Knochen wie ein T. rex?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "DINO-SKRIPT mit Look-Regeln. Stumme Demo v1 (3.12.2026). Kostuem B1 Dino-Forscher. Ort eigens gebaut: Weihnachtstisch, dann Urzeit-Ebene. Tyrannosaurier und Velociraptor als gezeichnete Figuren. DINO-REGEL: verbreitetste belegte Theorie. FAKTEN (Faktencheck 3.12.2026, eigener Agent): Gabelbein aus zwei verwachsenen Schluesselbeinen, federt beim Fluegelschlag (Wikipedia 'Furcula'); Gabelbein beim Tyrannosaurus (Makovicky und Currie, J. Paleontology, 'Furcula in Suchomimus and Tyrannosaurus rex') und Velociraptor (Nature 1997); schon beim Coelophysiden Syntarsus im fruehen Jura (Tykoski u. a. 2002); Voegel als lebende Dinosaurier ist Konsens. Korrigiert: T. rex und Velociraptor lebten nach den ersten Voegeln, darum 'fruehe Raubsaurier hatten es schon lange vor den ersten Voegeln'.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Wunsch*knochen*",
+   "emoji": "🍗",
+   "world": "b15Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Diesen Knochen hatte auch schon der T. rex.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Warum hat dein Braten denselben Knochen wie ein T. rex?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, was das über Vögel verrät.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Das *Gabelbein*",
+   "path": [],
+   "world": "b15Gabel",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Der Wunschknochen heißt Gabelbein.",
+     "mood": "happy",
+     "ev": "gabel"
+    },
+    {
+     "t": "Er entsteht aus den zwei Schlüsselbeinen, die zu einem V zusammengewachsen sind.",
+     "mood": "shock",
+     "ev": "v"
+    },
+    {
+     "t": "Bei Vögeln federt er beim Flügelschlag.",
+     "mood": "cool",
+     "ev": "feder"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Auch beim *T. rex*",
+   "path": [],
+   "world": "b15Rex",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber den gab es schon viel früher.",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Forscher fanden Gabelbeine bei vielen Raubsauriern, auch beim Tyrannosaurus und beim Velociraptor.",
+     "mood": "happy",
+     "ev": "fund"
+    },
+    {
+     "t": "Fliegen konnten die nicht. Und frühe Raubsaurier hatten das Gabelbein schon lange vor den ersten Vögeln.",
+     "mood": "shock",
+     "ev": "vorher"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Die *Verwandtschaft*",
+   "path": [],
+   "world": "b15Verw",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und das verrät noch mehr.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Gabelbein, Federn, hohle Knochen: Vieles teilen Vögel mit den Raubsauriern.",
+     "mood": "happy",
+     "ev": "liste"
+    },
+    {
+     "t": "Darum gelten Vögel heute als lebende Dinosaurier.",
+     "mood": "cool",
+     "ev": "dino"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "b15Out",
+   "pause": 0.05,
+   "checks": [
+    "Gabelbein aus 2 Schlüsselbeinen",
+    "Auch beim T. rex",
+    "Vögel sind Dinosaurier"
+   ],
+   "lines": [
+    {
+     "t": "Also: Der Wunschknochen ist ein Gabelbein,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "den hatten schon T. rex und Co.",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und Vögel sind lebende Dinosaurier.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Bio verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

@@ -85,4 +85,4 @@ WORLD.h23out = function (sc, ev, t, lt) { const sv = ev.save; let close = '';
   return W(s + shade3()); };
 WMASC.h23out = (ev, t, lt) => { const sv = ev.save; if (sv !== undefined) return stay3([lerp(260, FX23, ease(cl(sv / .8))), GY23], 1, { r: 0, mood: 'happy', walk: sv < .8, flip: sv < .8 }); return stay3([260, GY23], 1, { r: 2, mood: 'happy' }); };
 
-['h23hook', 'h23rechnet', 'h23fremd', 'h23robo', 'h23out'].forEach(n => { const inner = WORLD[n]; WORLD[n] = (sc, ev, t, lt, E) => look3(inner(sc, ev, t, lt, E), sc, t, lt, AC23); });
+['h23hook', 'h23rechnet', 'h23fremd', 'h23robo', 'h23out'].forEach(n => { const inner = WORLD[n]; WORLD[n] = (sc, ev, t, lt, E) => look3(n === 'h23out' ? polishZ(inner(sc, ev, t, lt, E), t, { boden: 'pool', bodenCol: '#FFF3C4', dust: '#FFF3C4' }) : inner(sc, ev, t, lt, E), sc, t, lt, AC23); });

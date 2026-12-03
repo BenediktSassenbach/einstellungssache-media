@@ -8,7 +8,7 @@
  "gagTag": "[laughs]",
  "gagDelay": 0,
  "gagZeile": 1,
- "quelle": "HOOK-PILOT Anatomie (20.11.2026, Benedikt: Pilot pro Reihe, komplett wie P022H, Grundskript Anatomie bleibt: Bio-Saal mit Tafel, Schulskelett als Hauptfigur, Grossbild auf der Tafel, Farben, Grenze). Drei Pruefragen: 1. Sucht man das wegen Beschwerden? Nein. 2. Braucht die Antwort 'gesund', 'schaedlich', 'hilft gegen', 'solltest du'? Nein. 3. Aendert jemand danach Essen, Sport, Medikamente oder Arztbesuch? Nein. Kein Rat, kein Trick zum Nachmachen (der Roboterversuch wird nur berichtet). Fakten: Bei einer eigenen Bewegung sagt das Gehirn die Folgen fuer die Sinne voraus und daempft sie damit; das Kleinhirn ist vermutlich an der Vorhersage beteiligt (Blakemore, Wolpert, Frith 2000, Neuroreport 11(11):R11-6, 'Why can't you tickle yourself?'). Wenn der eigene Arm beim Gehen die Seite streift, merkt man es kaum, dieselbe Beruehrung von jemand anderem erschreckt (Britannica, 'Why can't you tickle yourself?'). Versuch am University College London: Teilnehmende bewegten mit der linken Hand einen Roboter, ein zweiter Roboter strich mit Schaumstoff ueber die rechte Handflaeche; mit Verzoegerungen von 0 bis 200 ms stieg die Bewertung 'kitzlig' stetig an (Blakemore, Frith, Wolpert 1999, Journal of Cognitive Neuroscience; Blakemore et al. 1998, Nature Neuroscience). 200 ms = eine fuenftel Sekunde. Stand der Recherche: 20.11.2026. FASSUNG v2 (20.11.2026, Benedikt): Design bleibt dem Grundskript treu (keine Hook-Overlays wie Karten, Fragezeichen oder Blitz, Schluss mit drei Merksaetzen wie im Skript), nur Text und Sprechweise folgen dem Hook-Prinzip: Hook im ersten Satz, Themenfrage, Open Loop, Rehooks, Aufloesung des Open Loops in den Merksaetzen. 'Fach nie verstanden? / Gib mir 60 Sekunden.' entfaellt (Hook-Prinzip). Neu in v2: Selbst erzeugte Beruehrung wurde als deutlich weniger kitzlig bewertet als dieselbe Beruehrung durch den Roboter (Blakemore, Wolpert, Frith 1999/2000). FASSUNG v3 (20.11.2026, Benedikt: zu wenig passiert, zu viele Texte, immer nur die Lupe): Text gleich wie v2, Ort bleibt Bio-Saal mit Tafel und Skelett (Skript Anatomie). Neu: Lachanfall mit klappernden Knochen und Wackelkamera; Kreide-Wellen Gefuehl minus Vorhersage gleich fast nichts (Schaubild, schematisch); laufende Messkurve mit kleinem und grossem Ausschlag (Schaubild); Verzoegerungs-Zeiger bis 0,2 s und Kitzel-Anzeige. Ein Etikett pro Teil.",
+ "quelle": "HOOK-PILOT Anatomie (20.11.2026, Benedikt: Pilot pro Reihe, komplett wie P022H, Grundskript Anatomie bleibt: Bio-Saal mit Tafel, Schulskelett als Hauptfigur, Grossbild auf der Tafel, Farben, Grenze). Drei Pruefragen: 1. Sucht man das wegen Beschwerden? Nein. 2. Braucht die Antwort 'gesund', 'schaedlich', 'hilft gegen', 'solltest du'? Nein. 3. Aendert jemand danach Essen, Sport, Medikamente oder Arztbesuch? Nein. Kein Rat, kein Trick zum Nachmachen (der Roboterversuch wird nur berichtet). Fakten: Bei einer eigenen Bewegung sagt das Gehirn die Folgen fuer die Sinne voraus und daempft sie damit; das Kleinhirn ist vermutlich an der Vorhersage beteiligt (Blakemore, Wolpert, Frith 2000, Neuroreport 11(11):R11-6, 'Why can't you tickle yourself?'). Wenn der eigene Arm beim Gehen die Seite streift, merkt man es kaum, dieselbe Beruehrung von jemand anderem erschreckt (Britannica, 'Why can't you tickle yourself?'). Versuch am University College London: Teilnehmende bewegten mit der linken Hand einen Roboter, ein zweiter Roboter strich mit Schaumstoff ueber die rechte Handflaeche; mit Verzoegerungen von 0 bis 200 ms stieg die Bewertung 'kitzlig' stetig an (Blakemore, Frith, Wolpert 1999, Journal of Cognitive Neuroscience; Blakemore et al. 1998, Nature Neuroscience). 200 ms = eine fuenftel Sekunde. Stand der Recherche: 20.11.2026. FASSUNG v2 (20.11.2026, Benedikt): Design bleibt dem Grundskript treu (keine Hook-Overlays wie Karten, Fragezeichen oder Blitz, Schluss mit drei Merksaetzen wie im Skript), nur Text und Sprechweise folgen dem Hook-Prinzip: Hook im ersten Satz, Themenfrage, Open Loop, Rehooks, Aufloesung des Open Loops in den Merksaetzen. 'Fach nie verstanden? / Gib mir 60 Sekunden.' entfaellt (Hook-Prinzip). Neu in v2: Selbst erzeugte Beruehrung wurde als deutlich weniger kitzlig bewertet als dieselbe Beruehrung durch den Roboter (Blakemore, Wolpert, Frith 1999/2000). FASSUNG v3 (20.11.2026, Benedikt: zu wenig passiert, zu viele Texte, immer nur die Lupe): Text gleich wie v2, Ort bleibt Bio-Saal mit Tafel und Skelett (Skript Anatomie). Neu: Lachanfall mit klappernden Knochen und Wackelkamera; Kreide-Wellen Gefuehl minus Vorhersage gleich fast nichts (Schaubild, schematisch); laufende Messkurve mit kleinem und grossem Ausschlag (Schaubild); Verzoegerungs-Zeiger bis 0,2 s und Kitzel-Anzeige. Ein Etikett pro Teil. | FAKTENCHECK 3.12.2026 (eigener Agent, vor Stimme): Blakemore, Frith, Wolpert 1999 (J. Cogn. Neurosci., University College London): Verzoegerung 0 bis 300 ms, Kitzelwerte steigen bis 200 ms; Blakemore, Wolpert, Frith 1999 (NeuroImage): Kleinhirn beteiligt; Blakemore, Wolpert, Frith 1998 (Nature Neuroscience). Korrigiert: 'musst du oft lachen', 'wird das Gefuehl gedaempft', 'zuckst du oft zusammen'.",
  "scenes": [
   {
    "type": "hook",
@@ -23,7 +23,7 @@
      "ev": "selbst"
     },
     {
-     "t": "Wenn dich jemand anderes kitzelt, lachst du sofort. Warum nicht bei dir?",
+     "t": "Wenn dich jemand anderes kitzelt, musst du oft lachen. Warum nicht bei dir?",
      "mood": "happy",
      "ev": "fremd"
     },
@@ -53,7 +53,7 @@
      "ev": "klein"
     },
     {
-     "t": "Passt die Vorhersage, dämpft es das Gefühl. Kitzeln? Schon eingeplant.",
+     "t": "Passt die Vorhersage, wird das Gefühl gedämpft. Kitzeln? Schon eingeplant.",
      "mood": "happy",
      "ev": "daempf"
     }
@@ -78,7 +78,7 @@
      "ev": "arm"
     },
     {
-     "t": "Berührt dich jemand anderes genauso, zuckst du zusammen.",
+     "t": "Berührt dich jemand anderes genauso, zuckst du oft zusammen.",
      "mood": "shock",
      "ev": "zuck"
     },

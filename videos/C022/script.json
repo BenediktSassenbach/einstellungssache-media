@@ -1,0 +1,166 @@
+{
+ "serie": "Chemie",
+ "kostuem": "labor",
+ "accent": "#FF6BD6",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "C022",
+ "titel": "Warum lässt eine Banane anderes Obst schneller reifen?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4 mit Look-Regeln. Stumme Demo v1 (3.12.2026). Kostuem C1 Laborkittel. Ort eigens gebaut: Kuechentheke mit Obstschale. FAKTEN (Faktencheck 3.12.2026, eigener Agent): klimakterische Fruechte (Banane, Apfel, Avocado, Birne) bilden beim Reifen Ethylen, Pflanzenhormon und Reifesignal, wirkt auf benachbarte Fruechte, autokatalytisch, in geschlossener Papiertuete deutlicher; getrennt lagern verlaengert die Haltbarkeit (UMaine Extension 'The Role of Ethylene in Fruit Ripening'; UF/IFAS Postharvest 'Ethylene & Fruit Ripening'; Frontiers for Young Minds). Korrigiert: 'viele Obstsorten' statt jedes Obst, 'zu' statt 'neben' (Effekt erst im geschlossenen Raum deutlich).",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Banane als *Turbo*?",
+   "emoji": "🍌",
+   "world": "c22Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Pack eine reife Banane zu harten Avocados, und sie werden schneller weich.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Warum lässt eine Banane Obst schneller reifen?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, wie du das nutzt.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Ein *Reifegas*",
+   "path": [],
+   "world": "c22Gas",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Viele Obstsorten geben beim Reifen ein Gas ab: Ethylen.",
+     "mood": "happy",
+     "ev": "gas"
+    },
+    {
+     "t": "Du siehst es nicht und riechst es kaum.",
+     "mood": "cool",
+     "ev": "unsicht"
+    },
+    {
+     "t": "Für die Frucht ist es ein Signal: Jetzt reif werden.",
+     "mood": "shock",
+     "ev": "signal"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Es *steckt an*",
+   "path": [],
+   "world": "c22Steckt",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber warum trifft es die Nachbarn?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Das Gas wirkt auch auf viele Früchte daneben.",
+     "mood": "happy",
+     "ev": "nachbar"
+    },
+    {
+     "t": "Das wird reif und gibt dann selbst noch mehr Ethylen ab.",
+     "mood": "shock",
+     "ev": "mehr"
+    },
+    {
+     "t": "So schaukelt sich das Reifen hoch.",
+     "mood": "cool",
+     "ev": "kette"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Der *Tüten-Trick*",
+   "path": [],
+   "world": "c22Tuete",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und das kannst du nutzen.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Leg harte Avocados mit einer reifen Banane oder einem Apfel in eine Papiertüte.",
+     "mood": "happy",
+     "ev": "tuete"
+    },
+    {
+     "t": "Das Gas bleibt drin, und sie reifen schneller.",
+     "mood": "shock",
+     "ev": "schnell"
+    },
+    {
+     "t": "Willst du Obst länger frisch halten, lagere es lieber getrennt.",
+     "mood": "cool",
+     "ev": "getrennt"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "c22Out",
+   "pause": 0.05,
+   "checks": [
+    "Reifegas Ethylen",
+    "Steckt Nachbarn an",
+    "Papiertüte beschleunigt"
+   ],
+   "lines": [
+    {
+     "t": "Also: Viel Obst gibt beim Reifen Ethylen ab,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "das Gas lässt die Nachbarn mitreifen",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und in der Papiertüte geht es schneller.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Chemie verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

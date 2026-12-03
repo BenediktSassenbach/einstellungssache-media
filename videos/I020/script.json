@@ -1,0 +1,155 @@
+{
+ "serie": "Informatik",
+ "kostuem": "gamer",
+ "accent": "#7C5CFF",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "I020",
+ "titel": "Wie kommt das Internet über den Ozean?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4 mit Look-Regeln. Stumme Demo v1 (3.12.2026). Kostuem I2 Gamer-Headset. Ort eigens gebaut: Meeresgrund mit Seekabel, Kabelschiff an der Oberflaeche. FAKTEN (Faktencheck 3.12.2026, eigener Agent): fast der ganze interkontinentale Datenverkehr laeuft ueber Seekabel, Satellitenanteil sehr klein (TeleGeography Submarine Cable FAQ; FCC rund 0,37 Prozent); mehr als 600 aktive und geplante Seekabel (TeleGeography); Daten als Lichtpulse in Glasfasern, in der Tiefsee oft gartenschlauchdick (TeleGeography); zwei Drittel bis 80 Prozent der Schaeden durch Fischerei und Anker, Haie kaum (TeleGeography; ICPC 2021); Reparatur durch Kabelschiff. Korrigiert: Hook (Videos kommen oft aus europaeischen Zwischenspeichern), Zahl 'ueber 600, gebaute und geplante'.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Internet im *Meer*?",
+   "emoji": "🌊",
+   "world": "i20Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Eine Nachricht nach Amerika fliegt nicht durchs All, sondern über den Meeresgrund.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Wie kommt das Internet über den Ozean?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, wer die Kabel meist beschädigt.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Kabel am *Grund*",
+   "path": [],
+   "world": "i20Grund",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Fast der ganze Datenverkehr zwischen den Kontinenten läuft durch Kabel am Meeresgrund.",
+     "mood": "happy",
+     "ev": "kabel"
+    },
+    {
+     "t": "Nicht über Satelliten.",
+     "mood": "shock",
+     "ev": "sat"
+    },
+    {
+     "t": "Weltweit gibt es über 600 Seekabel, gebaute und geplante zusammen.",
+     "mood": "cool",
+     "ev": "zahl"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Licht im *Glas*",
+   "path": [],
+   "world": "i20Glas",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber wie kommen die Daten da durch?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Innen stecken hauchdünne Glasfasern. Die Daten reisen als Lichtblitze.",
+     "mood": "happy",
+     "ev": "faser"
+    },
+    {
+     "t": "In der Tiefsee ist so ein Kabel oft nur so dick wie ein Gartenschlauch.",
+     "mood": "shock",
+     "ev": "dick"
+    }
+   ],
+   "labor": [
+    1,
+    2
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Wer *beschädigt*?",
+   "path": [],
+   "world": "i20Schaden",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und manchmal gehen sie kaputt.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Meistens sind es keine Haie, sondern Fischernetze und Schiffsanker.",
+     "mood": "happy",
+     "ev": "anker"
+    },
+    {
+     "t": "Dann fährt ein Spezialschiff raus, holt das Kabel hoch und flickt es.",
+     "mood": "cool",
+     "ev": "schiff"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "i20Out",
+   "pause": 0.05,
+   "checks": [
+    "Kabel am Meeresgrund",
+    "Licht in Glasfasern",
+    "Anker und Netze"
+   ],
+   "lines": [
+    {
+     "t": "Also: Das Internet liegt am Meeresgrund,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "die Daten reisen als Licht durch Glas",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und meist reißen Anker und Netze die Kabel.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Informatik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

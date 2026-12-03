@@ -100,4 +100,4 @@ WORLD.h29out = function (sc, ev, t, lt) { const sv = ev.save; let s = laborS(t, 
   return W(s + shadeS()); };
 WMASC.h29out = (ev, t) => BIG3();
 
-['h29hook', 'h29a', 'h29b', 'h29c', 'h29out'].forEach(n => { const inner = WORLD[n]; WORLD[n] = (sc, ev, t, lt, E) => look3(inner(sc, ev, t, lt, E), sc, t, lt, '#A8E63C'); });
+['h29hook', 'h29a', 'h29b', 'h29c', 'h29out'].forEach(n => { const inner = WORLD[n]; WORLD[n] = (sc, ev, t, lt, E) => look3(polishZ(inner(sc, ev, t, lt, E), t, { licht: [640, 800, 560, '#A8E63C', .12], dust: '#DFF8B0', vig: .5 }), sc, t, lt, '#A8E63C'); });

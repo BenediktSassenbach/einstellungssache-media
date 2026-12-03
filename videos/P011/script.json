@@ -1,0 +1,166 @@
+{
+ "serie": "Physik",
+ "kostuem": "professor",
+ "accent": "#5CE1FF",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "P011",
+ "titel": "Wie macht Noise Cancelling Lärm leise?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4 mit Look-Regeln. Stumme Demo v1 (3.12.2026). Kostuem P1 Professor. Ort eigens gebaut: Stadtbus bei Nacht von innen. FAKTEN (Faktencheck 3.12.2026, eigener Agent): Mikrofone im Kopfhoerer (aussen Feedforward, innen Feedback, oft beide), Chip erzeugt gegenphasige Welle, Ueberlagerung hebt sich zum grossen Teil auf (destruktive Interferenz), tiefes gleichmaessiges Brummen wird am besten geloescht, Stimmen sind unregelmaessig mit vielen hoeheren Anteilen, die passive Daempfung der Polster wirkt vor allem bei hohen Frequenzen (Wikipedia Noise-cancelling headphones; SoundGuys 'How noise cancelling works'; NATO STO MP-HFM-123-16). Korrigiert: 'aussen' gestrichen, Stimmen nicht 'hoch', sondern 'schnell wechselnd mit vielen hohen Toenen'.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Lärm *weg*?",
+   "emoji": "🎧",
+   "world": "p11Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Im Bus brummt der Motor. Kopfhörer auf, und das Brummen ist fast weg.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Wie macht Noise Cancelling Lärm leise?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum Stimmen trotzdem durchkommen.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Mikrofone *lauschen*",
+   "path": [],
+   "world": "p11Mik",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Im Kopfhörer stecken kleine Mikrofone.",
+     "mood": "happy",
+     "ev": "mik"
+    },
+    {
+     "t": "Sie nehmen den Lärm um dich herum auf.",
+     "mood": "cool",
+     "ev": "lauschen"
+    },
+    {
+     "t": "Ein Chip rechnet daraus blitzschnell eine Gegenwelle.",
+     "mood": "shock",
+     "ev": "chip"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Welle *löscht* Welle",
+   "path": [],
+   "world": "p11Welle",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber wie macht noch mehr Schall es leiser?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Die Gegenwelle ist genau umgedreht. Wo der Lärm einen Berg hat, hat sie ein Tal.",
+     "mood": "happy",
+     "ev": "gegen"
+    },
+    {
+     "t": "Treffen beide aufeinander, heben sie sich zum großen Teil auf.",
+     "mood": "shock",
+     "ev": "weg"
+    },
+    {
+     "t": "Das heißt destruktive Interferenz.",
+     "mood": "cool",
+     "ev": "name"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Tief geht, hoch *bleibt*",
+   "path": [],
+   "world": "p11Tief",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und jetzt der Haken.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Gleichmäßiges, tiefes Brummen, wie von Motoren, löscht das System am besten.",
+     "mood": "happy",
+     "ev": "tief"
+    },
+    {
+     "t": "Stimmen ändern sich schnell und haben viele hohe Töne. Die sind schwerer.",
+     "mood": "shock",
+     "ev": "hoch"
+    },
+    {
+     "t": "Die dämpfen vor allem die Polster.",
+     "mood": "cool",
+     "ev": "polster"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "p11Out",
+   "pause": 0.05,
+   "checks": [
+    "Mikrofone hören mit",
+    "Gegenwelle löscht",
+    "Tiefes Brummen am besten"
+   ],
+   "lines": [
+    {
+     "t": "Also: Mikrofone hören den Lärm,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "eine Gegenwelle löscht ihn aus",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und tiefes Brummen klappt am besten.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Physik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}
