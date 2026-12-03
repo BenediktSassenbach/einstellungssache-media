@@ -1,0 +1,166 @@
+{
+ "serie": "Bio",
+ "kostuem": "skelett",
+ "accent": "#A8E63C",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "B073",
+ "titel": "Warum streckst du nachts einen Fuß aus der Decke?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT ANATOMIE, Kostuem Skelett. Stumme Demo v1 (3.12.2026). FAKTEN (Faktencheck 3.12.2026, eigener Agent): Kerntemperatur sinkt zum Einschlafen, Waermeabgabe ueber Haende und Fuesse, arteriovenoese Anastomosen in der Fusssohle, distal-proximaler Hautgradient bester Praediktor fuers Einschlafen (Kraeuchi et al., Nature 1999), warmes Fussbad verkuerzte Einschlafzeit in kleinen Studien (Sung & Tochihara 2000; Liao 2008; Raymann 2005). Korrigiert: 'warmes' Fussbad, 'kleine Studien'.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Fuß *raus*",
+   "emoji": "🦶",
+   "world": "b73Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Mitten in der Nacht, und ein Fuß hängt wieder aus der Decke.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Warum macht dein Körper das?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum warme Füße beim Einschlafen helfen.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Kühler *schlafen*",
+   "path": [],
+   "world": "b73Kuehl",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Zum Schlafen senkt dein Körper seine Kerntemperatur ein wenig.",
+     "mood": "happy",
+     "ev": "kern"
+    },
+    {
+     "t": "Die Wärme muss irgendwo raus.",
+     "mood": "cool",
+     "ev": "raus"
+    },
+    {
+     "t": "Besonders gut geht das über Hände und Füße.",
+     "mood": "shock",
+     "ev": "fuss"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Die *Kühlrippe*",
+   "path": [],
+   "world": "b73Rippe",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber warum gerade der Fuß?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: In der Fußsohle gibt es Abkürzungen zwischen Arterien und Venen.",
+     "mood": "happy",
+     "ev": "kurz"
+    },
+    {
+     "t": "Gehen sie auf, fließt viel warmes Blut direkt unter die Haut und gibt Wärme ab.",
+     "mood": "shock",
+     "ev": "blut"
+    },
+    {
+     "t": "Unter der Decke staut sich die Wärme, draußen kann sie weg.",
+     "mood": "cool",
+     "ev": "decke"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Warme *Füße*",
+   "path": [],
+   "world": "b73Warm",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und jetzt der Trick vom Anfang.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: In einer Studie sagte die Wärmeabgabe an Händen und Füßen am besten voraus, wie schnell jemand einschläft.",
+     "mood": "happy",
+     "ev": "studie"
+    },
+    {
+     "t": "Warme Füße heißt: Die Gefäße sind offen, die Wärme kann raus.",
+     "mood": "cool",
+     "ev": "offen"
+    },
+    {
+     "t": "Darum kann ein warmes Fußbad vor dem Schlafen beim Einschlafen helfen. Das zeigten kleine Studien.",
+     "mood": "happy",
+     "ev": "bad"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "b73Out",
+   "pause": 0.05,
+   "checks": [
+    "Körper kühlt zum Schlafen",
+    "Füße geben Wärme ab",
+    "Warme Füße, schneller Schlaf"
+   ],
+   "lines": [
+    {
+     "t": "Also: Zum Schlafen kühlt dein Körper ab,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "über die Füße geht die Wärme raus,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und warme Füße helfen beim Einschlafen.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Bio verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

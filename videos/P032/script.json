@@ -1,0 +1,161 @@
+{
+ "serie": "Physik",
+ "kostuem": "astronaut",
+ "accent": "#5CE1FF",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "P032",
+ "titel": "Warum bleibt es abends schon länger hell, obwohl die Tage noch kürzer werden?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4, Kostuem Astronaut. Stumme Demo v1 (3.12.2026). NUR WINTER 2026 POSTEN (Sonnenwende 2027 am 22.12.). FAKTEN (Faktencheck 3.12.2026, eigener Agent): Sonnenwende 21.12.2026 21:50 MEZ; fruehester Sonnenuntergang in Deutschland um den 12.12., spaetester Sonnenaufgang um den 31.12. (Frankfurt), Zeitgleichung aus Bahnform und Achsneigung (wetterdienst.de 'Erst frueherer Abend, dann spaeterer Morgen'; TH Rosenheim Sternwarte). Korrigiert: 'leicht ovale' Bahn, spaetester Aufgang um den Jahreswechsel statt Anfang Januar.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Abends *länger* hell?",
+   "emoji": "🌇",
+   "world": "p32Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Bis zum 21. Dezember werden die Tage kürzer. Aber abends bleibt es schon länger hell.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Wie geht das?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum die Morgen trotzdem dunkler werden.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Der kürzeste *Tag*",
+   "path": [],
+   "world": "p32Tag",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Am 21. Dezember ist die Zeit zwischen Sonnenaufgang und Sonnenuntergang am kürzesten.",
+     "mood": "happy",
+     "ev": "tag"
+    },
+    {
+     "t": "Den frühesten Sonnenuntergang gibt es bei uns aber schon um den 12. Dezember.",
+     "mood": "shock",
+     "ev": "frueh"
+    },
+    {
+     "t": "Danach geht die Sonne abends jeden Tag ein kleines bisschen später unter.",
+     "mood": "cool",
+     "ev": "spaeter"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Der Mittag *wandert*",
+   "path": [],
+   "world": "p32Mittag",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber warum?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Der höchste Sonnenstand kommt im Dezember jeden Tag etwas später auf der Uhr.",
+     "mood": "happy",
+     "ev": "mittag"
+    },
+    {
+     "t": "Das liegt an der leicht ovalen Erdbahn und der schiefen Erdachse.",
+     "mood": "cool",
+     "ev": "grund"
+    },
+    {
+     "t": "So rutscht der ganze helle Tag nach hinten, Abend und Morgen gleich mit.",
+     "mood": "shock",
+     "ev": "rutsch"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Dunkle *Morgen*",
+   "path": [],
+   "world": "p32Morgen",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und jetzt die Morgen.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Weil sich alles nach hinten schiebt, geht die Sonne morgens noch bis um den Jahreswechsel später auf.",
+     "mood": "happy",
+     "ev": "morgen"
+    },
+    {
+     "t": "Der späteste Sonnenaufgang kommt also erst nach dem kürzesten Tag.",
+     "mood": "cool",
+     "ev": "spaet"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "p32Out",
+   "pause": 0.05,
+   "checks": [
+    "Kürzester Tag: 21.12.",
+    "Mittag rutscht nach hinten",
+    "Spätester Aufgang zum Jahreswechsel"
+   ],
+   "lines": [
+    {
+     "t": "Also: Der kürzeste Tag ist am 21. Dezember,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "der Mittag rutscht auf der Uhr nach hinten,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und darum bleiben die Morgen noch länger dunkel.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Physik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

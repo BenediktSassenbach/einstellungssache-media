@@ -1,0 +1,166 @@
+{
+ "serie": "Informatik",
+ "kostuem": "roboter",
+ "accent": "#2EE6A0",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "I034",
+ "titel": "Warum hat dein 128-GB-Handy weniger Platz?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4, Kostuem Roboter. Stumme Demo v1 (3.12.2026). FAKTEN (Faktencheck 3.12.2026, eigener Agent): Hersteller rechnen dezimal, iPhone seit iOS 11 ebenfalls (nur iOS 10 und aelter binaer), Windows binaer mit Einheit GB, 128e9/2^30 = 119,2; Pfad Einstellungen > Allgemein > iPhone-Speicher gilt unter iOS 27; Systemdaten = Caches, Protokolle; Systemdaten 5-20 GB laut Avast (Apple Support 102119, 108429; Macwelt; Avast). Korrigiert: Systemdaten nicht als Betriebssystem, Zahl fuer beides zusammen, Ausblick ohne USB-Stick.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Speicher *weg*?",
+   "emoji": "💾",
+   "world": "i34Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "128 Gigabyte gekauft, aber ein Teil ist schon belegt.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Wo ist der Speicher hin?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum der PC sogar noch weniger anzeigt.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Das *System*",
+   "path": [],
+   "world": "i34System",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Das Betriebssystem selbst braucht Platz, dazu vorinstallierte Apps.",
+     "mood": "happy",
+     "ev": "os"
+    },
+    {
+     "t": "Auf dem iPhone steht das unter iOS, dazu kommen Systemdaten wie Zwischenspeicher.",
+     "mood": "cool",
+     "ev": "ios"
+    },
+    {
+     "t": "Zusammen sind das schnell zehn Gigabyte und mehr.",
+     "mood": "shock",
+     "ev": "zehn"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "1000 oder *1024*",
+   "path": [],
+   "world": "i34Rechnung",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber es gibt noch einen Trick.",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Hersteller rechnen ein Gigabyte als eine Milliarde Byte.",
+     "mood": "happy",
+     "ev": "tausend"
+    },
+    {
+     "t": "Windows rechnet mit 1024 mal 1024 mal 1024 Byte, schreibt aber trotzdem GB.",
+     "mood": "shock",
+     "ev": "binaer"
+    },
+    {
+     "t": "So zeigt der PC bei 128 Gigabyte nur rund 119.",
+     "mood": "cool",
+     "ev": "119"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Das *iPhone* rechnet fair",
+   "path": [],
+   "world": "i34Fair",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und dein Handy?",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Das iPhone rechnet wie der Hersteller mit 1000.",
+     "mood": "happy",
+     "ev": "fair"
+    },
+    {
+     "t": "Dort fehlt also nichts durch die Rechnung, sondern durch System und Systemdaten.",
+     "mood": "cool",
+     "ev": "grund"
+    },
+    {
+     "t": "Unter Einstellungen, Allgemein, iPhone-Speicher siehst du, was wie viel braucht.",
+     "mood": "happy",
+     "ev": "pfad"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "i34Out",
+   "pause": 0.05,
+   "checks": [
+    "System braucht Platz",
+    "PC rechnet mit 1024",
+    "iPhone rechnet mit 1000"
+   ],
+   "lines": [
+    {
+     "t": "Also: Das System braucht Platz,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "der PC rechnet mit 1024,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und dein iPhone rechnet mit 1000.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Informatik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

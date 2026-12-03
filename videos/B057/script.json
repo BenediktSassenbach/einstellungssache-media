@@ -1,0 +1,166 @@
+{
+ "serie": "Bio",
+ "kostuem": "dinokostuem",
+ "accent": "#A8E63C",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "B057",
+ "titel": "Warum hatte der T. rex so kurze Arme?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT DINO, Kostuem Dino-Kostuem. Stumme Demo v1 (3.12.2026). Dino-Ausnahme: verbreitetste belegte Theorie, als Vermutung gekennzeichnet. FAKTEN (Faktencheck 3.12.2026, eigener Agent): Laenge rund 12 m, Arme rund 1 m (NHM), zwei Finger mit Krallen, Zaehne bis rund 30 cm mit Wurzel, Bizeps rund 200 kg Beugekraft, rund 3,5-mal Menschenarm (Carpenter & Smith 2001, Smithsonian), Gruppenfress-Hypothese Padian 2022 (Acta Palaeontologica Polonica). Korrigiert: Armlaenge, Vermutung kenntlich, Bizeps statt heben, Vergleich 3,5-mal.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Kurze *Arme*",
+   "emoji": "🦖",
+   "world": "b57Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Rund zwölf Meter lang, aber die Arme nur rund einen Meter.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Warum hatte der T. rex so kurze Arme?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, wie stark diese Ärmchen wirklich waren.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Kopf statt *Arme*",
+   "path": [],
+   "world": "b57Kopf",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Beim T. rex wurde der Kopf zur Hauptwaffe.",
+     "mood": "happy",
+     "ev": "kopf"
+    },
+    {
+     "t": "Riesiger Schädel, Zähne so lang wie Bananen, einer der stärksten Bisse aller Landtiere.",
+     "mood": "shock",
+     "ev": "biss"
+    },
+    {
+     "t": "Forscher vermuten: Weil der Kopf die Arbeit machte, wurden die Arme im Lauf der Evolution kleiner.",
+     "mood": "cool",
+     "ev": "klein"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Kurz, aber *stark*",
+   "path": [],
+   "world": "b57Stark",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber nutzlos waren sie nicht.",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: An jedem Arm saßen zwei kräftige Finger mit Krallen.",
+     "mood": "happy",
+     "ev": "krallen"
+    },
+    {
+     "t": "Forscher schätzen, dass allein der Bizeps eines Arms rund 200 Kilo beugen konnte.",
+     "mood": "shock",
+     "ev": "kilo"
+    },
+    {
+     "t": "Rund dreieinhalbmal so viel wie ein Menschenarm.",
+     "mood": "cool",
+     "ev": "mensch"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Die neue *Idee*",
+   "path": [],
+   "world": "b57Idee",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und es gibt noch eine Erklärung.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Vielleicht fraßen mehrere T. rex an derselben Beute.",
+     "mood": "happy",
+     "ev": "gruppe"
+    },
+    {
+     "t": "Kurze Arme waren dann sicherer vor den Bissen der anderen.",
+     "mood": "cool",
+     "ev": "sicher"
+    },
+    {
+     "t": "Bewiesen ist das aber nicht.",
+     "mood": "shock",
+     "ev": "offen"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "b57Out",
+   "pause": 0.05,
+   "checks": [
+    "Kopf war die Waffe",
+    "Bizeps: rund 200 Kilo",
+    "Vielleicht Schutz beim Fressen"
+   ],
+   "lines": [
+    {
+     "t": "Also: Der Kopf war die Waffe,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "die Arme waren kurz, aber stark,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und vielleicht schützten sie beim Fressen.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Bio verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

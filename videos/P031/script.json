@@ -1,0 +1,166 @@
+{
+ "serie": "Physik",
+ "kostuem": "astronaut",
+ "accent": "#5CE1FF",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "P031",
+ "titel": "Im Januar ist die Erde der Sonne am nächsten. Warum ist trotzdem Winter?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4, Kostuem Astronaut. Stumme Demo v1 (3.12.2026). FAKTEN (Faktencheck 3.12.2026, eigener Agent): Perihel 3.1.2027 03:33 MEZ, rund 147,1 Mio km; Aphel 5.7.2027 rund 152,1 Mio km; Unterschied rund 3,3 Prozent; Achsneigung 23,4 Grad; Jahreszeiten durch Achsneigung; Suedhalbkugel im Januar Sommer (sterngucker.de Perihel und Aphel nach US Naval Observatory; timeanddate). Korrigiert: Schlusssatz Beweis (dieselbe Jahreszeit statt Winter).",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Sonne *ganz nah*?",
+   "emoji": "🌍",
+   "world": "p31Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Anfang Januar ist die Erde der Sonne am nächsten.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Warum ist dann trotzdem Winter?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum in Australien gerade Sommer ist.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Der *Abstand*",
+   "path": [],
+   "world": "p31Bahn",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Die Erdbahn ist fast ein Kreis.",
+     "mood": "happy",
+     "ev": "bahn"
+    },
+    {
+     "t": "Am 3. Januar sind es rund 147 Millionen Kilometer bis zur Sonne, im Juli rund 152 Millionen.",
+     "mood": "cool",
+     "ev": "zahlen"
+    },
+    {
+     "t": "Das sind nur gut drei Prozent Unterschied.",
+     "mood": "shock",
+     "ev": "klein"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Die schiefe *Achse*",
+   "path": [],
+   "world": "p31Achse",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber was macht dann den Winter?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Die Erdachse ist um rund 23 Grad geneigt.",
+     "mood": "happy",
+     "ev": "achse"
+    },
+    {
+     "t": "Im Januar ist unsere Nordhälfte von der Sonne weggeneigt.",
+     "mood": "shock",
+     "ev": "weg"
+    },
+    {
+     "t": "Die Sonne steht flach, ihr Licht verteilt sich auf mehr Fläche, und die Tage sind kurz.",
+     "mood": "cool",
+     "ev": "flach"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Sommer in *Australien*",
+   "path": [],
+   "world": "p31Sued",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und jetzt der Beweis.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Auf der Südhalbkugel ist es genau umgekehrt.",
+     "mood": "happy",
+     "ev": "sued"
+    },
+    {
+     "t": "Dort steht die Sonne im Januar hoch, und es ist Sommer.",
+     "mood": "cool",
+     "ev": "sommer"
+    },
+    {
+     "t": "Wäre der Abstand schuld, hätte die ganze Erde gleichzeitig dieselbe Jahreszeit.",
+     "mood": "shock",
+     "ev": "beweis"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "p31Out",
+   "pause": 0.05,
+   "checks": [
+    "Abstand ändert sich kaum",
+    "Schiefe Achse macht Winter",
+    "Australien hat Sommer"
+   ],
+   "lines": [
+    {
+     "t": "Also: Der Abstand zur Sonne ändert sich kaum,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "die schiefe Achse macht den Winter,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und in Australien ist gerade Sommer.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Physik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

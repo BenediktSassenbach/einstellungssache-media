@@ -1,0 +1,166 @@
+{
+ "serie": "Physik",
+ "kostuem": "unterstrom",
+ "accent": "#5CE1FF",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "P041",
+ "titel": "Warum funktioniert dein Touchscreen mit Handschuhen nicht?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4, Kostuem Unter Strom. Stumme Demo v1 (3.12.2026). FAKTEN (Faktencheck 3.12.2026, eigener Agent): kapazitiver Touchscreen mit Gitter aus durchsichtigen Leiterbahnen und schwachem Feld, Handy misst Feldaenderung, salzhaltiges Koerperwasser leitet, normaler Stoff leitet nicht, Touch-Handschuhe mit Silbergarn (PC-Welt Kaufberatung Touchscreen-Handschuhe; teltarif.de iGlove). Korrigiert: Koerper statt Haut, Handy bemerkt statt Feld, Kupfer gestrichen.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Handschuh *tippt* nicht?",
+   "emoji": "🧤",
+   "world": "p41Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Handschuh an, du tippst aufs Handy, und nichts passiert.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Warum funktioniert dein Touchscreen mit Handschuhen nicht?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, was in Touch-Handschuhen steckt.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Ein Netz aus *Strom*",
+   "path": [],
+   "world": "p41Gitter",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Unter dem Glas liegt ein feines Gitter aus durchsichtigen Leiterbahnen.",
+     "mood": "happy",
+     "ev": "gitter"
+    },
+    {
+     "t": "Darüber baut sich ein schwaches elektrisches Feld auf.",
+     "mood": "cool",
+     "ev": "feld"
+    },
+    {
+     "t": "Das Handy misst ständig, wo sich dieses Feld verändert.",
+     "mood": "shock",
+     "ev": "mess"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Dein Finger *leitet*",
+   "path": [],
+   "world": "p41Finger",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber warum braucht es deinen Finger?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Dein Körper leitet Strom, weil er viel salzhaltiges Wasser enthält.",
+     "mood": "happy",
+     "ev": "haut"
+    },
+    {
+     "t": "Berührst du das Glas, verändert dein Finger das Feld genau an dieser Stelle.",
+     "mood": "shock",
+     "ev": "beruehr"
+    },
+    {
+     "t": "Das nennt man kapazitiv.",
+     "mood": "cool",
+     "ev": "name"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Stoff *sperrt*",
+   "path": [],
+   "world": "p41Stoff",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und jetzt der Handschuh.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Wolle und Leder leiten kaum, und dazwischen sitzt Luft.",
+     "mood": "happy",
+     "ev": "stoff"
+    },
+    {
+     "t": "Das Handy bemerkt deinen Finger dann nicht.",
+     "mood": "shock",
+     "ev": "nix"
+    },
+    {
+     "t": "Touch-Handschuhe haben an den Fingerspitzen leitende Fäden, oft mit Silber.",
+     "mood": "cool",
+     "ev": "faden"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "p41Out",
+   "pause": 0.05,
+   "checks": [
+    "Gitter misst das Feld",
+    "Körper leitet",
+    "Stoff sperrt, Fäden leiten"
+   ],
+   "lines": [
+    {
+     "t": "Also: Ein Gitter misst das Feld,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "dein Finger verändert es,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und normaler Stoff sperrt ihn aus.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Physik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

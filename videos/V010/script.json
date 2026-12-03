@@ -1,0 +1,267 @@
+{
+ "id": "V010",
+ "titel": "Feuerwerk mit dem iPhone fotografieren",
+ "accent": "#5CE1A0",
+ "anim": "neu",
+ "quelle": "V-Reihe, nur TikTok. Stumme Demo v1 (3.12.2026). FAKTEN (Faktencheck 3.12.2026, eigener Agent, iOS 27): Live Photo haelt 1,5 s vor und nach der Aufnahme fest; Live in den Kamera-Optionen (Kamerasteuerung) auf Auto, Ein oder Aus; in Fotos oben links auf Live tippen, Menue: Live, Endlosschleife, Abpraller, Langzeitbelichtung, Live aus; Langzeitbelichtung verwischt Bewegung (Apple Support 104966 'Live Photos aufnehmen und bearbeiten', iPhone-Handbuch iOS 27). VOR DEM POSTEN: Menuenamen am eigenen iPhone gegenpruefen.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "*Feuerwerk* mit dem iPhone",
+   "emoji": "🎆",
+   "sticker": "3 Schritte",
+   "lines": [
+    {
+     "t": "Silvester, und dein Feuerwerk-Foto ist nur ein heller Fleck?",
+     "mood": "happy",
+     "pop": [
+      "🎆",
+      ""
+     ]
+    },
+    {
+     "t": "Mach daraus lange Lichtspuren.",
+     "mood": "shock",
+     "ev": "mark",
+     "pop": [
+      "✨",
+      "Lichtspuren"
+     ]
+    },
+    {
+     "t": "Drei Schritte, ganz ohne extra App.",
+     "mood": "happy",
+     "ev": "sticker",
+     "pop": [
+      "📱",
+      ""
+     ]
+    },
+    {
+     "t": "Ich bin Schalti, so geht es.",
+     "mood": "happy",
+     "pop": [
+      "👋",
+      "Schalti"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Live Photo einschalten",
+   "path": [
+    "Kamera",
+    "Foto",
+    "Live: Ein"
+   ],
+   "panel": {
+    "kind": "list",
+    "title": "Kamera",
+    "tag": "So sieht es aus",
+    "rows": [
+     {
+      "t": "Live Photo",
+      "sw": 0,
+      "flip": true
+     }
+    ]
+   },
+   "lines": [
+    {
+     "t": "Erstens: Schalte Live Photo ein.",
+     "mood": "happy",
+     "ev": "panel",
+     "pop": [
+      "📸",
+      ""
+     ]
+    },
+    {
+     "t": "Öffne die Kamera,",
+     "mood": "happy",
+     "ev": "p1"
+    },
+    {
+     "t": "wähle Foto",
+     "mood": "happy",
+     "ev": "p2"
+    },
+    {
+     "t": "und stell in den Kamera-Optionen Live auf Ein.",
+     "mood": "happy",
+     "ev": "p3"
+    },
+    {
+     "t": "Dein iPhone nimmt dann auch etwas vor und nach dem Auslösen mit auf.",
+     "mood": "cool",
+     "ev": "act",
+     "pop": [
+      "⏱️",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Ganz ruhig halten",
+   "path": [
+    "Kamera",
+    "Abstützen",
+    "Auslösen"
+   ],
+   "panel": {
+    "kind": "list",
+    "title": "Kamera",
+    "tag": "So geht es",
+    "rows": [
+     {
+      "t": "Abstützen"
+     },
+     {
+      "t": "Auslösen",
+      "hot": true
+     },
+     {
+      "t": "Kurz stillhalten"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "t": "Zweitens: Halte das iPhone ganz ruhig.",
+     "mood": "happy",
+     "ev": "panel",
+     "pop": [
+      "🤲",
+      ""
+     ]
+    },
+    {
+     "t": "Stütz es am besten auf einem Geländer ab,",
+     "mood": "happy",
+     "ev": "p1"
+    },
+    {
+     "t": "löse aus, wenn die Rakete aufsteigt,",
+     "mood": "happy",
+     "ev": "p2"
+    },
+    {
+     "t": "und halte danach noch kurz still.",
+     "mood": "happy",
+     "ev": "p3"
+    },
+    {
+     "t": "Wackelt das Handy, wird das ganze Bild unscharf.",
+     "mood": "shock",
+     "ev": "act",
+     "pop": [
+      "⚠️",
+      ""
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Langzeitbelichtung wählen",
+   "path": [
+    "Fotos",
+    "Live",
+    "Langzeitbelichtung"
+   ],
+   "panel": {
+    "kind": "list",
+    "title": "Live",
+    "tag": "So sieht es aus",
+    "rows": [
+     {
+      "t": "Live"
+     },
+     {
+      "t": "Endlosschleife"
+     },
+     {
+      "t": "Abpraller"
+     },
+     {
+      "t": "Langzeitbelichtung",
+      "hot": true
+     }
+    ]
+   },
+   "lines": [
+    {
+     "t": "Drittens: Mach daraus eine Langzeitbelichtung.",
+     "mood": "happy",
+     "ev": "panel",
+     "pop": [
+      "✨",
+      ""
+     ]
+    },
+    {
+     "t": "Öffne das Foto in der App Fotos,",
+     "mood": "happy",
+     "ev": "p1"
+    },
+    {
+     "t": "tippe oben auf Live",
+     "mood": "happy",
+     "ev": "p2"
+    },
+    {
+     "t": "und wähle Langzeitbelichtung.",
+     "mood": "happy",
+     "ev": "p3"
+    },
+    {
+     "t": "Jetzt ziehen die Funken lange Lichtspuren.",
+     "mood": "cool",
+     "ev": "act",
+     "pop": [
+      "🎆",
+      "Lichtspuren"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "pause": 0.05,
+   "checks": [
+    "Live Photo an",
+    "Ruhig halten",
+    "Langzeitbelichtung wählen"
+   ],
+   "lines": [
+    {
+     "t": "Also: Live Photo an,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "ganz ruhig halten",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und Langzeitbelichtung wählen.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

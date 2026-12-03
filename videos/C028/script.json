@@ -1,0 +1,166 @@
+{
+ "serie": "Chemie",
+ "kostuem": "molekuel",
+ "accent": "#FF6BD6",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "C028",
+ "titel": "Warum duftet ein Weihnachtsbaum?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4, Kostuem Molekuel. Stumme Demo v1 (3.12.2026). FAKTEN (Faktencheck 3.12.2026, eigener Agent): Terpene als fluechtige Duftstoffe aus Harzkanaelen der Nadeln, Pinen harzig, Bornylacetat praegt Tannen- und Fichtennadeloel, Nordmanntanne knapp 80 Prozent Marktanteil, wenig Harz, kaum Duft, Blaufichte kraeftiger Duft (Lexikon Essigsaeurebornylester; chemie.de 'The aroma of Christmas trees'; topagrar; web.de). Korrigiert: Blaufichte statt Fichten allgemein. Bild zeigt Duftstoffe bewusst nur als Kugelhaufen, keine Strukturformeln.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Duft nach *Wald*",
+   "emoji": "🎄",
+   "world": "c28Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Der Weihnachtsbaum steht, und das ganze Wohnzimmer riecht nach Wald.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Warum duftet ein Weihnachtsbaum?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum der beliebteste Baum kaum riecht.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Duft aus *Harz*",
+   "path": [],
+   "world": "c28Harz",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: In den Nadeln stecken winzige Kanäle voller Harz.",
+     "mood": "happy",
+     "ev": "harz"
+    },
+    {
+     "t": "Darin sind Duftstoffe, die leicht verdunsten. Sie heißen Terpene.",
+     "mood": "cool",
+     "ev": "terpen"
+    },
+    {
+     "t": "In der Wärme im Wohnzimmer verdunsten noch mehr davon.",
+     "mood": "shock",
+     "ev": "warm"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Die *Duftstoffe*",
+   "path": [],
+   "world": "c28Duft",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber wonach riecht das genau?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Ein wichtiger Stoff ist Pinen. Er riecht frisch und harzig.",
+     "mood": "happy",
+     "ev": "pinen"
+    },
+    {
+     "t": "Dazu kommt Bornylacetat, das nach Tannen- und Fichtennadeln riecht.",
+     "mood": "cool",
+     "ev": "bornyl"
+    },
+    {
+     "t": "Zusammen ergibt das den typischen Duft.",
+     "mood": "shock",
+     "ev": "mix"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Die stille *Tanne*",
+   "path": [],
+   "world": "c28Tanne",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und jetzt die Überraschung.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Der beliebteste Weihnachtsbaum bei uns ist die Nordmanntanne.",
+     "mood": "happy",
+     "ev": "nordmann"
+    },
+    {
+     "t": "Ihre Nadeln stechen kaum und halten lange, aber sie duftet nur schwach.",
+     "mood": "shock",
+     "ev": "schwach"
+    },
+    {
+     "t": "Kräftiger riecht zum Beispiel die Blaufichte.",
+     "mood": "cool",
+     "ev": "fichte"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "c28Out",
+   "pause": 0.05,
+   "checks": [
+    "Harz in den Nadeln",
+    "Terpene wie Pinen",
+    "Nordmanntanne riecht kaum"
+   ],
+   "lines": [
+    {
+     "t": "Also: In den Nadeln steckt Harz,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "seine Terpene machen den Duft,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und die Nordmanntanne riecht nur schwach.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Chemie verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

@@ -268,4 +268,37 @@ def B003():  # Zwei Dinos rennen (Trampeln), dann verfehlen sich (Wusch)
     d = .7; save('B003_0.wav', norm(clicks_(d, 8, 120, 40, .085) * env(len(T(d)), .05, .05), .3)); save('B003_1.wav', wind_(.6, .22))
 def B010():  # Zitrone: Schlecken, dann saures Quietschen
     save('B010_0.wav', norm(lp(noise(int(SR * .3)), .1) * env(int(SR * .3), .02, .1), .16)); save('B010_1.wav', sweep_(.5, 1200, 2400, .2, 0))
+
+# --- 3.12.2026: Gag-Geraeusche der naechsten 15 (P031, P032, P041, C028, C029, I034, I038, I053, I054, B055, B057, B073, B021, B043) ---
+def P031():  # Erde zieht vorbei (anschwellendes Sausen), dann heller Ding (naechster Punkt)
+    save('P031_0.wav', wind_(.6, .22)); save('P031_1.wav', ding_(1.2, 990, .28))
+def P032():  # Sonne sinkt (Abwaertsklang), dann Strassenlaterne geht an (Klick und Summen)
+    save('P032_0.wav', sweep_(.6, 800, 350, .16, 0)); d = 1.0; t = T(d); x = clicks_(d, 1, 1500, 200, .1) + .3 * np.sin(2 * np.pi * 120 * t) * env(len(t), .2, .3); save('P032_1.wav', norm(x * env(len(t), .002, .3), .26))
+def P041():  # Tippen mit Handschuh (dumpfe Klopfer), dann enttaeuschter Doppelton
+    d = .5; save('P041_0.wav', norm(lp(clicks_(d, 3, 300, 60, .14), .2) * env(len(T(d)), .002, .05), .26))
+    d = 1.0; t = T(d); x = np.sin(2 * np.pi * 330 * t) * (t < .3) * np.exp(-t * 3) + np.sin(2 * np.pi * 262 * t) * (t >= .3) * np.exp(-(t - .3).clip(0) * 3.5); save('P041_1.wav', norm(x * env(len(t), .005, .3), .26))
+def C028():  # Schnuppern, dann weiches Glitzer-Ding
+    d = .5; t = T(d); save('C028_0.wav', norm(hp(lp(noise(len(t)), .3), .05) * (np.sin(2 * np.pi * 6 * t) > 0) * env(len(t), .02, .05), .18)); save('C028_1.wav', ding_(1.2, 1320, .26))
+def C029():  # Blei zischt ins Wasser, dann Warn-Piep
+    d = .6; t = T(d); save('C029_0.wav', norm(hp(noise(len(t)), .4) * np.exp(-t * 4) * env(len(t), .01, .1), .24)); save('C029_1.wav', sweep_(.5, 1200, 1200, .18, 0))
+def I034():  # Speicherbalken laeuft voll (steigender Ton), dann Fehler-Doppelton
+    save('I034_0.wav', sweep_(.6, 300, 900, .16, 0)); d = .9; t = T(d); x = np.sign(np.sin(2 * np.pi * 220 * t)) * ((t < .2) | ((t > .3) & (t < .5))) * .5; save('I034_1.wav', norm(lp(x, .3) * env(len(t), .003, .2), .22))
+def I038():  # Musik-Wellen (Rauschen), dann Treffer-Ding
+    d = .5; t = T(d); save('I038_0.wav', norm(lp(noise(len(t)), .2) * (1 + .5 * np.sin(2 * np.pi * 8 * t)) * env(len(t), .05, .05), .18)); save('I038_1.wav', ding_(1.1, 1175, .3))
+def I053():  # Auto rast (Motor steigt), dann faellt durch den Boden (Pfeifen nach unten)
+    save('I053_0.wav', sweep_(.6, 120, 260, .22, .5)); save('I053_1.wav', sweep_(1.0, 1400, 200, .22, .1))
+def I054():  # Autos fahren vorbei (Wusch), dann Navi-Ping
+    save('I054_0.wav', wind_(.5, .22)); save('I054_1.wav', ding_(1.0, 1050, .28))
+def B055():  # Flugsaurier schlaegt mit den Fluegeln (Flattern), dann Ruf nach oben
+    d = .6; t = T(d); save('B055_0.wav', norm(lp(noise(len(t)), .15) * (np.sin(2 * np.pi * 7 * t) > .2) * env(len(t), .02, .05), .24)); save('B055_1.wav', sweep_(.7, 700, 1300, .2, .4))
+def B057():  # T. rex: tiefes Grollen, dann kurzes Bruellen
+    d = .6; g = growl(d, 55, 65, .5); save('B057_0.wav', norm(lp(g, .2) * env(len(g), .1, .05), .26))
+    d = 1.4; t = T(d); g = growl(d, 90, 60, .8); save('B057_1.wav', norm(g * env(len(t), .03, .5), .4))
+def B073():  # Decke raschelt, dann sanftes Ausatmen
+    d = .5; t = T(d); save('B073_0.wav', norm(hp(lp(noise(len(t)), .4), .05) * (1 + .6 * np.sin(2 * np.pi * 9 * t)) * env(len(t), .05, .1), .18)); save('B073_1.wav', norm(lp(noise(int(SR * 1.0)), .08) * env(int(SR * 1.0), .2, .6), .18))
+def B021():  # Zuendschnur zischt, dann Boeller-Knall
+    d = .6; t = T(d); save('B021_0.wav', norm(hp(noise(len(t)), .5) * (1 + .4 * np.sin(2 * np.pi * 30 * t)) * env(len(t), .02, .02), .18)); save('B021_1.wav', boom_(1.2, 75, .42, .2))
+def B043():  # Schichten loesen sich: kurzes Rascheln, dann weiche Aufpraller nacheinander
+    d = .35; t = T(d); save('B043_0.wav', norm(hp(lp(noise(len(t)), .4), .05) * env(len(t), .03, .08), .2))
+    d = 1.4; save('B043_1.wav', norm(lp(clicks_(d, 5, 180, 30, .12), .3) * env(len(T(d)), .002, .3), .3))
 for a in sys.argv[1:]: globals()[a]()

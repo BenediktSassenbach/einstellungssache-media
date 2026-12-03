@@ -1,0 +1,166 @@
+{
+ "serie": "Informatik",
+ "kostuem": "roboter",
+ "accent": "#2EE6A0",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "I038",
+ "titel": "Wie erkennt Shazam ein Lied in Sekunden?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4, Kostuem Roboter. Stumme Demo v1 (3.12.2026). FAKTEN (Faktencheck 3.12.2026, eigener Agent): Verfahren nach Avery Wang, An Industrial-Strength Audio Search Algorithm, ISMIR 2003: Spektrogramm, Spitzen (Constellation Map), Hashes aus Punktpaaren (f1, f2, Zeitabstand), Treffer bei gleichem Zeitversatz, robust gegen Laerm. Korrigiert: Frequenzen statt Tonhoehen, Zeitversatz statt Takt, 'ziemlich sicher' statt eindeutig.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Titel in *Sekunden*",
+   "emoji": "🎵",
+   "world": "i38Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Party, ein Lied läuft, Handy hoch, und der Titel ist da.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Wie erkennt Shazam ein Lied so schnell?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum das sogar im Lärm klappt.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Ein Bild aus *Ton*",
+   "path": [],
+   "world": "i38Bild",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Die App zerlegt den Ton Moment für Moment in seine Frequenzen, also hohe und tiefe Anteile.",
+     "mood": "happy",
+     "ev": "zerleg"
+    },
+    {
+     "t": "Daraus entsteht ein Bild, das Spektrogramm.",
+     "mood": "cool",
+     "ev": "spektro"
+    },
+    {
+     "t": "Sie merkt sich nur die stärksten Punkte darin.",
+     "mood": "shock",
+     "ev": "punkte"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Ein *Fingerabdruck*",
+   "path": [],
+   "world": "i38Abdruck",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber wie wird daraus ein Titel?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Je zwei Punkte werden zu einem Paar: zwei Frequenzen und der Zeitabstand dazwischen.",
+     "mood": "happy",
+     "ev": "paar"
+    },
+    {
+     "t": "Viele Paare ergeben einen Fingerabdruck.",
+     "mood": "cool",
+     "ev": "abdruck"
+    },
+    {
+     "t": "Ein Server vergleicht ihn mit den Fingerabdrücken von Millionen Liedern.",
+     "mood": "shock",
+     "ev": "server"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Lärm *stört* kaum",
+   "path": [],
+   "world": "i38Laerm",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und warum klappt das auf der Party?",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Die stärksten Punkte bleiben auch im Lärm meist die stärksten.",
+     "mood": "happy",
+     "ev": "stark"
+    },
+    {
+     "t": "Es reicht, wenn genug Paare mit dem gleichen Zeitversatz zusammenpassen.",
+     "mood": "cool",
+     "ev": "takt"
+    },
+    {
+     "t": "Dann ist der Treffer ziemlich sicher.",
+     "mood": "happy",
+     "ev": "treffer"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "i38Out",
+   "pause": 0.05,
+   "checks": [
+    "Ton wird zum Bild",
+    "Paare bilden Fingerabdruck",
+    "Starkes übersteht Lärm"
+   ],
+   "lines": [
+    {
+     "t": "Also: Der Ton wird zum Bild,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "Punktpaare werden zum Fingerabdruck,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und die stärksten Punkte überstehen den Lärm.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Informatik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

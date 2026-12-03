@@ -1,0 +1,166 @@
+{
+ "serie": "Chemie",
+ "kostuem": "labor",
+ "accent": "#FF6BD6",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "C029",
+ "titel": "Warum gibt es keine Bleigießen-Sets mehr?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4, Kostuem Labor. Stumme Demo v1 (3.12.2026). FAKTEN (Faktencheck 3.12.2026, eigener Agent): Verkauf von Bleigiess-Sets an Privatleute seit 1.3.2018 untersagt, Grund Einstufung von Blei als fortpflanzungsgefaehrdend (Repr. 1A) nach VO (EU) 2016/1179, Grenze 0,3 Prozent fuer massives Blei, Sets hatten ueber 70 Prozent; Blei giftig, reichert sich an, schaedigt vor allem bei Kindern das Nervensystem; Abrieb an den Haenden, giftige Daempfe beim Erhitzen; Wachs- und Zinn-Sets als Ersatz (EUR-Lex VO 2016/1179; Oeko-Test; Stiftung Warentest 'Bleigiessen: Besser bleifrei'; BfR). Korrigiert: nicht das Giessen, sondern der Verkauf der Sets ist verboten; richtige Rechtsgrundlage statt REACH-Kinderregel; Zahlen 0,3 und ueber 70 Prozent.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Blei-Sets *verboten*?",
+   "emoji": "🎆",
+   "world": "c29Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Silvester, Löffel über die Kerze, Blei schmelzen.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Warum gibt es keine Bleigießen-Sets mehr?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, womit du heute stattdessen gießt.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Das *Verbot*",
+   "path": [],
+   "world": "c29Verbot",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Seit März 2018 dürfen Bleigießen-Sets mit echtem Blei in der EU nicht mehr verkauft werden.",
+     "mood": "happy",
+     "ev": "verbot"
+    },
+    {
+     "t": "Seitdem stuft die EU Blei als Stoff ein, der die Fruchtbarkeit und ungeborene Kinder schädigen kann. So etwas darf nicht an Privatleute verkauft werden.",
+     "mood": "cool",
+     "ev": "regel"
+    },
+    {
+     "t": "Erlaubt sind höchstens 0,3 Prozent Blei, die Sets hatten über 70 Prozent.",
+     "mood": "shock",
+     "ev": "grenze"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Giftiges *Blei*",
+   "path": [],
+   "world": "c29Blei",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber warum ist Blei so schlimm?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Blei ist ein giftiges Schwermetall.",
+     "mood": "happy",
+     "ev": "gift"
+    },
+    {
+     "t": "Es kann sich im Körper anreichern und vor allem bei Kindern Nerven und Gehirn schädigen.",
+     "mood": "shock",
+     "ev": "koerper"
+    },
+    {
+     "t": "Beim Anfassen bleibt Blei an den Fingern und kann so in den Mund gelangen. Beim Erhitzen entstehen außerdem giftige Dämpfe.",
+     "mood": "cool",
+     "ev": "finger"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Wachs statt *Blei*",
+   "path": [],
+   "world": "c29Wachs",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und was nimmst du jetzt?",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Heute gibt es Sets mit Wachs.",
+     "mood": "happy",
+     "ev": "wachs"
+    },
+    {
+     "t": "Das heiße Wachs kommt in kaltes Wasser und wird schnell fest, genau wie früher das Blei.",
+     "mood": "cool",
+     "ev": "fest"
+    },
+    {
+     "t": "Die Figur deuten kannst du trotzdem.",
+     "mood": "shock",
+     "ev": "figur"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "c29Out",
+   "pause": 0.05,
+   "checks": [
+    "Verkaufsverbot seit 2018",
+    "Blei ist giftig",
+    "Wachs statt Blei"
+   ],
+   "lines": [
+    {
+     "t": "Also: Bleigießen-Sets darf man seit 2018 nicht mehr verkaufen,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "weil Blei giftig ist,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und heute gießt du mit Wachs.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Chemie verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

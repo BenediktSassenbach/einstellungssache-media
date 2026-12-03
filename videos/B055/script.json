@@ -1,0 +1,166 @@
+{
+ "serie": "Bio",
+ "kostuem": "dinoforscher",
+ "accent": "#A8E63C",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "B055",
+ "titel": "Ist ein Flugsaurier ein Dinosaurier?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT DINO (Skript 4 mit Look-Regeln), Kostuem Dino-Forscher. Stumme Demo v1 (3.12.2026). FAKTEN (Faktencheck 3.12.2026, eigener Agent): Flugsaurier nahe Verwandte (Ornithodira), keine Dinosaurier; Flughaut am verlaengerten vierten Finger; groesste Spannweite rund 10 m (Quetzalcoatlus, Hatzegopteryx); offene Hueftpfanne als Dino-Merkmal fehlt Flugsauriern; Voegel stammen von kleinen Theropoden ab und sind Dinosaurier (Padian, PeerJ 2015; JVP 2021 Quetzalcoatlus). Korrigiert: Beinstellung gestrichen, da Flugsaurier ebenfalls aufrechte Hinterbeine hatten.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Fliegender *Dino*?",
+   "emoji": "🦅",
+   "world": "b55Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Im Film fliegt der Pteranodon zwischen den Dinos durch die Luft.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Ist ein Flugsaurier ein Dinosaurier?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, welche Dinos heute wirklich fliegen.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Der *Flügel*",
+   "path": [],
+   "world": "b55Fluegel",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Flugsaurier flogen mit einer Haut, die an einem extrem langen vierten Finger gespannt war.",
+     "mood": "happy",
+     "ev": "finger"
+    },
+    {
+     "t": "Die größten hatten eine Spannweite von rund zehn Metern.",
+     "mood": "shock",
+     "ev": "spann"
+    },
+    {
+     "t": "Sie lebten zur selben Zeit wie die Dinosaurier.",
+     "mood": "cool",
+     "ev": "zeit"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Die *Hüfte* entscheidet",
+   "path": [],
+   "world": "b55Huefte",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber was macht einen Dino zum Dino?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Bei Dinosauriern hat die Hüftpfanne ein Loch in der Mitte.",
+     "mood": "happy",
+     "ev": "beine"
+    },
+    {
+     "t": "Diese offene Hüftpfanne haben Flugsaurier nicht.",
+     "mood": "shock",
+     "ev": "nicht"
+    },
+    {
+     "t": "Sie sind nahe Verwandte, aber keine Dinosaurier.",
+     "mood": "cool",
+     "ev": "verwandt"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Echte Flug-*Dinos*",
+   "path": [],
+   "world": "b55Vogel",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und jetzt die Überraschung.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Die Dinos, die wirklich fliegen, sind die Vögel.",
+     "mood": "happy",
+     "ev": "vogel"
+    },
+    {
+     "t": "Sie stammen von kleinen Raubdinosauriern ab und zählen selbst zu den Dinosauriern.",
+     "mood": "cool",
+     "ev": "ab"
+    },
+    {
+     "t": "Die Taube vor deinem Fenster ist also ein Dino, der Flugsaurier nicht.",
+     "mood": "shock",
+     "ev": "taube"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "b55Out",
+   "pause": 0.05,
+   "checks": [
+    "Flug mit Hautflügel",
+    "Hüfte macht den Dino",
+    "Vögel sind Dinos"
+   ],
+   "lines": [
+    {
+     "t": "Also: Flugsaurier flogen mit Haut,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "ihre Hüfte war keine Dino-Hüfte,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und die echten Flug-Dinos sind die Vögel.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Bio verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

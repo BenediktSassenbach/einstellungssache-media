@@ -1,0 +1,166 @@
+{
+ "serie": "Bio",
+ "kostuem": "skelett",
+ "accent": "#A8E63C",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "B021",
+ "titel": "Warum zuckst du bei einem Knall zusammen?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT ANATOMIE, Kostuem Skelett. Stumme Demo v1 (3.12.2026). FAKTEN (Faktencheck 3.12.2026, eigener Agent): Schreckreflex ueber Hoernerv, Cochleariskern, Nucleus reticularis pontis caudalis, motorische Nervenzellen; Lidschlag nach rund 20 bis 40 ms; Reaktion vom Kopf abwaerts schuetzt Augen und Nacken; Habituation bei Wiederholung (Startle response, Davis-Schaltkreis-Uebersicht PMC9044405). Korrigiert: Grosshirn 'nicht gebraucht' statt 'gar nicht gefragt', ueber Nerven statt direkt.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Knall und *Zuck*",
+   "emoji": "💥",
+   "world": "b21Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Ein Böller knallt, und du zuckst, bevor du nachdenkst.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Warum zuckst du bei einem Knall zusammen?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum es beim zweiten Böller weniger wird.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Die *Abkürzung*",
+   "path": [],
+   "world": "b21Kurz",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Der Schreck nimmt eine Abkürzung.",
+     "mood": "happy",
+     "ev": "kurz"
+    },
+    {
+     "t": "Das Signal läuft vom Ohr in den Hirnstamm und von dort über Nerven zu den Muskeln.",
+     "mood": "cool",
+     "ev": "weg"
+    },
+    {
+     "t": "Das Großhirn wird dafür nicht gebraucht. Das ist der Schreckreflex.",
+     "mood": "shock",
+     "ev": "reflex"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Schneller als *Denken*",
+   "path": [],
+   "world": "b21Schnell",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber wie schnell ist das?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Die ersten Muskeln zucken schon nach wenigen Hundertstelsekunden.",
+     "mood": "happy",
+     "ev": "zeit"
+    },
+    {
+     "t": "Augen zu, Schultern hoch, Kopf runter.",
+     "mood": "shock",
+     "ev": "pose"
+    },
+    {
+     "t": "So schützt du Augen und Nacken, bevor du weißt, was los ist.",
+     "mood": "cool",
+     "ev": "schutz"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Der *Gewöhnungseffekt*",
+   "path": [],
+   "world": "b21Gewoehn",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und jetzt der zweite Böller.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Kommt der gleiche Knall immer wieder, wird der Reflex schwächer.",
+     "mood": "happy",
+     "ev": "weniger"
+    },
+    {
+     "t": "Dein Gehirn lernt: harmlos.",
+     "mood": "cool",
+     "ev": "lernt"
+    },
+    {
+     "t": "Darum zuckst du beim ersten Böller am stärksten.",
+     "mood": "happy",
+     "ev": "erst"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "b21Out",
+   "pause": 0.05,
+   "checks": [
+    "Abkürzung über den Hirnstamm",
+    "Schneller als Denken",
+    "Gewöhnung dämpft"
+   ],
+   "lines": [
+    {
+     "t": "Also: Der Schreck nimmt eine Abkürzung,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "er ist schneller als dein Denken,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und mit jedem Knall wird er schwächer.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Bio verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

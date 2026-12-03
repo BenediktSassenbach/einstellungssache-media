@@ -1,0 +1,165 @@
+{
+ "serie": "Bio",
+ "kostuem": "forscher",
+ "accent": "#A8E63C",
+ "id": "B043",
+ "titel": "Wie ist dein Ellenbogen aufgebaut?",
+ "design": "3.3",
+ "gagTag": "[gasps]",
+ "gagDelay": 0,
+ "gagZeile": 1,
+ "quelle": "SCHICHT FUER SCHICHT, Folge 5 der Reihenfolge (nach Schulter). Kostuem Forscher. Stumme Demo v1 (3.12.2026). FAKTEN (Faktencheck 3.12.2026, eigener Agent): Oberarmknochen, Elle, Speiche; drei Gelenke (Humeroulnar, Humeroradial, proximales Radioulnar) in einer gemeinsamen Kapsel; Knorpel, Gelenkfluessigkeit; Seitenbaender innen und aussen, Ringband haelt den Speichenkopf beim Drehen; Bizeps beugt (Ansatz Speiche), Trizeps streckt (Olekranon der Elle); N. ulnaris hinten innen oberflaechlich, Kribbeln bis in den kleinen Finger (Kenhub Elbow joint; StatPearls Elbow Joint). Korrigiert: Ansage 'Antwort vom Anfang' zum Nerv verschoben.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Dein *Ellenbogen* von innen",
+   "emoji": "💪",
+   "world": "h43hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "In deinem Ellenbogen stecken drei Gelenke in einer einzigen Kapsel.",
+     "mood": "shock",
+     "ev": "fast"
+    },
+    {
+     "t": "Wie ist dein Ellenbogen aufgebaut?",
+     "mood": "happy",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, was beim Musikknochen kribbelt.",
+     "mood": "cool",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Drei *Knochen*",
+   "path": [],
+   "world": "h43a",
+   "pause": 0.35,
+   "lines": [
+    {
+     "t": "Schicht eins: Oberarmknochen, Elle und Speiche.",
+     "mood": "happy",
+     "ev": "panel"
+    },
+    {
+     "t": "Zusammen bilden sie drei Gelenke: zum Beugen und zum Drehen des Unterarms.",
+     "mood": "shock",
+     "ev": "p1"
+    },
+    {
+     "t": "Schicht zwei: Knorpel auf allen Gelenkflächen.",
+     "mood": "happy",
+     "ev": "p2"
+    },
+    {
+     "t": "So gleiten die Knochen glatt aneinander.",
+     "mood": "cool",
+     "ev": "act"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Kapsel und *Bänder*",
+   "path": [],
+   "world": "h43b",
+   "pause": 0.35,
+   "lines": [
+    {
+     "t": "Schicht drei: eine gemeinsame Kapsel für alle drei Gelenke.",
+     "mood": "happy",
+     "ev": "panel"
+    },
+    {
+     "t": "Innen schmiert Gelenkflüssigkeit.",
+     "mood": "happy",
+     "ev": "p1"
+    },
+    {
+     "t": "Schicht vier: Bänder an beiden Seiten und ein Ringband um den Kopf der Speiche.",
+     "mood": "happy",
+     "ev": "p2"
+    },
+    {
+     "t": "Das Ringband hält die Speiche fest, während sie sich dreht.",
+     "mood": "shock",
+     "ev": "act"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Muskeln und *Nerv*",
+   "path": [],
+   "world": "h43c",
+   "pause": 0.2,
+   "lines": [
+    {
+     "t": "Schicht fünf: Bizeps vorne beugt, Trizeps hinten streckt.",
+     "mood": "happy",
+     "ev": "panel"
+    },
+    {
+     "t": "Ihre Sehnen setzen an Speiche und Elle an.",
+     "mood": "cool",
+     "ev": "p1"
+    },
+    {
+     "t": "Jetzt die Antwort vom Anfang. Schicht sechs: der Ellennerv. Er läuft hinten innen direkt unter der Haut.",
+     "mood": "happy",
+     "ev": "p2"
+    },
+    {
+     "t": "Stößt du ihn an, kribbelt es bis in den kleinen Finger. Das ist der Musikknochen.",
+     "mood": "shock",
+     "ev": "act"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "h43out",
+   "pause": 0.6,
+   "checks": [
+    "Drei Gelenke, eine Kapsel",
+    "Ringband hält die Speiche",
+    "Nerv macht das Kribbeln"
+   ],
+   "lines": [
+    {
+     "t": "Also: Drei Gelenke in einer Kapsel,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "Bänder halten alles zusammen,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und der Ellennerv sorgt für das Kribbeln.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Bio verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

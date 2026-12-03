@@ -1,0 +1,166 @@
+{
+ "serie": "Informatik",
+ "kostuem": "gamer",
+ "accent": "#7C5CFF",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "I053",
+ "titel": "Warum gibt es in Spielen Glitches?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4, Kostuem Gamer, GTA-Platz ohne Spielbilder (allgemein ueber Spiele). Stumme Demo v1 (3.12.2026). FAKTEN (Faktencheck 3.12.2026, eigener Agent): Physik in festen Schritten (Unity Standard 0,02 s = 50 Hz, 60 Hz ueblich), Kollision pro Schritt, Tunneling bei schnellen Objekten, Patch = Fehler-Update (Glenn Fiedler 'Fix Your Timestep'; Unity-Handbuch Fixed Timestep; Doku Continuous Collision Detection). Korrigiert: 50 oder 60 statt 30 oder 60, Schritt statt Bild, keine Behauptung 'alle nutzen aus', nicht jeder Fehler wird gefunden.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Durch die *Wand*?",
+   "emoji": "👾",
+   "world": "i53Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Ein Auto rast in eine Wand und landet plötzlich unter der Karte.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Warum gibt es in Spielen Glitches?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum solche Fehler oft mit einem Update verschwinden.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Schritt für *Schritt*",
+   "path": [],
+   "world": "i53Schritt",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Ein Spiel rechnet die Welt nicht durchgehend, sondern in kleinen Schritten, oft 50 oder 60 Mal pro Sekunde.",
+     "mood": "happy",
+     "ev": "schritt"
+    },
+    {
+     "t": "Nach jedem Schritt prüft es: Berührt etwas eine Wand?",
+     "mood": "cool",
+     "ev": "pruef"
+    },
+    {
+     "t": "Dazwischen schaut es nicht hin.",
+     "mood": "shock",
+     "ev": "luecke"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Durch die *Lücke*",
+   "path": [],
+   "world": "i53Tunnel",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber wie kommt das Auto durch die Wand?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Ist ein Auto sehr schnell, steht es in einem Schritt vor der Wand und im nächsten schon dahinter.",
+     "mood": "happy",
+     "ev": "vorher"
+    },
+    {
+     "t": "Die Berührung fällt genau in die Lücke.",
+     "mood": "shock",
+     "ev": "durch"
+    },
+    {
+     "t": "Das nennt man Tunneling.",
+     "mood": "cool",
+     "ev": "name"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Der *Patch*",
+   "path": [],
+   "world": "i53Patch",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und warum verschwinden solche Fehler wieder?",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Viele Glitches entstehen in Situationen, mit denen die Entwickler nicht gerechnet haben.",
+     "mood": "happy",
+     "ev": "timing"
+    },
+    {
+     "t": "Finden die Entwickler den Fehler, schließen sie die Lücke mit einem Update.",
+     "mood": "cool",
+     "ev": "fix"
+    },
+    {
+     "t": "Das heißt Patch.",
+     "mood": "happy",
+     "ev": "patch"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "i53Out",
+   "pause": 0.05,
+   "checks": [
+    "Welt in kleinen Schritten",
+    "Schnelles fällt durch die Lücke",
+    "Patch schließt die Lücke"
+   ],
+   "lines": [
+    {
+     "t": "Also: Spiele rechnen in kleinen Schritten,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "Schnelles fällt durch die Lücke,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und ein Patch schließt sie.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Informatik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

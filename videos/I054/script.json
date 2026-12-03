@@ -1,0 +1,166 @@
+{
+ "serie": "Informatik",
+ "kostuem": "gamer",
+ "accent": "#7C5CFF",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "I054",
+ "titel": "Wie finden Autos im Spiel ihren Weg durch die Stadt?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4, Kostuem Gamer, GTA-Platz ohne Spielbilder. Stumme Demo v1 (3.12.2026). FAKTEN (Faktencheck 3.12.2026, eigener Agent): Strassennetz als Graph, A* mit f = g + h und Luftlinie als Heuristik findet den kuerzesten Weg, Navis rechnen auf Strassengraphen (Dijkstra, A* und Varianten), KI-Verkehr folgt Spuren und haelt Abstand (Red Blob Games 'Introduction to A*'; learngraphtheory.org). Korrigiert: A* korrekt beschrieben (g + h), 'Kosten' statt Preis, A* nur fuer Autos mit Ziel.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Wer *lenkt* hier?",
+   "emoji": "🚗",
+   "world": "i54Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "In der Spielstadt fahren überall Autos und biegen richtig ab.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Wie finden die Autos ihren Weg?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum dein Navi ganz ähnlich rechnet.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Ein Netz aus *Punkten*",
+   "path": [],
+   "world": "i54Netz",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Für den Computer ist die Stadt ein Netz.",
+     "mood": "happy",
+     "ev": "netz"
+    },
+    {
+     "t": "Jede Kreuzung ist ein Punkt, jede Straße eine Linie dazwischen.",
+     "mood": "cool",
+     "ev": "punkte"
+    },
+    {
+     "t": "Jede Linie hat Kosten, zum Beispiel ihre Länge.",
+     "mood": "shock",
+     "ev": "preis"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Der *A-Stern*",
+   "path": [],
+   "world": "i54Stern",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber wie findet das Auto den kürzesten Weg?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Hat ein Auto ein Ziel, nutzen viele Spiele dafür ein Suchverfahren namens A-Stern.",
+     "mood": "happy",
+     "ev": "astern"
+    },
+    {
+     "t": "Es rechnet den schon gefahrenen Weg plus die Luftlinie bis zum Ziel und probiert zuerst, wo diese Summe am kleinsten ist.",
+     "mood": "cool",
+     "ev": "luft"
+    },
+    {
+     "t": "So findet es den kürzesten Weg, meist ohne die ganze Stadt durchzurechnen.",
+     "mood": "shock",
+     "ev": "schnell"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "*Spur* halten",
+   "path": [],
+   "world": "i54Spur",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und jetzt dein Navi.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Auch Navis rechnen die Straßen als Netz und suchen darin den besten Weg.",
+     "mood": "happy",
+     "ev": "navi"
+    },
+    {
+     "t": "Im Spiel folgt jedes Auto danach seiner Spur und hält Abstand zum Vordermann.",
+     "mood": "cool",
+     "ev": "spur"
+    },
+    {
+     "t": "Bremst einer, bremst der dahinter.",
+     "mood": "happy",
+     "ev": "brems"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "i54Out",
+   "pause": 0.05,
+   "checks": [
+    "Stadt als Netz",
+    "A-Stern sucht klug",
+    "Navi rechnet ähnlich"
+   ],
+   "lines": [
+    {
+     "t": "Also: Die Stadt ist ein Netz,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "A-Stern sucht darin klug den Weg,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und dein Navi rechnet ganz ähnlich.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Informatik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}
