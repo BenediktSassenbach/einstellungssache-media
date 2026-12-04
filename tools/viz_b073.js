@@ -23,7 +23,7 @@ const heat73 = (x, y, t, k) => { let s = ''; for (let i = 0; i < 3; i++) { const
 
 // ---------- Einstieg ----------
 WORLD.b73Hook = function (sc, ev, t, lt) { const lo = ev.loop; const f = ease(cl((lt - .6) / .8)); let s = room73(t) + bed73(t, f);
-  if (lo !== undefined) s += cardZ(760, 1220, 300, 76, '#FF8A5A', cl(lo / .4)) + svgT(760, 1232, 'Warme Füße?', 30, '#FFD0B8');
+  if (lo !== undefined) s += cardZ(300, 820, 300, 76, '#FF8A5A', cl(lo / .4)) + svgT(300, 832, 'Warme Füße?', 30, '#FFD0B8');
   return W(s + shade3()); };
 WMASC.b73Hook = (ev, t, lt) => stay3([XCb73 - 300, GCb73 + 80], 1, { r: 3 * Math.sin(t * 2), mood: ev.frage !== undefined && ev.loop === undefined ? 'shock' : 'happy' });
 

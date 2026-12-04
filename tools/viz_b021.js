@@ -23,7 +23,7 @@ const bang21 = (x, y, k) => { let s = '<g opacity="' + k.toFixed(2) + '">'; for 
 // ---------- Einstieg ----------
 WORLD.b21Hook = function (sc, ev, t, lt) { const lo = ev.loop; const bt = lt - 1.0, zu = bt > 0 ? Math.exp(-bt * 2.5) * Math.min(1, bt * 20) : 0;
   let s = nye21(t) + pers21(760, 1120, 1, zu) + (bt > 0 && bt < .8 ? bang21(480, 1000, 1 - bt / .8) : '');
-  if (lo !== undefined) s += cardZ(300, 1230, 300, 76, ACb21, cl(lo / .4)) + svgT(300, 1242, '2. Böller?', 30, '#C8F07A');
+  if (lo !== undefined) s += cardZ(300, 860, 300, 76, ACb21, cl(lo / .4)) + svgT(300, 872, '2. Böller?', 30, '#C8F07A');
   return W(s + shade3()); };
 WMASC.b21Hook = (ev, t, lt) => stay3([XCb21 - 300, GCb21 + 60], 1, { r: 3 * Math.sin(t * 2), mood: lt > 1 && lt < 2.2 ? 'shock' : 'happy' });
 
