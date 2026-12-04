@@ -13,7 +13,7 @@ const plug33 = (x, y, s, o) => { o = o || {}; const K = 'stroke="' + ST33p + '" 
 
 // ---------- Einstieg ----------
 WORLD.p33Hook = function (sc, ev, t, lt) { const q = ease(cl((lt - .5) / 1)); let s = hall33(t) + '<path d="M200 820 Q400 1120 ' + lerp(690, 560, q).toFixed(0) + ' 975" stroke="#F4F6FB" stroke-width="16" fill="none"/>' + plug33(lerp(690, 560, q) - 70, 975, .9, { sleeve: 1 });
-  s += k3loop(ev, 300, 1030, 320, 'Wann gefährlich?', '#FF6B6B'); return W(s + shade3()); };
+  s += k3loop(ev, 560, 720, 320, 'Wann gefährlich?', '#FF6B6B'); return W(s + shade3()); };
 WMASC.p33Hook = k3mHook(K3.XC - 220, K3.GC + 80);
 
 // ---------- Teil 1: Strom braucht einen Kreis ----------

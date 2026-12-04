@@ -32,7 +32,7 @@ WMASC.p40Netz = k3mLab('atom');
 
 // ---------- Teil 3: Die Atomuhr ----------
 WORLD.p40Atom = function (sc, ev, t, lt) { const pt = ev.ptb, ca = ev.caesium, mi = ev.million; let s = nye40(t); const k = pt === undefined ? 0 : ease(cl(pt / .5));
-  let c = '<rect x="300" y="700" width="200" height="300" rx="20" fill="#C9CFDB" stroke="' + ST40p + '" stroke-width="6"/>' + svgT(400, 1040, 'Braunschweig', 26, '#BFE2FF');
+  let c = '<rect x="300" y="700" width="200" height="300" rx="20" fill="#C9CFDB" stroke="' + ST40p + '" stroke-width="6"/><rect x="330" y="740" width="140" height="70" rx="10" fill="#1A2440"/><circle cx="360" cy="900" r="18" fill="#5CE1FF"/><circle cx="440" cy="900" r="18" fill="#FFD24A"/><rect x="330" y="950" width="140" height="18" rx="9" fill="#8A93A8"/>' + svgT(400, 788, 'Cs', 44, '#5CE1FF') + svgT(400, 1040, 'Braunschweig', 26, '#BFE2FF');
   if (ca !== undefined) for (let i = 0; i < 5; i++) c += '<circle cx="' + (360 + i * 20) + '" cy="' + (780 + 30 * Math.sin(t * 6 + i)).toFixed(0) + '" r="10" fill="#FFD24A"/>';
   if (mi !== undefined) c += svgT(680, 820, '1 Sekunde', 40, '#FFE68A') + svgT(680, 880, 'in 130 Mio. Jahren', 30, '#F4F6FB');
   s += k3card(k, '#FFD24A', c); return W(s + shade3(), slot(ev, [['ptb', 'Offizielle Zeit aus Braunschweig'], ['caesium', 'Strahlung, auf die Cäsium reagiert'], ['million', 'Rund 1 Sekunde in 130 Mio. Jahren', 'hot']])); };
