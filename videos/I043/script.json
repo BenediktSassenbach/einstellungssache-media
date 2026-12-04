@@ -1,0 +1,166 @@
+{
+ "serie": "Informatik",
+ "kostuem": "roboter",
+ "accent": "#2EE6A0",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "I043",
+ "titel": "Wie erkennt Face ID dich im Dunkeln?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4, Kostuem Roboter. Stumme Demo v1 (4.12.2026). FAKTEN (Faktencheck 4.12.2026, eigener Agent): Apple Support 'Informationen zur fortschrittlichen Technologie von Face ID' (support.apple.com/de-de/102381): TrueDepth-Kamera projiziert Tausende unsichtbare Punkte fuer eine Tiefenkarte und nimmt ein Infrarotbild auf, funktioniert sogar in voelliger Dunkelheit, braucht Tiefeninformationen, die 2D-Fotos nicht haben, prueft Aufmerksamkeit und offene Augen (abschaltbar), Daten verschluesselt in der Secure Enclave, verlassen das Geraet nicht. Korrigiert: Tausende statt 30.000.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Entsperrt im *Dunkeln*",
+   "emoji": "🌙",
+   "world": "i43Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Stockdunkel, du schaust aufs iPhone, und es entsperrt trotzdem.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Wie erkennt Face ID dich im Dunkeln?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum ein Foto von dir nicht reicht.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Unsichtbares *Licht*",
+   "path": [],
+   "world": "i43Infrarot",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Face ID nutzt Infrarotlicht, das deine Augen nicht sehen.",
+     "mood": "happy",
+     "ev": "ir"
+    },
+    {
+     "t": "Ein Infrarot-Strahler beleuchtet dein Gesicht, eine Infrarot-Kamera nimmt es auf.",
+     "mood": "cool",
+     "ev": "kamera"
+    },
+    {
+     "t": "Dafür braucht es kein Licht im Raum.",
+     "mood": "shock",
+     "ev": "dunkel"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Tausende *Punkte*",
+   "path": [],
+   "world": "i43Punkte",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber woher kennt es dein Gesicht?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Ein Projektor wirft Tausende unsichtbare Punkte auf dein Gesicht.",
+     "mood": "happy",
+     "ev": "punkte"
+    },
+    {
+     "t": "Daraus entsteht eine Tiefenkarte, also ein 3D-Bild.",
+     "mood": "cool",
+     "ev": "tiefe"
+    },
+    {
+     "t": "Das wird mit den gespeicherten Daten deines Gesichts verglichen.",
+     "mood": "shock",
+     "ev": "vergleich"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Kein *Foto*",
+   "path": [],
+   "world": "i43Foto",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und warum klappt kein Foto?",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Ein Foto ist flach und hat keine Tiefe.",
+     "mood": "happy",
+     "ev": "flach"
+    },
+    {
+     "t": "Standardmäßig prüft Face ID außerdem, ob deine Augen offen sind und du hinschaust.",
+     "mood": "cool",
+     "ev": "augen"
+    },
+    {
+     "t": "Die Daten bleiben verschlüsselt auf deinem iPhone.",
+     "mood": "happy",
+     "ev": "lokal"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "i43Out",
+   "pause": 0.05,
+   "checks": [
+    "Infrarot statt Licht",
+    "Tausende Punkte für 3D",
+    "Foto ist zu flach"
+   ],
+   "lines": [
+    {
+     "t": "Also: Face ID sieht mit Infrarot,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "Tausende Punkte ergeben ein 3D-Bild,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und ein flaches Foto fällt durch.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Informatik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

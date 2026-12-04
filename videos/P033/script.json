@@ -1,0 +1,166 @@
+{
+ "serie": "Physik",
+ "kostuem": "unterstrom",
+ "accent": "#5CE1FF",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "P033",
+ "titel": "Warum bekommst du keinen Schlag, wenn du einen Stecker anfasst?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4, Kostuem Unter Strom. Stumme Demo v1 (4.12.2026). FAKTEN (Faktencheck 4.12.2026, eigener Agent): Eurostecker (CEE 7/16) mit teilisolierten Stiften; bei Schuko (CEE 7/3, 7/4) umgibt die Steckdose ein etwa 19 mm hoher Kragen, Stifte nur beruehrbar, solange sie die Kontaktbuchsen nicht beruehren (de.wikipedia Eurostecker und Schuko nach DIN VDE 0620); Strom nur im geschlossenen Kreis; Gefahr, wenn der Koerper ueber Leiter und Erde den Kreis schliesst. Korrigiert: Schuko-Mulde ergaenzt, Isolierhuelse nur Eurostecker.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Stecker *ziehen*",
+   "emoji": "🔌",
+   "world": "p33Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Du ziehst den Stecker aus der Steckdose, und nichts passiert.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Warum bekommst du keinen Schlag?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, wann es doch gefährlich wird.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Strom braucht einen *Kreis*",
+   "path": [],
+   "world": "p33Kreis",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Strom fließt nur, wenn ein geschlossener Kreis da ist.",
+     "mood": "happy",
+     "ev": "kreis"
+    },
+    {
+     "t": "In der Steckdose läuft er über den einen Kontakt hin und über den anderen zurück.",
+     "mood": "cool",
+     "ev": "hin"
+    },
+    {
+     "t": "Ohne Gerät dazwischen ist der Kreis offen.",
+     "mood": "shock",
+     "ev": "offen"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Hülsen und *Mulde*",
+   "path": [],
+   "world": "p33Huelse",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber die Stifte sind doch aus Metall?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Flache Eurostecker haben an den Stiften hinten eine Isolierhülse, beim Schukostecker schützt die tiefe Mulde der Steckdose.",
+     "mood": "happy",
+     "ev": "huelse"
+    },
+    {
+     "t": "Solange du blankes Metall berühren kannst, hat es noch keinen Kontakt.",
+     "mood": "shock",
+     "ev": "blank"
+    },
+    {
+     "t": "So berührst du nie blankes Metall, an dem Spannung liegt.",
+     "mood": "cool",
+     "ev": "sicher"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Wann es *gefährlich* wird",
+   "path": [],
+   "world": "p33Gefahr",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und wann wird es gefährlich?",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Gefährlich wird es, wenn dein Körper selbst den Kreis schließt.",
+     "mood": "happy",
+     "ev": "koerper"
+    },
+    {
+     "t": "Zum Beispiel über ein kaputtes Kabel und den Boden.",
+     "mood": "shock",
+     "ev": "kabel"
+    },
+    {
+     "t": "Kaputte Stecker und Kabel darum nie anfassen, sondern austauschen lassen.",
+     "mood": "cool",
+     "ev": "tausch"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "p33Out",
+   "pause": 0.05,
+   "checks": [
+    "Strom braucht einen Kreis",
+    "Hülsen und Mulde schützen",
+    "Kaputte Kabel meiden"
+   ],
+   "lines": [
+    {
+     "t": "Also: Strom braucht einen geschlossenen Kreis,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "Hülsen und Mulde schützen dich,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und kaputte Kabel fasst du nie an.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Physik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "id": "V012",
+ "titel": "Schutz für gestohlene Geräte einschalten",
+ "accent": "#5CE1A0",
+ "anim": "neu",
+ "quelle": "IPHONE-TIPP, nicht auf YouTube. Stumme Demo v1 (4.12.2026). FAKTEN (Faktencheck 4.12.2026, eigener Agent): Apple Support 'Schutz fuer gestohlene Geraete fuer das iPhone' (support.apple.com/de-de/120340): Einstellungen > Face ID & Code > Code eingeben > Schutz fuer gestohlene Geraete aktivieren; unter 'Sicherheitsverzoegerung erforderlich' die Option 'Immer'; abseits vertrauter Orte (bei Immer ueberall) brauchen wichtige Aenderungen wie das Apple-Account-Passwort Face ID, eine Stunde Wartezeit und erneut Face ID; ab iOS 17.3. Korrigiert: Apple Account, abseits vertrauter Orte, Menuename, Face ID.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "*Handy* geklaut?",
+   "emoji": "🔒",
+   "sticker": "3 Schritte",
+   "lines": [
+    {
+     "t": "Auf dem Weihnachtsmarkt sieht jemand deinen Code und klaut dein iPhone?",
+     "mood": "happy",
+     "pop": [
+      "🎄",
+      ""
+     ]
+    },
+    {
+     "t": "Mit einer Einstellung kann er mit deinem Code allein trotzdem nicht dein Apple Account übernehmen.",
+     "mood": "shock",
+     "ev": "mark",
+     "pop": [
+      "🔒",
+      "Schutz"
+     ]
+    },
+    {
+     "t": "Drei Schritte.",
+     "mood": "happy",
+     "ev": "sticker",
+     "pop": [
+      "⚡",
+      ""
+     ]
+    },
+    {
+     "t": "Ich bin Schalti, so geht es.",
+     "mood": "happy",
+     "pop": [
+      "👋",
+      "Schalti"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Face ID und Code öffnen",
+   "path": [
+    "Einstellungen",
+    "Face ID & Code",
+    "Code eingeben"
+   ],
+   "panel": {
+    "kind": "list",
+    "title": "Einstellungen",
+    "tag": "So sieht es aus",
+    "rows": [
+     {
+      "t": "Allgemein"
+     },
+     {
+      "t": "Face ID & Code",
+      "hot": true
+     },
+     {
+      "t": "Notruf SOS"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "t": "Erstens: Öffne die Einstellungen.",
+     "mood": "happy",
+     "ev": "panel",
+     "pop": [
+      "⚙️",
+      ""
+     ]
+    },
+    {
+     "t": "Tippe auf Face ID und Code",
+     "mood": "happy",
+     "ev": "p1"
+    },
+    {
+     "t": "und gib deinen Code ein.",
+     "mood": "happy",
+     "ev": "p2"
+    },
+    {
+     "t": "Scroll ein Stück nach unten.",
+     "mood": "shock",
+     "ev": "p3"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Schutz einschalten",
+   "path": [
+    "Face ID & Code",
+    "Schutz für gestohlene Geräte",
+    "Ein"
+   ],
+   "panel": {
+    "kind": "list",
+    "title": "Face ID & Code",
+    "tag": "So sieht es aus",
+    "rows": [
+     {
+      "t": "Schutz für gestohlene Geräte",
+      "sw": 0,
+      "flip": true
+     }
+    ]
+   },
+   "lines": [
+    {
+     "t": "Zweitens: Schalte den Schutz ein.",
+     "mood": "happy",
+     "ev": "panel",
+     "pop": [
+      "🛡️",
+      ""
+     ]
+    },
+    {
+     "t": "Tippe auf Schutz für gestohlene Geräte",
+     "mood": "happy",
+     "ev": "p1"
+    },
+    {
+     "t": "und schalte ihn ein.",
+     "mood": "happy",
+     "ev": "p2"
+    },
+    {
+     "t": "Dann reicht dein Code abseits vertrauter Orte nicht mehr für wichtige Änderungen.",
+     "mood": "shock",
+     "ev": "p3"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Immer verzögern",
+   "path": [
+    "Schutz",
+    "Sicherheitsverzögerung",
+    "Immer"
+   ],
+   "panel": {
+    "kind": "list",
+    "title": "Sicherheitsverzögerung erforderlich",
+    "tag": "So geht es",
+    "rows": [
+     {
+      "t": "Immer",
+      "hot": true
+     }
+    ]
+   },
+   "lines": [
+    {
+     "t": "Drittens: Wähle die Verzögerung.",
+     "mood": "happy",
+     "ev": "panel",
+     "pop": [
+      "⏱️",
+      ""
+     ]
+    },
+    {
+     "t": "Unter Sicherheitsverzögerung erforderlich",
+     "mood": "happy",
+     "ev": "p1"
+    },
+    {
+     "t": "wählst du Immer.",
+     "mood": "happy",
+     "ev": "p2"
+    },
+    {
+     "t": "Dann wartet das iPhone auch zu Hause vor wichtigen Änderungen eine Stunde und will danach noch einmal Face ID.",
+     "mood": "shock",
+     "ev": "p3"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "pause": 0.05,
+   "checks": [
+    "Face ID & Code öffnen",
+    "Schutz einschalten",
+    "Immer verzögern"
+   ],
+   "lines": [
+    {
+     "t": "Also: Face ID und Code öffnen,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "Schutz einschalten",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und Immer wählen.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Mach das vor dem Weihnachtsmarkt.",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

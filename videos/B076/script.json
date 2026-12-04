@@ -1,0 +1,166 @@
+{
+ "serie": "Bio",
+ "kostuem": "forscher",
+ "accent": "#A8E63C",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "B076",
+ "titel": "Kommt Muskelkater von Milchsäure?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT ANATOMIE mit Skript 4, Kostuem Forscher. Stumme Demo v1 (4.12.2026). FAKTEN (Faktencheck 4.12.2026, eigener Agent): Laktat-Hypothese widerlegt, Laktat nach Belastung in etwa 30 bis 60 min abgebaut; Muskelkater (DOMS) durch Mikroverletzungen der Muskelfasern vor allem bei exzentrischer Belastung und Reaktionen, die Schmerzrezeptoren reizen; Hoehepunkt nach 24 bis 72 h; Repeated-Bout-Effekt schon nach einer Einheit (DocCheck Flexikon Muskelkater; Heiss et al. 2019 Sportverletz Sportschaden; Techniker Krankenkasse). Korrigiert: ein bis drei Tage.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Muskel*kater*",
+   "emoji": "🏋️",
+   "world": "b76Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Neues Jahr, erstes Training, und am nächsten Tag tut alles weh.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Ist daran die Milchsäure schuld?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum es beim zweiten Training weniger weh tut.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Die *Milchsäure*",
+   "path": [],
+   "world": "b76Laktat",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Bei harter Belastung entsteht im Muskel Laktat, das Salz der Milchsäure.",
+     "mood": "happy",
+     "ev": "laktat"
+    },
+    {
+     "t": "Es wird aber innerhalb von etwa einer Stunde wieder abgebaut.",
+     "mood": "cool",
+     "ev": "abbau"
+    },
+    {
+     "t": "Der Muskelkater ist meist erst ein bis drei Tage später am stärksten.",
+     "mood": "shock",
+     "ev": "spaeter"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Winzige *Schäden*",
+   "path": [],
+   "world": "b76Faser",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Was ist es dann?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Ungewohnte Belastung, vor allem beim Abbremsen, macht winzige Schäden in den Muskelfasern.",
+     "mood": "happy",
+     "ev": "riss"
+    },
+    {
+     "t": "Dazu kommen Reaktionen im Gewebe, die die Nerven empfindlich machen.",
+     "mood": "cool",
+     "ev": "nerv"
+    },
+    {
+     "t": "Darum tut der Muskel erst später weh.",
+     "mood": "shock",
+     "ev": "weh"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Beim zweiten Mal *weniger*",
+   "path": [],
+   "world": "b76Schutz",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und jetzt die gute Nachricht.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Der Muskel passt sich schon nach einem Training an.",
+     "mood": "happy",
+     "ev": "anpass"
+    },
+    {
+     "t": "Machst du die gleiche Übung bald wieder, ist der Muskelkater deutlich schwächer.",
+     "mood": "cool",
+     "ev": "weniger"
+    },
+    {
+     "t": "Steig also lieber langsam ein.",
+     "mood": "happy",
+     "ev": "langsam"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "b76Out",
+   "pause": 0.05,
+   "checks": [
+    "Laktat ist schnell weg",
+    "Winzige Schäden",
+    "Muskel passt sich an"
+   ],
+   "lines": [
+    {
+     "t": "Also: Die Milchsäure ist schnell wieder weg,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "winzige Schäden machen den Kater,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und beim zweiten Mal wird es weniger.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Bio verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

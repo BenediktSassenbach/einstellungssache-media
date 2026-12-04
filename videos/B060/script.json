@@ -1,0 +1,166 @@
+{
+ "serie": "Bio",
+ "kostuem": "dinoforscher",
+ "accent": "#A8E63C",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "B060",
+ "titel": "Hatte der T. rex Lippen?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "DINO-SKRIPT mit Skript 4 (Dino-Ausnahme: verbreitetste belegte Theorie, als Studie gekennzeichnet), Kostuem Dino-Forscher. Stumme Demo v1 (4.12.2026). FAKTEN (Faktencheck 4.12.2026, eigener Agent): Cullen et al. 2023, Science: bei Alligatoren ist der Zahnschmelz auf der freiliegenden Aussenseite staerker erodiert, ein Tyrannosauriden-Zahn (Daspletosaurus) zeigt diese einseitige Abnutzung nicht; Theropodenzaehne sind relativ zur Schaedellaenge nicht groesser als bei Waranen, die Lippen haben (Pressemitteilungen University of Portsmouth, NHM London). Korrigiert: Aussenseite, Vergleich mit Waranen.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Zähne oder *Lippen*?",
+   "emoji": "🦖",
+   "world": "b60Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Im Film fletscht der T. rex seine riesigen Zähne.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Aber hatte er vielleicht Lippen?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, welches heutige Tier den Hinweis liefert.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Das *Filmbild*",
+   "path": [],
+   "world": "b60Film",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Lange zeigte man den T. rex mit freiliegenden Zähnen, wie ein Krokodil.",
+     "mood": "happy",
+     "ev": "film"
+    },
+    {
+     "t": "Krokodile haben keine Lippen, ihre Zähne liegen offen.",
+     "mood": "cool",
+     "ev": "kroko"
+    },
+    {
+     "t": "Sie leben aber viel im Wasser, das hält die Zähne feucht.",
+     "mood": "shock",
+     "ev": "wasser"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Der *Zahnschmelz*",
+   "path": [],
+   "world": "b60Schmelz",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Was sagt die Forschung?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Eine Studie von 2023 hat sich den Zahnschmelz genau angesehen.",
+     "mood": "happy",
+     "ev": "studie"
+    },
+    {
+     "t": "Zahnschmelz, der dauernd an der Luft liegt, trocknet aus und nutzt sich auf der Außenseite stärker ab.",
+     "mood": "cool",
+     "ev": "luft"
+    },
+    {
+     "t": "Die Zähne eines T. rex-Verwandten zeigen genau diese Schäden nicht.",
+     "mood": "shock",
+     "ev": "heil"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Der *Waran*",
+   "path": [],
+   "world": "b60Waran",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und jetzt der Hinweis.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Warane haben große, scharfe Zähne und trotzdem Lippen.",
+     "mood": "happy",
+     "ev": "waran"
+    },
+    {
+     "t": "Im Verhältnis zum Schädel waren die Zähne des T. rex nicht größer als bei Waranen.",
+     "mood": "cool",
+     "ev": "verh"
+    },
+    {
+     "t": "Darum hatte der T. rex nach heutigem Stand wohl Lippen.",
+     "mood": "happy",
+     "ev": "lippen"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "b60Out",
+   "pause": 0.05,
+   "checks": [
+    "Krokodile haben keine Lippen",
+    "Zahnschmelz ohne Schäden",
+    "Warane haben Lippen"
+   ],
+   "lines": [
+    {
+     "t": "Also: Das Krokodil-Bild ist wohl falsch,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "der Zahnschmelz spricht für Lippen,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und Warane zeigen, dass es passt.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Bio verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

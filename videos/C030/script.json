@@ -1,0 +1,166 @@
+{
+ "serie": "Chemie",
+ "kostuem": "molekuel",
+ "accent": "#FF6BD6",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "C030",
+ "titel": "Warum wird Toast braun?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4, Kostuem Molekuel. Stumme Demo v1 (4.12.2026). FAKTEN (Faktencheck 4.12.2026, eigener Agent): BfR FAQ 'Vergolden statt verkohlen': Acrylamid entsteht bei der Braeunung (Maillard) aus Asparagin und Kohlenhydraten ab etwa 120 Grad, deutlich mehr ab 170 bis 180 Grad, je staerker gebraeunt desto mehr; BfR bewertet Acrylamid als erbgutveraendernd und krebsausloesend; solange Wasser verdunstet bleibt die Oberflaeche bei etwa 100 Grad. Korrigiert: schnell ab 140 Grad, Grund fuer Acrylamid-Warnung.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Gold*braun*",
+   "emoji": "🍞",
+   "world": "c30Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Weißes Brot rein, goldbrauner Toast raus, und es riecht nach Röstaroma.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Warum wird Toast braun?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum zu dunkler Toast nicht gut ist.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Erst *trocknen*",
+   "path": [],
+   "world": "c30Trocken",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Im Toaster verdunstet zuerst Wasser an der Oberfläche.",
+     "mood": "happy",
+     "ev": "wasser"
+    },
+    {
+     "t": "Solange sie nass ist, wird sie kaum heißer als 100 Grad.",
+     "mood": "cool",
+     "ev": "hundert"
+    },
+    {
+     "t": "Erst wenn sie trocken ist, steigt die Temperatur weiter.",
+     "mood": "shock",
+     "ev": "heiss"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Die *Maillard-Reaktion*",
+   "path": [],
+   "world": "c30Maillard",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und dann?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Ab etwa 140 Grad reagieren Zucker und Eiweißbausteine schnell miteinander.",
+     "mood": "happy",
+     "ev": "reaktion"
+    },
+    {
+     "t": "Das heißt Maillard-Reaktion.",
+     "mood": "cool",
+     "ev": "name"
+    },
+    {
+     "t": "Dabei entstehen braune Stoffe und hunderte Aromastoffe.",
+     "mood": "shock",
+     "ev": "aroma"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Nicht zu *dunkel*",
+   "path": [],
+   "world": "c30Dunkel",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und verbrannter Toast?",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Dabei kann auch Acrylamid entstehen, das als krebserregend gilt.",
+     "mood": "happy",
+     "ev": "acryl"
+    },
+    {
+     "t": "Je dunkler der Toast, desto mehr davon.",
+     "mood": "shock",
+     "ev": "mehr"
+    },
+    {
+     "t": "Darum gilt: lieber vergolden statt verkohlen.",
+     "mood": "cool",
+     "ev": "gold"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "c30Out",
+   "pause": 0.05,
+   "checks": [
+    "Erst trocknet das Brot",
+    "Maillard macht braun",
+    "Vergolden statt verkohlen"
+   ],
+   "lines": [
+    {
+     "t": "Also: Erst trocknet das Brot,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "dann macht die Maillard-Reaktion es braun,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und dunkel solltest du vermeiden.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Chemie verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

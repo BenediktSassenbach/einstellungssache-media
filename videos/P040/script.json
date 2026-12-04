@@ -1,0 +1,166 @@
+{
+ "serie": "Physik",
+ "kostuem": "professor",
+ "accent": "#5CE1FF",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "P040",
+ "titel": "Woher weiß dein Handy um Mitternacht die genaue Zeit?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4, Kostuem Professor. Stumme Demo v1 (4.12.2026). FAKTEN (Faktencheck 4.12.2026, eigener Agent): PTB Braunschweig stellt die gesetzliche Zeit dar; PTB Realisation of the SI second: Strahluhren CS1/CS2 1 s in 3 Mio. Jahren, Fontaenenuhren CSF1/CSF2 unter 2e-16, etwa 1 s in 130 Mio. Jahren; Smartphones mit Quarzoszillator, Abgleich ueber Mobilfunknetz (NITZ) oder Zeitserver (NTP). Korrigiert: Strahlung statt Atome zaehlen, 130 Mio. Jahre.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Punkt *Mitternacht*",
+   "emoji": "🕛",
+   "world": "p40Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Silvester, alle starren aufs Handy, und um Mitternacht springt die Uhr um.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Woher weiß dein Handy die genaue Zeit?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, wie genau die Uhr dahinter wirklich ist.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Die *Quarzuhr*",
+   "path": [],
+   "world": "p40Quarz",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: In deinem Handy steckt eine kleine Uhr mit einem Quarz.",
+     "mood": "happy",
+     "ev": "quarz"
+    },
+    {
+     "t": "Er schwingt sehr gleichmäßig, aber nicht perfekt.",
+     "mood": "cool",
+     "ev": "schwing"
+    },
+    {
+     "t": "Ohne Abgleich würde die Uhr mit der Zeit falsch gehen.",
+     "mood": "shock",
+     "ev": "falsch"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Zeit aus dem *Netz*",
+   "path": [],
+   "world": "p40Netz",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber wer stellt sie nach?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Dein Handy holt sich die Zeit regelmäßig aus dem Internet oder vom Mobilfunknetz.",
+     "mood": "happy",
+     "ev": "netz"
+    },
+    {
+     "t": "Dahinter stehen Zeitserver.",
+     "mood": "cool",
+     "ev": "server"
+    },
+    {
+     "t": "Die bekommen ihre Zeit am Ende von Atomuhren.",
+     "mood": "shock",
+     "ev": "atom"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Die *Atomuhr*",
+   "path": [],
+   "world": "p40Atom",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und wie genau ist so eine Atomuhr?",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Die offizielle Zeit in Deutschland kommt von der Physikalisch-Technischen Bundesanstalt in Braunschweig.",
+     "mood": "happy",
+     "ev": "ptb"
+    },
+    {
+     "t": "Ihre Cäsium-Atomuhren zählen die Schwingungen einer Strahlung, auf die Cäsium-Atome genau reagieren.",
+     "mood": "cool",
+     "ev": "caesium"
+    },
+    {
+     "t": "Die besten gehen in rund 130 Millionen Jahren nur etwa eine Sekunde falsch.",
+     "mood": "shock",
+     "ev": "million"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "p40Out",
+   "pause": 0.05,
+   "checks": [
+    "Quarzuhr im Handy",
+    "Zeit kommt übers Netz",
+    "Atomuhr als Taktgeber"
+   ],
+   "lines": [
+    {
+     "t": "Also: Im Handy tickt eine Quarzuhr,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "sie wird übers Netz nachgestellt,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und dahinter stehen Atomuhren.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Physik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "serie": "Bio",
+ "kostuem": "dinoforscher",
+ "accent": "#A8E63C",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "B056",
+ "titel": "Kommt Erdöl von Dinosauriern?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "DINO-SKRIPT mit Skript 4, Kostuem Dino-Forscher. Stumme Demo v1 (4.12.2026). FAKTEN (Faktencheck 4.12.2026, eigener Agent): Erdoel entsteht vor allem aus marinem Plankton und Algen, abgelagert in sauerstoffarmem Schlamm, ueber Millionen Jahre durch Druck und Hitze (Kerogen, Oelfenster) zu Erdoel und Erdgas; Dinosaurier tragen praktisch nichts bei; viele Muttergesteine sind palaeozoisch (Silur, Devon) und aelter als die ersten Dinosaurier (ca. 230 Mio. J.) (TU Delft OCW Petroleum Geology; Penn State PNG 301; Louisiana DNR Origin of Oil). Korrigiert: so gut wie keine Rolle.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Dinos im *Tank*?",
+   "emoji": "🛢️",
+   "world": "b56Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Viele sagen: Wir tanken eigentlich Dinosaurier.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Stimmt das?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, woraus Erdöl wirklich entstanden ist.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Winziges *Plankton*",
+   "path": [],
+   "world": "b56Plankton",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Erdöl stammt vor allem aus winzigen Meereslebewesen, aus Plankton und Algen.",
+     "mood": "happy",
+     "ev": "plankton"
+    },
+    {
+     "t": "Nach ihrem Tod sanken sie auf den Meeresgrund.",
+     "mood": "cool",
+     "ev": "sinken"
+    },
+    {
+     "t": "Dort fehlte Sauerstoff, darum verwesten sie nicht ganz.",
+     "mood": "shock",
+     "ev": "sauer"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Druck und *Hitze*",
+   "path": [],
+   "world": "b56Tiefe",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber wie wird daraus Öl?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Schlamm deckte die Reste zu, Schicht für Schicht.",
+     "mood": "happy",
+     "ev": "schlamm"
+    },
+    {
+     "t": "In der Tiefe wurde es heiß, und der Druck stieg.",
+     "mood": "cool",
+     "ev": "heiss"
+    },
+    {
+     "t": "Über Millionen Jahre wurden die Reste zu Erdöl und Erdgas.",
+     "mood": "shock",
+     "ev": "oel"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Keine *Dinos*",
+   "path": [],
+   "world": "b56Dinos",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und die Dinos?",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Dinosaurier lebten an Land, ihre Körper spielen beim Erdöl so gut wie keine Rolle.",
+     "mood": "happy",
+     "ev": "land"
+    },
+    {
+     "t": "Viele Ölvorkommen sind sogar älter als die ersten Dinosaurier.",
+     "mood": "shock",
+     "ev": "aelter"
+    },
+    {
+     "t": "Im Tank steckt also Plankton, kein T. rex.",
+     "mood": "cool",
+     "ev": "tank"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "b56Out",
+   "pause": 0.05,
+   "checks": [
+    "Erdöl aus Plankton",
+    "Druck und Hitze",
+    "Dinos spielen kaum eine Rolle"
+   ],
+   "lines": [
+    {
+     "t": "Also: Erdöl kommt aus Plankton und Algen,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "Druck und Hitze machten Öl daraus,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und Dinos spielen dabei so gut wie keine Rolle.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Bio verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

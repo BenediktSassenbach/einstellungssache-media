@@ -301,4 +301,42 @@ def B021():  # Zuendschnur zischt, dann Boeller-Knall
 def B043():  # Schichten loesen sich: kurzes Rascheln, dann weiche Aufpraller nacheinander
     d = .35; t = T(d); save('B043_0.wav', norm(hp(lp(noise(len(t)), .4), .05) * env(len(t), .03, .08), .2))
     d = 1.4; save('B043_1.wav', norm(lp(clicks_(d, 5, 180, 30, .12), .3) * env(len(T(d)), .002, .3), .3))
+
+# --- 4.12.2026: Gag-Geraeusche der naechsten 20 (ohne iPhone-Tipps) ---
+def P033():  # Stecker wird gezogen (Klack), dann kurzes Entwarnungs-Ding
+    d = .4; save('P033_0.wav', norm(lp(clicks_(d, 1, 900, 80, .12), .4) * env(len(T(d)), .002, .1), .3)); save('P033_1.wav', ding_(1.0, 880, .24))
+def P040():  # Uhr tickt, dann Neujahrs-Gong
+    d = .6; save('P040_0.wav', norm(clicks_(d, 3, 2400, 300, .08) * env(len(T(d)), .002, .05), .22)); save('P040_1.wav', ding_(1.4, 523, .3))
+def P042():  # Ausatmen, dann weiches Glitzer
+    save('P042_0.wav', norm(lp(noise(int(SR * .6)), .1) * env(int(SR * .6), .2, .3), .2)); save('P042_1.wav', ding_(1.0, 1320, .22))
+def C030():  # Toaster springt (Ploing)
+    save('C030_0.wav', sweep_(.4, 300, 500, .14, 0)); d = .8; t = T(d); save('C030_1.wav', norm(np.sin(2 * np.pi * (600 + 300 * np.exp(-t * 8)) * t) * np.exp(-t * 5) * env(len(t), .002, .3), .3))
+def C034():  # Schale knickt, dann kurzes Zischen
+    save('C034_0.wav', norm(lp(clicks_(.3, 1, 1200, 80, .1), .5) * env(len(T(.3)), .002, .05), .26)); d = .6; t = T(d); save('C034_1.wav', norm(hp(noise(len(t)), .5) * np.exp(-t * 6) * env(len(t), .005, .1), .24))
+def C040():  # Dose geht auf (Blech), dann Knuspern
+    d = .5; t = T(d); save('C040_0.wav', norm(np.sin(2 * np.pi * 1700 * t) * np.exp(-t * 9) + .5 * np.sin(2 * np.pi * 2600 * t) * np.exp(-t * 12), .22)); save('C040_1.wav', norm(hp(clicks_(.8, 7, 2000, 200, .08), .2) * env(len(T(.8)), .002, .2), .24))
+def I044():  # Handy klingelt, dann Warnton
+    d = .6; t = T(d); save('I044_0.wav', norm(np.sin(2 * np.pi * 1300 * t) * (np.sin(2 * np.pi * 12 * t) > 0) * env(len(t), .01, .05), .2)); save('I044_1.wav', sweep_(.5, 700, 700, .2, 0))
+def I036():  # Scanner-Piep, dann Treffer-Ding
+    save('I036_0.wav', sweep_(.25, 1800, 1800, .16, 0)); save('I036_1.wav', ding_(1.0, 1175, .26))
+def I043():  # leises Summen, dann Entsperr-Klick
+    d = .5; t = T(d); save('I043_0.wav', norm(np.sin(2 * np.pi * 220 * t) * env(len(t), .1, .1), .12)); save('I043_1.wav', norm(lp(clicks_(.4, 2, 1500, 100, .1), .6) * env(len(T(.4)), .002, .1), .26))
+def B056():  # Zapfpistole klackt, dann Blubbern
+    save('B056_0.wav', norm(lp(clicks_(.3, 1, 700, 60, .1), .4) * env(len(T(.3)), .002, .05), .28)); d = 1.0; t = T(d); save('B056_1.wav', norm(np.sin(2 * np.pi * (180 + 60 * np.sin(2 * np.pi * 9 * t)) * t) * env(len(t), .02, .4), .2))
+def B068():  # Laufschritte, dann Bruellen
+    save('B068_0.wav', norm(lp(clicks_(.6, 4, 300, 40, .12), .3) * env(len(T(.6)), .002, .05), .26)); d = 1.2; t = T(d); save('B068_1.wav', norm(growl(d, 90, 60, .8) * env(len(t), .03, .4), .36))
+def B060():  # Zaehne klacken, dann Grollen
+    save('B060_0.wav', norm(lp(clicks_(.3, 2, 900, 60, .12), .5) * env(len(T(.3)), .002, .05), .26)); d = .9; g = growl(d, 60, 70, .6); save('B060_1.wav', norm(lp(g, .2) * env(len(g), .05, .3), .28))
+def B074():  # Aufwaerts-Schweben
+    save('B074_0.wav', wind_(.5, .14)); save('B074_1.wav', sweep_(1.0, 400, 900, .18, .3))
+def B076():  # Hantel landet (dumpf), dann Au-Ton
+    save('B076_0.wav', boom_(.4, 90, .3, .2)); save('B076_1.wav', sweep_(.5, 700, 400, .18, 0))
+def B075():  # Gaehnen-Ton, dann Glitzer
+    save('B075_0.wav', sweep_(.6, 300, 180, .14, .2)); save('B075_1.wav', ding_(1.0, 1320, .22))
+def I061():  # Netzwerk-Rauschen, dann Treffer-Ton
+    save('I061_0.wav', norm(hp(noise(int(SR * .4)), .3) * env(int(SR * .4), .02, .1), .14)); save('I061_1.wav', norm(lp(clicks_(.3, 1, 2500, 100, .1), .6) * env(len(T(.3)), .002, .1), .3))
+def I062():  # Alarm, dann Bann-Stempel
+    save('I062_0.wav', sweep_(.5, 900, 1200, .18, 0)); save('I062_1.wav', boom_(.8, 70, .4, .15))
+def P048():  # Motor, dann Crash
+    save('P048_0.wav', sweep_(.6, 120, 260, .22, .5)); save('P048_1.wav', boom_(1.2, 60, .45, .5))
 for a in sys.argv[1:]: globals()[a]()

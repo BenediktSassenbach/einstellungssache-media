@@ -1,0 +1,166 @@
+{
+ "serie": "Informatik",
+ "kostuem": "gamer",
+ "accent": "#7C5CFF",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "I062",
+ "titel": "Wie erkennen Spiele Cheater?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4, Spiele allgemein, Kostuem Gamer. Stumme Demo v1 (4.12.2026). FAKTEN (Faktencheck 4.12.2026, eigener Agent): Riot Vanguard On-Demand (Kernel-Anti-Cheat); Valve Developer Community: serverseitige Plausibilitaetspruefungen; Valve VACnet und Activision Ricochet mit maschinellem Lernen; Bann-Wellen verzoegert, damit Cheat-Hersteller die Erkennung nicht zuordnen koennen. Korrigiert: Kernel statt Systemstart, manche Spiele, Tage oder Wochen.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Cheater *erwischt*",
+   "emoji": "🕵️",
+   "world": "i62Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Einer trifft jeden Schuss, sogar durch Wände, und Wochen später ist er gesperrt.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Wie erkennen Spiele Cheater?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum die Sperre erst so spät kommt.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Programme *aufspüren*",
+   "path": [],
+   "world": "i62Scan",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Ein Anti-Cheat-Programm läuft mit dem Spiel zusammen.",
+     "mood": "happy",
+     "ev": "scan"
+    },
+    {
+     "t": "Es sucht nach bekannten Cheat-Programmen und nach Eingriffen ins Spiel.",
+     "mood": "cool",
+     "ev": "suche"
+    },
+    {
+     "t": "Manche arbeiten sehr tief im System, im sogenannten Kernel.",
+     "mood": "shock",
+     "ev": "tief"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Verdächtiges *Verhalten*",
+   "path": [],
+   "world": "i62Verhalten",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber was ist mit neuen Cheats?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Der Server prüft, ob deine Daten überhaupt möglich sind.",
+     "mood": "happy",
+     "ev": "moeglich"
+    },
+    {
+     "t": "Zielt jemand übermenschlich schnell, oder verfolgt er Gegner durch Wände, fällt das auf.",
+     "mood": "cool",
+     "ev": "auffaellig"
+    },
+    {
+     "t": "Manche Spiele werten das inzwischen mit KI aus.",
+     "mood": "shock",
+     "ev": "ki"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Die *Bann-Welle*",
+   "path": [],
+   "world": "i62Welle",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und warum dauert die Sperre?",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Manche Spiele sperren Cheater gesammelt in Wellen.",
+     "mood": "happy",
+     "ev": "welle"
+    },
+    {
+     "t": "So merken die Cheat-Hersteller nicht sofort, welcher Trick aufgeflogen ist.",
+     "mood": "cool",
+     "ev": "geheim"
+    },
+    {
+     "t": "Darum kommt die Sperre manchmal erst Tage oder Wochen später.",
+     "mood": "shock",
+     "ev": "spaet"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "i62Out",
+   "pause": 0.05,
+   "checks": [
+    "Programme werden gesucht",
+    "Verhalten wird geprüft",
+    "Sperren kommen in Wellen"
+   ],
+   "lines": [
+    {
+     "t": "Also: Anti-Cheat sucht Programme,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "der Server prüft dein Verhalten,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und gesperrt wird in Wellen.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Informatik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

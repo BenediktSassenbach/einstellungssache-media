@@ -1,0 +1,166 @@
+{
+ "serie": "Bio",
+ "kostuem": "dinokostuem",
+ "accent": "#A8E63C",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "B068",
+ "titel": "Lebten Menschen und Dinosaurier zusammen?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "DINO-SKRIPT mit Skript 4, Kostuem Dino-Kostuem. Stumme Demo v1 (4.12.2026). FAKTEN (Faktencheck 4.12.2026, eigener Agent): Nicht-Vogel-Dinosaurier starben an der Kreide-Palaeogen-Grenze vor rund 66 Mio. Jahren aus; Gattung Homo seit rund 2,8 Mio. Jahren belegt (LD 350-1, Ledi-Geraru); Homo sapiens seit rund 300.000 Jahren (Jebel Irhoud, Hublin et al. 2017, Nature); Voegel stammen von kleinen Theropoden ab. Rechnung 300.000/66 Mio x 24 h = 6,5 min. Korrigiert: alle Dinos ausser den Voegeln.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Mensch trifft *Dino*?",
+   "emoji": "🦕",
+   "world": "b68Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "In Filmen rennen Menschen vor Dinosauriern davon.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Haben Menschen und Dinosaurier wirklich zusammen gelebt?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, welche Dinos du trotzdem jeden Tag siehst.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "66 Millionen *Jahre*",
+   "path": [],
+   "world": "b68Zeit",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Alle Dinosaurier außer den Vögeln starben vor rund 66 Millionen Jahren aus.",
+     "mood": "happy",
+     "ev": "aus"
+    },
+    {
+     "t": "Die ersten Menschen der Gattung Homo gibt es erst seit rund zwei bis drei Millionen Jahren.",
+     "mood": "cool",
+     "ev": "homo"
+    },
+    {
+     "t": "Unsere eigene Art seit rund 300.000 Jahren.",
+     "mood": "shock",
+     "ev": "sapiens"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Ein *Tag* voller Zeit",
+   "path": [],
+   "world": "b68Tag",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Wie groß ist die Lücke?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Stell dir die Zeit seit den Dinos als einen einzigen Tag vor.",
+     "mood": "happy",
+     "ev": "tag"
+    },
+    {
+     "t": "Dann tauchte unsere Art erst in den letzten rund sechseinhalb Minuten auf.",
+     "mood": "shock",
+     "ev": "minuten"
+    },
+    {
+     "t": "Dazwischen liegt fast der ganze Tag.",
+     "mood": "cool",
+     "ev": "luecke"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Dinos *heute*",
+   "path": [],
+   "world": "b68Heute",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und jetzt die Wendung.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Ein Teil der Dinosaurier hat überlebt: die Vögel.",
+     "mood": "happy",
+     "ev": "voegel"
+    },
+    {
+     "t": "Sie stammen von kleinen Raubdinosauriern ab.",
+     "mood": "cool",
+     "ev": "raub"
+    },
+    {
+     "t": "Jede Amsel und jedes Huhn ist also ein Dinosaurier.",
+     "mood": "happy",
+     "ev": "huhn"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "b68Out",
+   "pause": 0.05,
+   "checks": [
+    "Dinos starben vor rund 66 Mio. Jahren",
+    "Menschen kamen viel später",
+    "Vögel sind Dinos"
+   ],
+   "lines": [
+    {
+     "t": "Also: Die Dinos starben vor rund 66 Millionen Jahren aus, bis auf die Vögel,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "Menschen kamen viel später,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und die Vögel sind die Dinos von heute.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Bio verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

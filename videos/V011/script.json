@@ -1,0 +1,243 @@
+{
+ "id": "V011",
+ "titel": "Neues iPhone: alles vom alten übertragen",
+ "accent": "#5CE1A0",
+ "anim": "neu",
+ "quelle": "IPHONE-TIPP, nicht auf YouTube. Stumme Demo v1 (4.12.2026). FAKTEN (Faktencheck 4.12.2026, eigener Agent): Apple Support 'Mit Schnellstart Daten auf ein neues iPhone oder iPad uebertragen' (support.apple.com/de-de/102659): aktuelles Geraet braucht WLAN und Bluetooth, neues Geraet einschalten und daneben halten, Animation mit dem alten iPhone scannen, Code des alten iPhones eingeben, Uebertragungsweg waehlen (direkt oder iCloud), bei direkter Uebertragung beide nah beieinander und am Strom. Korrigiert: WLAN ergaenzt, beide am Ladekabel; genaue Menuewoerter nicht belegt, darum Panels als 'So geht es' ohne woertliche Menuenamen.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "*Neues* iPhone?",
+   "emoji": "🎁",
+   "sticker": "3 Schritte",
+   "lines": [
+    {
+     "t": "Neues iPhone unterm Baum, aber alle Fotos und Chats sind noch auf dem alten?",
+     "mood": "happy",
+     "pop": [
+      "🎁",
+      ""
+     ]
+    },
+    {
+     "t": "Hol alles in einem Rutsch rüber.",
+     "mood": "shock",
+     "ev": "mark",
+     "pop": [
+      "📲",
+      "Schnellstart"
+     ]
+    },
+    {
+     "t": "Drei Schritte, ohne Kabel.",
+     "mood": "happy",
+     "ev": "sticker",
+     "pop": [
+      "⚡",
+      ""
+     ]
+    },
+    {
+     "t": "Ich bin Schalti, so geht es.",
+     "mood": "happy",
+     "pop": [
+      "👋",
+      "Schalti"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Nebeneinander legen",
+   "path": [
+    "Neues iPhone",
+    "Einschalten",
+    "Schnellstart"
+   ],
+   "panel": {
+    "kind": "list",
+    "title": "Vorbereiten",
+    "tag": "So geht es",
+    "rows": [
+     {
+      "t": "Altes iPhone: WLAN und Bluetooth an"
+     },
+     {
+      "t": "Neues iPhone einschalten"
+     },
+     {
+      "t": "Nebeneinander legen",
+      "hot": true
+     }
+    ]
+   },
+   "lines": [
+    {
+     "t": "Erstens: Leg beide iPhones nebeneinander.",
+     "mood": "happy",
+     "ev": "panel",
+     "pop": [
+      "📱",
+      ""
+     ]
+    },
+    {
+     "t": "Beim alten iPhone müssen WLAN und Bluetooth an sein",
+     "mood": "happy",
+     "ev": "p1"
+    },
+    {
+     "t": "und das neue iPhone an.",
+     "mood": "happy",
+     "ev": "p2"
+    },
+    {
+     "t": "Auf dem alten erscheint dann Schnellstart.",
+     "mood": "shock",
+     "ev": "p3"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Bild scannen",
+   "path": [
+    "Altes iPhone",
+    "Fortfahren",
+    "Bild scannen"
+   ],
+   "panel": {
+    "kind": "list",
+    "title": "Schnellstart",
+    "tag": "So geht es",
+    "rows": [
+     {
+      "t": "Fortfahren"
+     },
+     {
+      "t": "Bild mit Kamera scannen",
+      "hot": true
+     },
+     {
+      "t": "Code vom alten iPhone"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "t": "Zweitens: Verbinde die beiden.",
+     "mood": "happy",
+     "ev": "panel",
+     "pop": [
+      "🔗",
+      ""
+     ]
+    },
+    {
+     "t": "Tippe auf dem alten iPhone auf Fortfahren,",
+     "mood": "happy",
+     "ev": "p1"
+    },
+    {
+     "t": "scanne mit ihm das Bild auf dem neuen",
+     "mood": "happy",
+     "ev": "p2"
+    },
+    {
+     "t": "und gib auf dem neuen den Code deines alten iPhones ein.",
+     "mood": "shock",
+     "ev": "p3"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Direkt übertragen",
+   "path": [
+    "Neues iPhone",
+    "Daten übertragen",
+    "Direkt vom iPhone"
+   ],
+   "panel": {
+    "kind": "list",
+    "title": "Daten übertragen",
+    "tag": "So geht es",
+    "rows": [
+     {
+      "t": "Direkt vom alten iPhone",
+      "hot": true
+     },
+     {
+      "t": "Oder aus iCloud laden"
+     }
+    ]
+   },
+   "lines": [
+    {
+     "t": "Drittens: Wähle die direkte Übertragung vom alten iPhone.",
+     "mood": "happy",
+     "ev": "panel",
+     "pop": [
+      "📦",
+      ""
+     ]
+    },
+    {
+     "t": "Lass beide iPhones nah beieinander",
+     "mood": "happy",
+     "ev": "p1"
+    },
+    {
+     "t": "und beide am Ladekabel,",
+     "mood": "happy",
+     "ev": "p2"
+    },
+    {
+     "t": "bis die Übertragung fertig ist.",
+     "mood": "shock",
+     "ev": "p3"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "pause": 0.05,
+   "checks": [
+    "Nebeneinander legen",
+    "Bild scannen",
+    "Direkt übertragen"
+   ],
+   "lines": [
+    {
+     "t": "Also: Nebeneinander legen,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "Bild scannen",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und direkt übertragen.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Speicher dir das für Weihnachten.",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

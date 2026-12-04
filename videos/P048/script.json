@@ -1,0 +1,166 @@
+{
+ "serie": "Physik",
+ "kostuem": "gamer",
+ "accent": "#7C5CFF",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "P048",
+ "titel": "Wie berechnet ein Spiel einen Autounfall?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4, Spiele allgemein, Kostuem Gamer. Stumme Demo v1 (4.12.2026). FAKTEN (Faktencheck 4.12.2026, eigener Agent): BeamNG.com About Physics: Fahrzeug aus Nodes (Punkte mit Masse) und Beams mit Federsteifigkeit und Daempfung, ab bestimmter Kraft dauerhaft verformt; viele Rennspiele nutzen starre Koerper mit vereinfachtem Schadensmodell; Herstellerlizenzen und Rechenaufwand begrenzen Schaden (Jalopnik, Entwickler-Interview). Korrigiert: Soft-Body nur in Spielen wie BeamNG.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Crash im *Spiel*",
+   "emoji": "💥",
+   "world": "p48Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Ein Auto kracht in die Wand, die Motorhaube knickt ein, Teile fliegen weg.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Wie berechnet ein Spiel so einen Unfall?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum Autos in manchen Spielen kaum einen Kratzer bekommen.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Die *Physik-Engine*",
+   "path": [],
+   "world": "p48Engine",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Eine Physik-Engine rechnet viele Male pro Sekunde aus, wie sich alles bewegt.",
+     "mood": "happy",
+     "ev": "engine"
+    },
+    {
+     "t": "In vielen Spielen ist das Auto für sie ein fester Klotz mit Gewicht.",
+     "mood": "cool",
+     "ev": "klotz"
+    },
+    {
+     "t": "Prallt es auf, rechnet sie Kräfte und Abprall aus.",
+     "mood": "shock",
+     "ev": "prall"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Punkte und *Federn*",
+   "path": [],
+   "world": "p48Federn",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber wie verbeult das Blech?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: In Spielen wie BeamNG besteht das Auto aus vielen Punkten, verbunden wie mit Federn.",
+     "mood": "happy",
+     "ev": "punkte"
+    },
+    {
+     "t": "Ist der Aufprall stark genug, bleiben die Verbindungen verbogen.",
+     "mood": "cool",
+     "ev": "stauch"
+    },
+    {
+     "t": "So knickt die Motorhaube genau an der Stelle ein, wo es kracht.",
+     "mood": "shock",
+     "ev": "knick"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Wenig *Schaden*",
+   "path": [],
+   "world": "p48Schaden",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und die Autos ohne Kratzer?",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Diese Rechnung braucht viel Leistung.",
+     "mood": "happy",
+     "ev": "leistung"
+    },
+    {
+     "t": "Dazu wollen manche Autohersteller nicht, dass ihre Autos im Spiel völlig zerstört werden.",
+     "mood": "cool",
+     "ev": "lizenz"
+    },
+    {
+     "t": "Darum zeigen manche Spiele nur leichte Schäden.",
+     "mood": "shock",
+     "ev": "leicht"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "p48Out",
+   "pause": 0.05,
+   "checks": [
+    "Engine rechnet Kräfte",
+    "Punkte und Federn",
+    "Leistung und Lizenzen"
+   ],
+   "lines": [
+    {
+     "t": "Also: Die Engine rechnet die Kräfte,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "Punkte und Federn machen die Beulen,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und Leistung und Lizenzen begrenzen den Schaden.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Physik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

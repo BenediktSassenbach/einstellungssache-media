@@ -1,0 +1,166 @@
+{
+ "serie": "Physik",
+ "kostuem": "beobachter",
+ "accent": "#5CE1FF",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "P042",
+ "titel": "Warum siehst du im Winter deinen Atem?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4, Kostuem Beobachter. Stumme Demo v1 (4.12.2026). FAKTEN (Faktencheck 4.12.2026, eigener Agent): Ausgeatmete Luft ist koerperwarm und fast mit Wasserdampf gesaettigt; Saettigungsdampfdruck sinkt stark mit der Temperatur (Magnus-Formel); beim Mischen mit kalter Luft Uebersaettigung, winzige Troepfchen kondensieren; Wolken entstehen durch Abkuehlen bis zum Taupunkt. Korrigiert: Bild 'Luft nimmt Wasser auf' ersetzt.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Atem*wolke*",
+   "emoji": "🌬️",
+   "world": "p42Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Draußen ist es kalt, du atmest aus, und vor deinem Mund steht eine kleine Wolke.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Warum siehst du im Winter deinen Atem?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum du ihn im Sommer nicht siehst.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Unsichtbarer *Dampf*",
+   "path": [],
+   "world": "p42Dampf",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Deine Atemluft ist warm und voller Wasserdampf.",
+     "mood": "happy",
+     "ev": "dampf"
+    },
+    {
+     "t": "Wasserdampf ist ein Gas und unsichtbar.",
+     "mood": "cool",
+     "ev": "gas"
+    },
+    {
+     "t": "Er kommt aus deinen feuchten Atemwegen.",
+     "mood": "shock",
+     "ev": "nass"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Kälte macht *Tröpfchen*",
+   "path": [],
+   "world": "p42Tropfen",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber warum wird er sichtbar?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: In kalter Luft ist viel weniger Wasserdampf möglich als in warmer.",
+     "mood": "happy",
+     "ev": "kalt"
+    },
+    {
+     "t": "Trifft dein Atem auf kalte Luft, kühlt er schnell ab.",
+     "mood": "cool",
+     "ev": "kuehl"
+    },
+    {
+     "t": "Der Dampf wird zu winzigen Wassertröpfchen. Die siehst du als Wolke.",
+     "mood": "shock",
+     "ev": "wolke"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Warum im *Sommer* nicht",
+   "path": [],
+   "world": "p42Sommer",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und im Sommer?",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: In warmer Luft bleibt der Dampf einfach unsichtbar.",
+     "mood": "happy",
+     "ev": "warm"
+    },
+    {
+     "t": "Dein Atem kühlt nicht stark genug ab, um Tröpfchen zu bilden.",
+     "mood": "cool",
+     "ev": "nicht"
+    },
+    {
+     "t": "Wolken am Himmel entstehen übrigens nach demselben Prinzip.",
+     "mood": "happy",
+     "ev": "himmel"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "p42Out",
+   "pause": 0.05,
+   "checks": [
+    "Atem ist voller Dampf",
+    "Kälte macht Tröpfchen",
+    "Warm bleibt er unsichtbar"
+   ],
+   "lines": [
+    {
+     "t": "Also: Dein Atem ist voller Wasserdampf,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "die Kälte macht Tröpfchen daraus,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und in warmer Luft bleibt er unsichtbar.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Physik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

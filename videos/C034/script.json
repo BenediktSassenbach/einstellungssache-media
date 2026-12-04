@@ -1,0 +1,166 @@
+{
+ "serie": "Chemie",
+ "kostuem": "labor",
+ "accent": "#FF6BD6",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "C034",
+ "titel": "Warum flammt Mandarinenschale in der Kerze auf?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4, Kostuem Labor. Stumme Demo v1 (4.12.2026). FAKTEN (Faktencheck 4.12.2026, eigener Agent): Limonen Hauptbestandteil der aetherischen Oele aus Zitrusschalen, in Orangenoel ueber 90 Prozent (Pharmawiki Limonen); Oel in Oeldruesen der Schale; Limonen entzuendbare Fluessigkeit (GHS H226, Sicherheitsdatenblatt TCI); als feiner Nebel viel Oberflaeche, verpufft kurz in der Flamme. Korrigiert: Flaemmchen statt Funken, Zitrus statt Mandarine, Haare zurueck.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Flämmchen aus der *Schale*",
+   "emoji": "🍊",
+   "world": "c34Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Advent: Du knickst eine Mandarinenschale vor einer Kerze, und es zischen kleine Flammen.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Warum flammt die Schale auf?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum es dabei nach Weihnachten riecht.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Öl in der *Schale*",
+   "path": [],
+   "world": "c34Oel",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: In der Schale sitzen winzige Bläschen voller Öl.",
+     "mood": "happy",
+     "ev": "blase"
+    },
+    {
+     "t": "Du siehst sie als kleine Punkte auf der Oberfläche.",
+     "mood": "cool",
+     "ev": "punkte"
+    },
+    {
+     "t": "Knickst du die Schale, spritzt das Öl als feiner Nebel heraus.",
+     "mood": "shock",
+     "ev": "spritz"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Limonen *brennt*",
+   "path": [],
+   "world": "c34Limonen",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber warum brennt das?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Der Hauptstoff in diesem Öl heißt Limonen.",
+     "mood": "happy",
+     "ev": "limonen"
+    },
+    {
+     "t": "Es ist brennbar, und als feiner Nebel hat es viel Luft um sich.",
+     "mood": "cool",
+     "ev": "nebel"
+    },
+    {
+     "t": "Darum zischt es in der Flamme kurz auf.",
+     "mood": "shock",
+     "ev": "zisch"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Der *Duft*",
+   "path": [],
+   "world": "c34Duft",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und der Geruch?",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Limonen ist ein typischer Zitrusduft aus der Schale.",
+     "mood": "happy",
+     "ev": "duft"
+    },
+    {
+     "t": "Beim Knicken landet es in der Luft, darum riecht das ganze Zimmer danach.",
+     "mood": "cool",
+     "ev": "luft"
+    },
+    {
+     "t": "Pass auf: Abstand zur Flamme, Haare zurück und nichts Brennbares in der Nähe.",
+     "mood": "shock",
+     "ev": "vorsicht"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "c34Out",
+   "pause": 0.05,
+   "checks": [
+    "Öl in winzigen Bläschen",
+    "Limonen brennt als Nebel",
+    "Limonen riecht nach Zitrus"
+   ],
+   "lines": [
+    {
+     "t": "Also: In der Schale steckt Öl,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "sein Limonen brennt als feiner Nebel,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und es riecht nach Zitrus.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Chemie verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "serie": "Chemie",
+ "kostuem": "labor",
+ "accent": "#FF6BD6",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "C040",
+ "titel": "Warum werden Plätzchen weich oder hart?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4, Kostuem Labor. Stumme Demo v1 (4.12.2026). FAKTEN (Faktencheck 4.12.2026, eigener Agent): Wasser wandert zwischen Lebensmitteln und Luft, bis die Wasseraktivitaet ausgeglichen ist; knusprige Backwaren ziehen Feuchte und werden weich, feuchte geben ab und werden hart; Apfelschnitz in der Lebkuchendose verbreiteter Haushaltstipp, regelmaessig erneuern; weiche und knusprige Sorten getrennt und luftdicht lagern. Korrigiert: Gleichgewicht, Apfel tauschen.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Hart oder *weich*?",
+   "emoji": "🍪",
+   "world": "c40Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Die einen Plätzchen werden in der Dose hart, die anderen plötzlich weich.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Warum passiert das?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, was ein Apfelstück damit zu tun hat.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Wasser *wandert*",
+   "path": [],
+   "world": "c40Wasser",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Wasser wandert von feucht nach trocken.",
+     "mood": "happy",
+     "ev": "wandert"
+    },
+    {
+     "t": "Zwischen Gebäck und Luft gleicht es sich aus, bis ein Gleichgewicht erreicht ist.",
+     "mood": "cool",
+     "ev": "gleich"
+    },
+    {
+     "t": "Darum ändern Plätzchen mit der Zeit ihre Härte.",
+     "mood": "shock",
+     "ev": "aendern"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Lebkuchen gegen *Spritzgebäck*",
+   "path": [],
+   "world": "c40Tausch",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber warum werden manche hart und andere weich?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Weiche Lebkuchen geben Wasser an trockene Luft ab und werden hart.",
+     "mood": "happy",
+     "ev": "leb"
+    },
+    {
+     "t": "Knuspriges Spritzgebäck zieht Wasser aus feuchter Luft und wird weich.",
+     "mood": "cool",
+     "ev": "spritz"
+    },
+    {
+     "t": "Liegen beide in einer Dose, wandert das Wasser vom einen zum anderen.",
+     "mood": "shock",
+     "ev": "dose"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Der *Apfel*-Trick",
+   "path": [],
+   "world": "c40Apfel",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und jetzt der Trick.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Ein Stück Apfel in der Lebkuchendose gibt Wasser ab.",
+     "mood": "happy",
+     "ev": "apfel"
+    },
+    {
+     "t": "Die Lebkuchen bleiben weich. Tausch den Apfel alle paar Tage aus.",
+     "mood": "cool",
+     "ev": "weich"
+    },
+    {
+     "t": "Knusprige Plätzchen lagerst du getrennt und luftdicht.",
+     "mood": "happy",
+     "ev": "getrennt"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "c40Out",
+   "pause": 0.05,
+   "checks": [
+    "Wasser wandert",
+    "Weich und knusprig trennen",
+    "Apfel hält Lebkuchen weich"
+   ],
+   "lines": [
+    {
+     "t": "Also: Wasser wandert von feucht nach trocken,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "weich und knusprig gehören in getrennte Dosen,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und ein Apfelstück hält Lebkuchen weich.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Chemie verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

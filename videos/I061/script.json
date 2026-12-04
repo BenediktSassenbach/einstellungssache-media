@@ -1,0 +1,166 @@
+{
+ "serie": "Informatik",
+ "kostuem": "gamer",
+ "accent": "#7C5CFF",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "I061",
+ "titel": "Warum ruckelt Online-Spielen nicht bei jedem Lag?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4, Spiele allgemein, Kostuem Gamer. Stumme Demo v1 (4.12.2026). FAKTEN (Faktencheck 4.12.2026, eigener Agent): Valve Developer Community 'Source Multiplayer Networking': Server massgeblich, Client sagt eigene Eingaben voraus (Input Prediction) und korrigiert; andere Spieler zwischen Snapshots interpoliert, leicht in der Vergangenheit; Lag Compensation setzt beim Schuss auf den Stand zurueck, den der Schuetze sah; Ping = Umlaufzeit. Korrigiert: Ping hin und zurueck, Interpolation.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Lag ohne *Ruckeln*",
+   "emoji": "🎮",
+   "world": "i61Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Dein Ping ist hoch, und trotzdem läuft deine Figur flüssig weiter.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Warum ruckelt das Spiel nicht bei jedem Lag?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum du manchmal noch hinter einer Wand getroffen wirst.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Der *Server*",
+   "path": [],
+   "world": "i61Server",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Bei Online-Spielen entscheidet ein Server, was wirklich passiert.",
+     "mood": "happy",
+     "ev": "server"
+    },
+    {
+     "t": "Deine Daten brauchen Zeit bis dorthin und zurück, das misst dein Ping.",
+     "mood": "cool",
+     "ev": "ping"
+    },
+    {
+     "t": "Würde dein Spiel immer auf die Antwort warten, würde es ständig stocken.",
+     "mood": "shock",
+     "ev": "warten"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Das Spiel *rechnet voraus*",
+   "path": [],
+   "world": "i61Voraus",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Was macht es stattdessen?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Dein Spiel zeigt deine Bewegung sofort, ohne auf den Server zu warten.",
+     "mood": "happy",
+     "ev": "sofort"
+    },
+    {
+     "t": "Andere Spieler zeigt es leicht verzögert und füllt die Lücken zwischen ihren letzten Daten flüssig auf.",
+     "mood": "cool",
+     "ev": "weiter"
+    },
+    {
+     "t": "Kommt die echte Antwort, wird leise nachkorrigiert.",
+     "mood": "shock",
+     "ev": "korrektur"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Treffer hinter der *Wand*",
+   "path": [],
+   "world": "i61Wand",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und jetzt der Treffer hinter der Wand.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Viele Server schauen beim Schuss zurück, so wie der Schütze die Szene gesehen hat.",
+     "mood": "happy",
+     "ev": "zurueck"
+    },
+    {
+     "t": "Auf seinem Bildschirm warst du noch nicht in Deckung.",
+     "mood": "cool",
+     "ev": "bild"
+    },
+    {
+     "t": "Darum trifft er dich manchmal noch hinter der Wand.",
+     "mood": "shock",
+     "ev": "treffer"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "i61Out",
+   "pause": 0.05,
+   "checks": [
+    "Server entscheidet",
+    "Spiel rechnet voraus",
+    "Server schaut zurück"
+   ],
+   "lines": [
+    {
+     "t": "Also: Der Server entscheidet,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "dein Spiel rechnet voraus,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und beim Treffer schaut der Server zurück.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Informatik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

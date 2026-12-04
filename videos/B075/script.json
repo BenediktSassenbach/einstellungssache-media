@@ -1,0 +1,166 @@
+{
+ "serie": "Bio",
+ "kostuem": "skelett",
+ "accent": "#A8E63C",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "B075",
+ "titel": "Was ist der Schlafsand in deinen Augen?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT ANATOMIE mit Skript 4, Kostuem Skelett. Stumme Demo v1 (4.12.2026). FAKTEN (Faktencheck 4.12.2026, eigener Agent): Schlafsand aus eingetrockneter Traenenfluessigkeit (Wasser-, Schleim-, Fettschicht) mit Zellresten und Staub; Lidschlag leitet den Traenenfilm tagsueber ueber die Traenenpuenktchen im inneren Lidwinkel ab, nachts fehlt er; viel gelb-gruenes Sekret, rote oder schmerzende Augen aerztlich abklaeren (Apotheken Umschau; PTAheute 2022; All About Vision). Korrigiert: jedes Zeichen einzeln reicht.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Schlaf*sand*",
+   "emoji": "👁️",
+   "world": "b75Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Du wachst auf, und im Augenwinkel klebt ein kleiner Krümel.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Was ist dieser Schlafsand?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum er nachts entsteht und tagsüber nicht.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Der *Tränenfilm*",
+   "path": [],
+   "world": "b75Film",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Deine Augen sind immer mit einem dünnen Tränenfilm bedeckt.",
+     "mood": "happy",
+     "ev": "film"
+    },
+    {
+     "t": "Er besteht aus Wasser, Schleim und Fett.",
+     "mood": "cool",
+     "ev": "teile"
+    },
+    {
+     "t": "Darin sammeln sich Staub und abgestorbene Zellen.",
+     "mood": "shock",
+     "ev": "staub"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Der *Lidschlag*",
+   "path": [],
+   "world": "b75Lid",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber woher kommen die Krümel?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Tagsüber spült jeder Lidschlag den Film zum inneren Augenwinkel und in den Tränenkanal.",
+     "mood": "happy",
+     "ev": "lid"
+    },
+    {
+     "t": "Nachts blinzelst du nicht.",
+     "mood": "cool",
+     "ev": "nacht"
+    },
+    {
+     "t": "Alles sammelt sich im Augenwinkel, das Wasser verdunstet, und der Rest wird fest.",
+     "mood": "shock",
+     "ev": "fest2"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Wann zum *Arzt*",
+   "path": [],
+   "world": "b75Arzt",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und wann ist es zu viel?",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Ein paar Krümel am Morgen sind normal.",
+     "mood": "happy",
+     "ev": "normal"
+    },
+    {
+     "t": "Ist es auffällig viel, gelb oder grün, oder sind die Augen rot oder tun weh, dann lass es ärztlich ansehen.",
+     "mood": "cool",
+     "ev": "arzt"
+    },
+    {
+     "t": "Sonst einfach mit sauberen Händen wegwischen.",
+     "mood": "happy",
+     "ev": "wisch"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "b75Out",
+   "pause": 0.05,
+   "checks": [
+    "Tränenfilm schützt",
+    "Nachts kein Lidschlag",
+    "Viel oder gelb: zum Arzt"
+   ],
+   "lines": [
+    {
+     "t": "Also: Der Tränenfilm sammelt Schmutz,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "nachts fehlt der Lidschlag,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und ist es viel oder gelb, lieber zum Arzt.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Bio verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,166 @@
+{
+ "serie": "Informatik",
+ "kostuem": "roboter",
+ "accent": "#2EE6A0",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "I036",
+ "titel": "Warum funktioniert ein QR-Code, obwohl ein Stück fehlt?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4, Kostuem Roboter. Stumme Demo v1 (4.12.2026). FAKTEN (Faktencheck 4.12.2026, eigener Agent): DENSO WAVE qrcode.com Error correction feature: vier Stufen L rund 7, M 15, Q 25, H 30 Prozent wiederherstellbar (Reed-Solomon); drei Positionsmarken geben Lage und Drehung; jedes Modul ein Bit. Korrigiert: 30 Prozent statt ein Drittel. Bild zeigt ein zufaelliges, nicht lesbares Muster.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Kaputt und *lesbar*",
+   "emoji": "🔳",
+   "world": "i36Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Ein QR-Code ist zerkratzt, ein Stück fehlt, und das Handy liest ihn trotzdem.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Wie geht das?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, warum manche QR-Codes ein Logo in der Mitte haben.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Die *Ecken*",
+   "path": [],
+   "world": "i36Ecken",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Die drei großen Quadrate in den Ecken zeigen der Kamera, wo der Code liegt und wie er gedreht ist.",
+     "mood": "happy",
+     "ev": "ecken"
+    },
+    {
+     "t": "Dazwischen stehen die Daten als schwarze und weiße Felder.",
+     "mood": "cool",
+     "ev": "felder"
+    },
+    {
+     "t": "Jedes Feld ist eine Null oder eine Eins.",
+     "mood": "shock",
+     "ev": "bit"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Daten *doppelt* gesichert",
+   "path": [],
+   "world": "i36Korrektur",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Aber was passiert, wenn Felder fehlen?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Ein QR-Code speichert zusätzlich Prüfdaten.",
+     "mood": "happy",
+     "ev": "pruef"
+    },
+    {
+     "t": "Daraus rechnet das Handy fehlende Teile zurück.",
+     "mood": "cool",
+     "ev": "zurueck"
+    },
+    {
+     "t": "Das heißt Fehlerkorrektur.",
+     "mood": "shock",
+     "ev": "name"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Bis zu *30 Prozent*",
+   "path": [],
+   "world": "i36Logo",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und wie viel darf fehlen?",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Es gibt vier Stufen. In der höchsten dürfen bis zu rund 30 Prozent fehlen.",
+     "mood": "happy",
+     "ev": "stufen"
+    },
+    {
+     "t": "Darum passt ein Logo in die Mitte.",
+     "mood": "cool",
+     "ev": "logo"
+    },
+    {
+     "t": "Der Code liest sich trotzdem.",
+     "mood": "happy",
+     "ev": "liest"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "i36Out",
+   "pause": 0.05,
+   "checks": [
+    "Ecken zeigen die Lage",
+    "Prüfdaten retten Fehler",
+    "Platz für ein Logo"
+   ],
+   "lines": [
+    {
+     "t": "Also: Die Ecken zeigen die Lage,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "Prüfdaten retten fehlende Teile,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und darum passt sogar ein Logo hinein.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Informatik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

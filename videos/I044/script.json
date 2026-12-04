@@ -1,0 +1,166 @@
+{
+ "serie": "Informatik",
+ "kostuem": "hacker",
+ "accent": "#2EE6A0",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "I044",
+ "titel": "Enkeltrick mit KI-Stimme: So erkennst du den Fake-Anruf",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT 4, Kostuem Hacker. Stumme Demo v1 (4.12.2026). FAKTEN (Faktencheck 4.12.2026, eigener Agent): polizei-beratung.de Enkeltrick: nicht unter Druck setzen lassen, unter bekannter Nummer zurueckrufen, bei Verdacht 110; ESET WeLiveSecurity 'Das Codewort gegen KI-Betrueger': Stimmklone aus kurzen Aufnahmen, Familien-Codewort; angezeigte Rufnummer kann gefaelscht sein (Call-ID-Spoofing). Korrigiert: wenige Sekunden, gefaelschte Nummer, Codewort nicht online.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Die *falsche* Stimme",
+   "emoji": "📞",
+   "world": "i44Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Das Handy klingelt, und die Stimme klingt genau wie jemand aus deiner Familie, der dringend Geld braucht.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Kann das ein Fake sein?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, welches eine Wort dich schützt.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Stimme aus *Sekunden*",
+   "path": [],
+   "world": "i44Stimme",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: KI kann eine Stimme aus wenigen Sekunden Aufnahme nachmachen.",
+     "mood": "happy",
+     "ev": "ki"
+    },
+    {
+     "t": "Dafür kann schon ein kurzes Video aus dem Netz reichen.",
+     "mood": "cool",
+     "ev": "video"
+    },
+    {
+     "t": "Betrüger nutzen das für den Enkeltrick.",
+     "mood": "shock",
+     "ev": "trick"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Druck und *Eile*",
+   "path": [],
+   "world": "i44Druck",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Woran erkennst du den Fake?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Typisch sind Zeitdruck, eine Notlage und eine Bitte um Geld.",
+     "mood": "happy",
+     "ev": "druck"
+    },
+    {
+     "t": "Die angezeigte Nummer kann sogar gefälscht sein.",
+     "mood": "cool",
+     "ev": "nummer"
+    },
+    {
+     "t": "Leg auf und ruf die Person unter der Nummer an, die du kennst.",
+     "mood": "shock",
+     "ev": "rueckruf"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Das *Codewort*",
+   "path": [],
+   "world": "i44Code",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und jetzt das Wort.",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Vereinbart in der Familie ein Codewort.",
+     "mood": "happy",
+     "ev": "code"
+    },
+    {
+     "t": "Fragt danach, wenn ein Anruf komisch ist.",
+     "mood": "cool",
+     "ev": "frag"
+    },
+    {
+     "t": "Die KI kennt es nicht, solange es nirgends online steht. Erzähl das auch deinen Großeltern.",
+     "mood": "happy",
+     "ev": "oma"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "i44Out",
+   "pause": 0.05,
+   "checks": [
+    "KI kopiert Stimmen",
+    "Auflegen und zurückrufen",
+    "Familien-Codewort"
+   ],
+   "lines": [
+    {
+     "t": "Also: KI kann Stimmen kopieren,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "bei Druck legst du auf und rufst zurück,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und ein Codewort entlarvt den Fake.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Informatik verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}

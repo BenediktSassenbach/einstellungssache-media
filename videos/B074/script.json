@@ -1,0 +1,166 @@
+{
+ "serie": "Bio",
+ "kostuem": "skelett",
+ "accent": "#A8E63C",
+ "design": "3.3",
+ "anim": "neu",
+ "gagTag": "[gasps]",
+ "id": "B074",
+ "titel": "Warum hebt sich dein Arm von ganz allein?",
+ "gagDelay": 0.6,
+ "gagZeile": 0,
+ "quelle": "SKRIPT ANATOMIE mit Skript 4, Kostuem Skelett. Stumme Demo v1 (4.12.2026). FAKTEN (Faktencheck 4.12.2026, eigener Agent): De Havas, Gomi und Haggard 2017, Experimental Brain Research (Review Kohnstamm-Phaenomen, PMC5486926): 20 bis 60 s isometrisch druecken, Nachkontraktion setzt nach 1 bis 3 s ein und dauert typisch 10 bis 60 s, tritt bei rund 75 Prozent der Gesunden auf, laesst sich willentlich unterdruecken; Mechanismus umstritten, zentral-peripheres Mischmodell. Korrigiert: meist, bei den meisten Menschen, vermuten, Dauer.",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Der Arm *schwebt*",
+   "emoji": "💪",
+   "world": "b74Hook",
+   "pause": 0.05,
+   "lines": [
+    {
+     "t": "Drück deinen Arm eine halbe Minute gegen einen Türrahmen, tritt weg, und meist hebt er sich von allein.",
+     "mood": "shock",
+     "ev": "fest"
+    },
+    {
+     "t": "Warum passiert das?",
+     "mood": "shock",
+     "ev": "frage"
+    },
+    {
+     "t": "Am Ende weißt du, ob du ihn trotzdem stoppen kannst.",
+     "mood": "happy",
+     "ev": "loop"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "1",
+   "title": "Das *Experiment*",
+   "path": [],
+   "world": "b74Tuer",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Erstens: Stell dich in einen Türrahmen und drück den Handrücken fest nach außen.",
+     "mood": "happy",
+     "ev": "tuer"
+    },
+    {
+     "t": "Halte das etwa 30 Sekunden.",
+     "mood": "cool",
+     "ev": "halten"
+    },
+    {
+     "t": "Dann tritt heraus und lass den Arm ganz locker.",
+     "mood": "shock",
+     "ev": "raus"
+    }
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "2",
+   "title": "Der Befehl *läuft weiter*",
+   "path": [],
+   "world": "b74Nerv",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und dann?",
+     "mood": "happy",
+     "ev": "rehook"
+    },
+    {
+     "t": "Zweitens: Bei den meisten Menschen schwebt der Arm jetzt langsam nach oben.",
+     "mood": "happy",
+     "ev": "schwebt"
+    },
+    {
+     "t": "Forscher vermuten, dass vor allem die Ansteuerung im Nervensystem noch eine Weile weiterläuft.",
+     "mood": "cool",
+     "ev": "weiter"
+    },
+    {
+     "t": "Das heißt Kohnstamm-Phänomen.",
+     "mood": "shock",
+     "ev": "name"
+    }
+   ],
+   "labor": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "type": "tip",
+   "num": "3",
+   "title": "Fremd, aber *harmlos*",
+   "path": [],
+   "world": "b74Stopp",
+   "pause": 0.4,
+   "lines": [
+    {
+     "t": "Und kannst du ihn stoppen?",
+     "mood": "shock",
+     "ev": "rehook"
+    },
+    {
+     "t": "Drittens: Du hast den Befehl nicht bewusst gegeben, darum fühlt es sich fremd an.",
+     "mood": "happy",
+     "ev": "fremd"
+    },
+    {
+     "t": "Du kannst den Arm aber jederzeit selbst anhalten.",
+     "mood": "cool",
+     "ev": "stopp"
+    },
+    {
+     "t": "Das ist ganz normal und hört nach einigen Sekunden bis etwa einer Minute von selbst auf.",
+     "mood": "happy",
+     "ev": "harmlos"
+    }
+   ]
+  },
+  {
+   "type": "outro",
+   "title": "Ist halt ’ne *Einstellungssache*",
+   "world": "b74Out",
+   "pause": 0.05,
+   "checks": [
+    "Arm gegen den Türrahmen",
+    "Ansteuerung läuft weiter",
+    "Jederzeit stoppbar"
+   ],
+   "lines": [
+    {
+     "t": "Also: Erst drücken,",
+     "mood": "cool",
+     "ev": "c1"
+    },
+    {
+     "t": "dann läuft die Ansteuerung weiter,",
+     "mood": "happy",
+     "ev": "c2"
+    },
+    {
+     "t": "und stoppen kannst du ihn jederzeit.",
+     "mood": "cool",
+     "ev": "c3"
+    },
+    {
+     "t": "Bio verstehen?",
+     "mood": "happy"
+    },
+    {
+     "t": "Ist halt ’ne Einstellungssache.",
+     "mood": "wink",
+     "ev": "save"
+    }
+   ]
+  }
+ ]
+}
